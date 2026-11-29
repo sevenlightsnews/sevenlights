@@ -1,7 +1,7 @@
 +++
 title = "Arsenal and Manchester City Meet With the Title Six Points Apart"
 date = 2026-11-29T03:22:00-05:00
-lastmod = 2026-11-29T03:22:00-05:00
+lastmod = 2026-11-29T16:25:00-05:00
 draft = false
 slug = "arsenal-man-city-title-clash-preview"
 summary = "Premier League leaders Arsenal host third-placed Manchester City on Sunday six points clear, with City four league games without a win for the first time under Enzo Maresca."
@@ -11,7 +11,7 @@ categories = ["Sports"]
 tags = ["arsenal", "manchester city", "premier league", "enzo maresca", "football"]
 image = "/images/stories/arsenal-man-city-title-clash-preview.webp"
 image_alt = "Night exterior of a modern football stadium under floodlight glare, two team coaches parked at separate guarded gates, stewards in high-visibility jackets on a rain-slick concourse, bright white floodlight beams cutting through light drizzle, editorial photojournalism photograph, no club badges, no readable text, no people close to camera, 3:2"
-refs = 3
+refs = 6
 +++
 
 ![Night exterior of a modern football stadium under floodlight glare, two team coaches parked at separate guarded gates, stewards in high-visibility jackets on a rain-slick concourse, bright white floodlight beams cutting through light drizzle, editorial photojournalism photograph, no club badges, no readable text, no people close to camera, 3:2](/images/stories/arsenal-man-city-title-clash-preview.webp)
@@ -28,8 +28,13 @@ Betting markets list City among the favourites for the fixture despite the form 
 
 The two are the sides most likely to finish first and second. Arsenal hold a six-point margin and the league's best clean-sheet record going into the meeting, played at the Emirates Stadium on Sunday afternoon.
 
+**Update, Nov. 29 (afternoon):** Arsenal and Manchester City drew 2-2 at the Emirates Stadium. Erling Haaland opened the scoring in the 34th minute, Kai Havertz equalised six minutes later and Enzo Fernandez put City 2-1 ahead in the 48th, after City dominated the opening quarter of the second half. Jurrien Timber bundled home an equaliser from a corner in the 83rd minute, moments after City players protested that Gabriel Magalhaes had driven an elbow into Gianluigi Donnarumma's neck. In stoppage time the video assistant referee declined a penalty claim against substitute Viktor Gyokeres for a handball on Josko Gvardiol's header. The point left the six-point margin at the top of the table intact.
+
 ## Sources
 
 - [BBC Sport](https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&amp;at_campaign=rss)
 - [Yahoo Sports](https://sports.yahoo.com/soccer/articles/why-counter-attacks-crucial-man-065133310.html)
 - [Sky Sports](https://www.skysports.com/football/news/11095/13617231/arsenal-vs-man-city-enzo-maresca-says-two-teams-cannot-be-compared-due-to-being-in-different-stages-of-project)
+- [The Guardian](https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report)
+- [Sky Sports](https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554)
+- [The Athletic](https://www.nytimes.com/athletic/7814595/2026/11/29/arsenal-man-city-haaland-timber-havertz-fernandez/)
