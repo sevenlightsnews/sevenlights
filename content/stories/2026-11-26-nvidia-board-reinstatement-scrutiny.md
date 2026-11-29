@@ -1,7 +1,7 @@
 +++
 title = "Scrutiny Falls on Nvidia Board After Huang Reinstatement"
 date = 2026-11-26T03:13:00-05:00
-lastmod = 2026-11-26T03:13:00-05:00
+lastmod = 2026-11-29T03:30:00-05:00
 draft = false
 slug = "nvidia-board-reinstatement-scrutiny"
 summary = "Nvidia's ten-member board is under scrutiny for the process that returned Jensen Huang as chief executive, after he apologized to staff for 'terrible mistakes' and the board acknowledged input from senior US government officials."
@@ -11,7 +11,7 @@ categories = ["Business"]
 tags = ["jensen huang", "nvidia", "corporate governance", "ceo succession", "chip industry"]
 image = "/images/stories/nvidia-board-reinstatement-scrutiny.webp"
 image_alt = "Long polished boardroom table inside a glass-walled technology headquarters, ten empty leather chairs, a single silicon wafer model on the table, city skyline glowing through the window at dusk, tense quiet atmosphere, editorial illustration, 3:2"
-refs = 4
+refs = 6
 +++
 
 ![Long polished boardroom table inside a glass-walled technology headquarters, ten empty leather chairs, a single silicon wafer model on the table, city skyline glowing through the window at dusk, tense quiet atmosphere, editorial illustration, 3:2](/images/stories/nvidia-board-reinstatement-scrutiny.webp)
@@ -30,8 +30,12 @@ Huang potentially faces two congressional hearings next week, before the House F
 
 Nvidia did not respond to a request for comment on the hearings.
 
+**Update, November 29, 2026:** Huang is scheduled to appear at closed-door recorded hearings before the House Intelligence, Foreign Affairs and Select China committees on December 1, and at a public Senate Banking Committee hearing on December 3 focused on export-control oversight. Commerce Secretary Howard Lutnick has agreed to testify at the latter. Nvidia gave $25 million to the White House ballroom fund, The Washington Post reported. Trump told CNBC he "made the deal" that restored Huang.
+
 ## Sources
 - [Fast Company](https://www.fastcompany.com/91648944/10-person-board-voted-reinstate-nvidias-ceo-also-now-under-scrutiny)
 - [The Guardian](https://www.theguardian.com/technology/2026/nov/24/jensen-huang-nvidia-apologizes-staff)
 - [NPR](https://www.npr.org/2026/11/25/nx-s1-6052342/nvidias-board-under-fire-for-handling-of-ceos-alleged-affairs)
-- [CNBC](https://www.cnbc.com/2026/11/26/dennys-jensen-huang-nvidia.html)
+- [CNBC](https://www.cnbc.com/2026-11-26/dennys-jensen-huang-nvidia.html)
+- [Fortune](https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/)
+- [The New York Times](https://www.nytimes.com/2026/11/26/business/dennys-jensen-huang-nvidia-plaque.html)
