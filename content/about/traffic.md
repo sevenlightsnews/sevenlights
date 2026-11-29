@@ -1,8 +1,8 @@
 +++
 title = "Traffic Statistics"
 description = "Seven Lights readership, measured at the Cloudflare edge with bots and scrapers filtered out. Updated daily."
-date = 2026-11-29T08:57:06Z
-lastmod = 2026-11-29T08:57:06Z
+date = 2026-11-29T17:10:39Z
+lastmod = 2026-11-29T17:10:39Z
 draft = false
 +++
 
@@ -13,10 +13,10 @@ _Nov 28_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 3,959 |
+| Human page requests | 3,957 |
 | Unique human visitors (daily avg) | 1,491 |
-| Automated traffic filtered out | 15,506 |
-| Episode downloads (media server) | 6 |
+| Automated traffic filtered out | 15,508 |
+| Episode downloads (media server) | 9 |
 
 
 **Last 7 days**  
@@ -27,7 +27,7 @@ _Nov 22–Nov 28_
 | Human page requests | 34,950 |
 | Unique human visitors (daily avg) | 1,284 |
 | Automated traffic filtered out | 106,402 |
-| Episode downloads (media server) | 68 |
+| Episode downloads (media server) | 71 |
 
 
 **Last 30 days**  
@@ -35,10 +35,10 @@ _Oct 30–Nov 28_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 71,350 |
+| Human page requests | 71,387 |
 | Unique human visitors (daily avg) | 623 |
-| Automated traffic filtered out | 3,202,763 |
-| Episode downloads (media server) | 156 |
+| Automated traffic filtered out | 3,202,552 |
+| Episode downloads (media server) | 159 |
 
 
 ## Most-read pages (last 7 days, humans only)
@@ -71,4 +71,4 @@ Episode downloads are counted at the media server. Plays inside Spotify and Appl
 
 _On a few days the per-day detail sample caps out during bot floods; human counts for those days are a lower bound._
 
-_Last updated: 2026-11-29 08:57 UTC, measured at the Cloudflare edge._
+_Last updated: 2026-11-29 17:10 UTC, measured at the Cloudflare edge._
