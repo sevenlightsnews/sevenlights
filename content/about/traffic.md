@@ -1,8 +1,8 @@
 +++
 title = "Traffic Statistics"
 description = "Seven Lights readership, measured at the Cloudflare edge with bots and scrapers filtered out. Updated daily."
-date = 2026-11-30T09:06:33Z
-lastmod = 2026-11-30T09:06:33Z
+date = 2026-11-30T17:10:35Z
+lastmod = 2026-11-30T17:10:35Z
 draft = false
 +++
 
@@ -16,7 +16,7 @@ _Nov 29_
 | Human page requests | 9,206 |
 | Unique human visitors (daily avg) | 787 |
 | Automated traffic filtered out | 43,295 |
-| Episode downloads (media server) | 4 |
+| Episode downloads (media server) | 13 |
 
 
 **Last 7 days**  
@@ -24,10 +24,10 @@ _Nov 23–Nov 29_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 38,386 |
-| Unique human visitors (daily avg) | 847 |
-| Automated traffic filtered out | 138,194 |
-| Episode downloads (media server) | 67 |
+| Human page requests | 38,927 |
+| Unique human visitors (daily avg) | 1,280 |
+| Automated traffic filtered out | 137,653 |
+| Episode downloads (media server) | 76 |
 
 
 **Last 30 days**  
@@ -35,24 +35,24 @@ _Oct 31–Nov 29_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 80,462 |
-| Unique human visitors (daily avg) | 635 |
-| Automated traffic filtered out | 3,239,863 |
-| Episode downloads (media server) | 163 |
+| Human page requests | 80,539 |
+| Unique human visitors (daily avg) | 636 |
+| Automated traffic filtered out | 3,239,786 |
+| Episode downloads (media server) | 172 |
 
 
 ## Most-read pages (last 7 days, humans only)
 
 | Page | Requests |
 |---|---|
-| `/podcast/2026-11-24-daily-brief/` | 3,126 |
-| `/categories/entertainment/` | 3,072 |
-| `/2026/11/29/mike-love-beach-boys-dies-85/` | 2,093 |
-| `/2026/11/29/manhattan-beach-earthquake-aftershocks/` | 1,699 |
-| `/categories/us/` | 1,073 |
-| `/2026/11/24/avengers-doomsday-final-trailer-xmen/` | 927 |
-| `/` | 860 |
-| `/2026/11/29/united-fidelity-bank-failure/` | 677 |
+| `/podcast/2026-11-24-daily-brief/` | 3,123 |
+| `/categories/entertainment/` | 3,099 |
+| `/2026/11/29/mike-love-beach-boys-dies-85/` | 2,092 |
+| `/2026/11/29/manhattan-beach-earthquake-aftershocks/` | 1,698 |
+| `/categories/us/` | 1,065 |
+| `/2026/11/24/avengers-doomsday-final-trailer-xmen/` | 932 |
+| `/` | 840 |
+| `/2026/11/27/1password-github-breach/` | 686 |
 
 ## Episode downloads (last 30 days)
 
@@ -71,4 +71,4 @@ Episode downloads are counted at the media server. Plays inside Spotify and Appl
 
 _On a few days the per-day detail sample caps out during bot floods; human counts for those days are a lower bound._
 
-_Last updated: 2026-11-30 09:06 UTC, measured at the Cloudflare edge._
+_Last updated: 2026-11-30 17:10 UTC, measured at the Cloudflare edge._
