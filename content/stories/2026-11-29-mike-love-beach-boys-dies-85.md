@@ -1,7 +1,7 @@
 +++
 title = "Mike Love, Co-Founder and Voice of the Beach Boys, Dies at 85"
 date = 2026-11-29T03:22:00-05:00
-lastmod = 2026-11-29T03:22:00-05:00
+lastmod = 2026-11-30T03:35:00-05:00
 draft = false
 slug = "mike-love-beach-boys-dies-85"
 summary = "Mike Love, co-founder of the Beach Boys and the tenor voice of \"Surfin' USA,\" died Saturday at 85, closing a five-decade run that carried the band's catalog to stadiums long after its studio peak."
@@ -11,7 +11,7 @@ categories = ["Entertainment"]
 tags = ["beach boys", "mike love", "rock and roll", "california", "songwriting"]
 image = "/images/stories/mike-love-beach-boys-dies-85.webp"
 image_alt = "Empty outdoor bandshell stage at a California beach pavilion at dusk, two vintage chrome microphones on stands, instrument cases and a drum riser, striped canvas umbrellas and palm silhouettes beyond the railing, warm string lights, nostalgic golden hour, editorial photojournalism photograph, no people, no readable text, 3:2"
-refs = 5
+refs = 8
 +++
 
 ![Empty outdoor bandshell stage at a California beach pavilion at dusk, two vintage chrome microphones on stands, instrument cases and a drum riser, striped canvas umbrellas and palm silhouettes beyond the railing, warm string lights, nostalgic golden hour, editorial photojournalism photograph, no people, no readable text, 3:2](/images/stories/mike-love-beach-boys-dies-85.webp)
@@ -28,10 +28,15 @@ The songwriting partnership at the center of the band's greatest records was ind
 
 No arrangements were announced Saturday. The touring Beach Boys, which Mr. Love fronted, continued to play into the present year.
 
+**Update, Nov. 30:** Dispatch audio obtained by People indicated first responders were called to Mr. Love's Malibu, California, home on Saturday evening. A 911 dispatcher described the incident as a "full arrest," a term commonly indicating cardiac arrest, and emergency crews performed CPR on an individual at the scene, according to the recording. A cause of death had not been released. Tributes accumulated: John Stamos, who has performed as an honorary Beach Boy since 1985, wrote that "Tonight, I'll cry myself to sleep. I can't remember the last time I did that," and Wilson Phillips's Carnie Wilson, Mr. Love's cousin, called him "an amazing writer" whose lyric for "The Warmth of the Sun" was his best. Mr. Love had canceled several concert appearances in recent weeks while battling undisclosed health issues.
+
 ## Sources
 
-- [NBC News](https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740)
-- [CBS News](https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/)
-- [The New York Times](https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html)
-- [Los Angeles Times](https://www.latimes.com/entertainment-arts/music/story/2026-11-28/mike-love-forever-the-face-and-voice-of-the-beach-boys-dies)
-- [NPR](https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit)
+- [US Magazine](https://www.usmagazine.com/celebrity-news/news/mike-love-suffered-cardiac-arrest-before-death-911-audio/)
+- [Billboard](https://www.billboard.com/music/music-news/mike-love-tributes-john-stamos-beach-boys-1236390600/)
+- [Hollywood Reporter](https://www.hollywoodreporter.com/music/music-news/mike-love-dead-beach-boys-co-founder-85-1236764493/)
+- [NME](https://www.nme.com/news/music/the-beach-boys-co-founder-mike-love-dies-aged-85-3977204)
+- [Rolling Stone Movies](https://www.rollingstone.com/music/music-features/mike-love-beach-boys-tribute-1235665723/)
+- [AV Club](https://www.avclub.com/rip-mike-love-beach-boys-founder)
+- [Hollywood Life](https://hollywoodlife.com/2026/11/29/how-many-beach-boys-are-still-alive/)
+- [Vulture](http://www.vulture.com/article/beach-boys-mike-love-death-controversy.html?utm_source=rss&amp;utm_medium=social_acct&amp;utm_campaign=feed-part)

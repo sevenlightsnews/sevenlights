@@ -1,0 +1,42 @@
++++
+title = "Kim Jong Un to Pay State Visit to China at Xi's Invitation"
+date = 2026-11-30T03:35:00-05:00
+lastmod = 2026-11-30T03:35:00-05:00
+draft = false
+slug = "kim-jong-un-state-visit-china"
+summary = "Pyongyang and Beijing announced Monday that Kim Jong Un will visit China at Xi Jinping's invitation, the first visit Beijing has graded as a full state visit."
+description = "South Korea's spy agency said Kim would leave by train Monday and return Thursday. The visit precedes a US-China G20 summit in Florida and revives speculation about a meeting with Trump."
+author = "Seven Lights"
+categories = ["Global"]
+tags = ["north korea", "china", "kim jong-un", "xi jinping", "summit diplomacy"]
+image = "/images/stories/kim-jong-un-state-visit-china.webp"
+image_alt = "A long dark armored diplomatic train crossing a steel river bridge at dawn in deep winter, locomotive steam lit by low amber light, frost on the ballast, snow-dusted river below, bare poplars on the far bank, muted cold palette, documentary realism, no people, no readable text, 3:2"
+refs = 6
++++
+
+![A long dark armored diplomatic train crossing a steel river bridge at dawn in deep winter, locomotive steam lit by low amber light, frost on the ballast, snow-dusted river below, bare poplars on the far bank, muted cold palette, documentary realism, no people, no readable text, 3:2](/images/stories/kim-jong-un-state-visit-china.webp)
+
+North Korean leader Kim Jong Un will travel to China at President Xi Jinping's invitation, state media in both countries reported Monday, in the first visit by the North Korean leader that Beijing has graded as a state visit, the highest grade of diplomatic protocol.
+
+Pyongyang's Korean Central News Agency said the trip would come "soon." China's Xinhua news agency confirmed only that a state visit would take place, without a date or a location. South Korea's Yonhap news agency, citing the country's spy agency, reported that Kim would leave by train Monday, pass through the border town of Dandong early Tuesday and return home Thursday.
+
+Intelligence committee officials in Seoul said the two leaders would "coordinate messages toward the US ahead of the US-China G20 summit," which opens in Florida in two weeks. China is North Korea's largest trading partner and a vital source of diplomatic, economic and political support.
+
+The announcement follows President Donald Trump's unsuccessful attempts to arrange a meeting with Kim during his trip to China for the Asia-Pacific Economic Cooperation summit this month. Nam Sung-wook, a former head of South Korea's Institute for National Security Strategy, said Kim "wants to convey North Korea's position firmly to Trump through Xi Jinping, a powerful intermediary." China, he said, "can use North Korea as another point of leverage in dealing with Trump."
+
+South Korean President Lee Jae Myung said Sunday that a Kim-Xi meeting would be "a good thing" for Seoul, while cautioning that too many variables remained to predict an outcome. Analysts in Seoul expect the visit to feed into a Workers' Party plenary meeting in late December, at which North Korea is likely to set its policy toward Washington for the coming year.
+
+Kim crossed into Dandong for an unannounced one-day visit in October, walking across a major new bridge linking the two countries that is widely taken as a symbol of deepening economic ties. France 24 reported that the coming trip, Kim's seventh to China since he took office in 2011, is expected to focus on expanding cooperation.
+
+The two governments have drawn closer through the year, while China seeks to curb Pyongyang's wartime rapprochement with Russia. North Korean soldiers have fought alongside Russian forces in Ukraine, and Moscow has in return supplied technological support to North Korea's weapons programs, experts say. Xi chose North Korea for a foreign visit early in his tenure, and the two sides marked 65 years of diplomatic relations this year.
+
+The visit had been anticipated since Saturday, when South Korea's spy agency said it was monitoring "various developments" regarding Kim's movements. No date had been published by either government as of Monday morning.
+
+## Sources
+
+- [The Guardian](https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping)
+- [SCMP](https://www.scmp.com/news/china/diplomacy/article/3376218/north-korean-leader-kim-jong-un-visit-china)
+- [France 24](https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china)
+- [Euronews](https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit)
+- [ABC Australia](https://www.abc.net.au/news/2026-11-30/kim-jong-un-to-make-state-visit-to-china/107442278)
+- [NYT World](https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html)

@@ -1,17 +1,17 @@
 +++
 title = "Regulators Close United Fidelity, Largest US Bank Failure in Two Years"
 date = 2026-11-29T03:22:00-05:00
-lastmod = 2026-11-29T03:22:00-05:00
+lastmod = 2026-11-30T03:35:00-05:00
 draft = false
 slug = "united-fidelity-bank-failure"
 summary = "The OCC closed United Fidelity Bank of Evansville, Indiana, on Friday, the biggest US bank failure since 2024, with First Citizens of Raleigh assuming all deposits and an estimated $1.83 billion cost to the insurance fund."
 description = "The seventh bank failure of 2026 left the FDIC as receiver over $5.4 billion in deposits; First Citizens, which rescued Silicon Valley Bank, takes over 22 branches."
 author = "Seven Lights"
-categories = ["Business"]
+categories = ["US"]
 tags = ["united fidelity bank", "fdic", "bank failure", "first citizens", "banking regulation"]
 image = "/images/stories/united-fidelity-bank-failure.webp"
 image_alt = "Exterior of a small American community bank branch on a quiet small-city main street on an overcast late-autumn morning, granite facade, darkened lobby with empty teller counters visible through tall glass windows, wet pavement, bare trees, no people, no readable text, 3:2"
-refs = 3
+refs = 4
 +++
 
 ![Exterior of a small American community bank branch on a quiet small-city main street on an overcast late-autumn morning, granite facade, darkened lobby with empty teller counters visible through tall glass windows, wet pavement, bare trees, no people, no readable text, 3:2](/images/stories/united-fidelity-bank-failure.webp)
@@ -30,8 +30,11 @@ Senator Jim Banks, an Indiana Republican, said he would receive a briefing from 
 
 The failure adds to seven bank closures so far in 2026. The FDIC said its estimated outlay would be revised as the failed bank's assets are sold, and that no depositor with insured balances would lose money.
 
+**Update, Nov. 30:** The OCC said in its order that it had concluded United Fidelity was in "unsafe or unsound condition to transact business." What caused the bank's distress was not immediately clear. First Citizens said customers would continue to access their accounts with no immediate change, with conversion to its systems at a later date. Senator Jim Banks, an Indiana Republican and banking committee member, said he would receive a full briefing on Monday: "I am already working with the FDIC and OCC to limit impact on depositors and ensure a smooth transition."
+
 ## Sources
 
+- [Guardian US](https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized)
 - [The Hill](https://thehill.com/business/6246057-comptroller-united-fidelity-bank-failure/)
-- [Los Angeles Times](https://www.latimes.com/world-nation/story/2026-11-28/united-fidelity-bank-seized-in-biggest-u-s-bank-failure-since-2024)
-- [NPR](https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens)
+- [LA Times](https://www.latimes.com/world-nation/story/2026-11-28/united-fidelity-bank-seized-in-biggest-u-s-bank-failure-since-2024)
+- [NPR National](https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens)
