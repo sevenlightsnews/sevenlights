@@ -1,7 +1,7 @@
 +++
 title = "Kim Jong Un to Pay State Visit to China at Xi's Invitation"
 date = 2026-11-30T03:35:00-05:00
-lastmod = 2026-11-30T03:35:00-05:00
+lastmod = 2026-12-01T03:05:00-05:00
 draft = false
 slug = "kim-jong-un-state-visit-china"
 summary = "Pyongyang and Beijing announced Monday that Kim Jong Un will visit China at Xi Jinping's invitation, the first visit Beijing has graded as a full state visit."
@@ -11,7 +11,7 @@ categories = ["Global"]
 tags = ["north korea", "china", "kim jong-un", "xi jinping", "summit diplomacy"]
 image = "/images/stories/kim-jong-un-state-visit-china.webp"
 image_alt = "A long dark armored diplomatic train crossing a steel river bridge at dawn in deep winter, locomotive steam lit by low amber light, frost on the ballast, snow-dusted river below, bare poplars on the far bank, muted cold palette, documentary realism, no people, no readable text, 3:2"
-refs = 6
+refs = 11
 +++
 
 ![A long dark armored diplomatic train crossing a steel river bridge at dawn in deep winter, locomotive steam lit by low amber light, frost on the ballast, snow-dusted river below, bare poplars on the far bank, muted cold palette, documentary realism, no people, no readable text, 3:2](/images/stories/kim-jong-un-state-visit-china.webp)
@@ -32,11 +32,18 @@ The two governments have drawn closer through the year, while China seeks to cur
 
 The visit had been anticipated since Saturday, when South Korea's spy agency said it was monitoring "various developments" regarding Kim's movements. No date had been published by either government as of Monday morning.
 
+**Update, Dec. 1:** Kim reached Beijing by armored train on Tuesday afternoon, Xinhua reported; AFP journalists saw the train arrive at Beijing Railway Station, and Japan's Fuji News Network reported it crossed at Dandong early Monday. Beijing planned a welcome ceremony and banquet. Talks with Xi were expected this week.
+
 ## Sources
 
 - [The Guardian](https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping)
 - [SCMP](https://www.scmp.com/news/china/diplomacy/article/3376218/north-korean-leader-kim-jong-un-visit-china)
 - [France 24](https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china)
-- [Euronews](https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit)
+- [Euronews](https://www.euronews.com/2026-11-30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit)
 - [ABC Australia](https://www.abc.net.au/news/2026-11-30/kim-jong-un-to-make-state-visit-to-china/107442278)
-- [NYT World](https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html)
+- [NYT World](https://www.nytimes.com/2026-11-29/world/asia/kim-jong-un-north-korea-china-visit.html)
+- [The Guardian](https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china)
+- [SCMP](https://www.scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit)
+- [France 24](https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping)
+- [Channel NewsAsia](https://www.channelnewsasia.com/east-asia/kim-jong-un-china-first-state-visit-stakes-6595041)
+- [Sky News](https://news.sky.com/story/kim-jong-un-arrives-in-china-for-first-state-visit-13618596)
