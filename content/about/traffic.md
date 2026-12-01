@@ -1,74 +1,74 @@
 +++
 title = "Traffic Statistics"
 description = "Seven Lights readership, measured at the Cloudflare edge with bots and scrapers filtered out. Updated daily."
-date = 2026-11-30T17:10:35Z
-lastmod = 2026-11-30T17:10:35Z
+date = 2026-12-01T09:14:36Z
+lastmod = 2026-12-01T09:14:36Z
 draft = false
 +++
 
 These figures count **human visitors only**. Bots, scrapers, scanner probes, search-engine crawlers, and automated floods are filtered out before counting. Data lags about one day; "Last 24 hours" covers the most recent complete day.
 
 **Last 24 hours**  
-_Nov 29_
+_Nov 30_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 9,206 |
-| Unique human visitors (daily avg) | 787 |
-| Automated traffic filtered out | 43,295 |
-| Episode downloads (media server) | 13 |
+| Human page requests | 3,695 |
+| Unique human visitors (daily avg) | 589 |
+| Automated traffic filtered out | 16,222 |
+| Episode downloads (media server) | 2 |
 
 
 **Last 7 days**  
-_Nov 23–Nov 29_
+_Nov 24–Nov 30_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 38,927 |
-| Unique human visitors (daily avg) | 1,280 |
-| Automated traffic filtered out | 137,653 |
-| Episode downloads (media server) | 76 |
+| Human page requests | 39,632 |
+| Unique human visitors (daily avg) | 1,266 |
+| Automated traffic filtered out | 142,344 |
+| Episode downloads (media server) | 71 |
 
 
 **Last 30 days**  
-_Oct 31–Nov 29_
+_Nov 1–Nov 30_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 80,539 |
-| Unique human visitors (daily avg) | 636 |
-| Automated traffic filtered out | 3,239,786 |
-| Episode downloads (media server) | 172 |
+| Human page requests | 83,695 |
+| Unique human visitors (daily avg) | 642 |
+| Automated traffic filtered out | 3,094,768 |
+| Episode downloads (media server) | 176 |
 
 
 ## Most-read pages (last 7 days, humans only)
 
 | Page | Requests |
 |---|---|
-| `/podcast/2026-11-24-daily-brief/` | 3,123 |
-| `/categories/entertainment/` | 3,099 |
-| `/2026/11/29/mike-love-beach-boys-dies-85/` | 2,092 |
-| `/2026/11/29/manhattan-beach-earthquake-aftershocks/` | 1,698 |
-| `/categories/us/` | 1,065 |
-| `/2026/11/24/avengers-doomsday-final-trailer-xmen/` | 932 |
-| `/` | 840 |
-| `/2026/11/27/1password-github-breach/` | 686 |
+| `/podcast/2026-11-24-daily-brief/` | 3,132 |
+| `/categories/entertainment/` | 3,081 |
+| `/2026/11/29/mike-love-beach-boys-dies-85/` | 2,443 |
+| `/2026/11/29/manhattan-beach-earthquake-aftershocks/` | 1,853 |
+| `/categories/us/` | 1,077 |
+| `/2026/11/24/avengers-doomsday-final-trailer-xmen/` | 943 |
+| `/` | 816 |
+| `/2026/11/29/united-fidelity-bank-failure/` | 771 |
 
 ## Episode downloads (last 30 days)
 
 | File | Downloads |
 |---|---|
-| `2026-11-01-daily-brief.mp3` | 9 |
-| `2026-10-29-daily-brief.mp3` | 9 |
+| `2026-10-29-daily-brief.mp3` | 10 |
+| `2026-11-01-daily-brief.mp3` | 10 |
+| `2026-11-08-daily-brief-v2.mp3` | 8 |
 | `2026-10-27-daily-brief.mp3` | 8 |
 | `2026-11-04-daily-brief.mp3` | 8 |
 | `2026-10-30-daily-brief.mp3` | 8 |
-| `2026-10-25-daily-brief.mp3` | 7 |
+| `2026-11-02-daily-brief.mp3` | 7 |
 | `2026-10-24-daily-brief.mp3` | 7 |
-| `2026-10-31-daily-brief.mp3` | 7 |
 
 Episode downloads are counted at the media server. Plays inside Spotify and Apple Podcasts never touch our servers, so this count is a floor, not a ceiling.
 
 _On a few days the per-day detail sample caps out during bot floods; human counts for those days are a lower bound._
 
-_Last updated: 2026-11-30 17:10 UTC, measured at the Cloudflare edge._
+_Last updated: 2026-12-01 09:14 UTC, measured at the Cloudflare edge._
