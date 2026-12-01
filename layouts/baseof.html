@@ -25,6 +25,7 @@
     {{ else }}
       <meta name="robots" content="noindex, nofollow">
     {{ end }}
+    {{ partial "newsarticle-schema.html" . }}
     {{ with .Params.author | compare.Default .Site.Params.author }}
       {{- $author := . -}}
       {{- if reflect.IsSlice . -}}
