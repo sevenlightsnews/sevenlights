@@ -12,7 +12,7 @@ Seven Lights is free to read and will stay that way. There are no ads, no sponso
 If the site is useful to you, a donation keeps it running. One-time or monthly, any amount.
 
 <div style="margin: 1.5rem 0;">
-  <a href="https://donate.stripe.com/test_fZu7sDasJdaLcdkcwHbAs00"
+  <a href="https://donate.stripe.com/aFa4gB6E90104EWeQe6Ri01"
      class="dib pa3 white no-underline f5 fw6"
      style="background-color:#0a7a4d;border-radius:4px;display:inline-block;padding:0.75rem 1.5rem;">
     Donate
