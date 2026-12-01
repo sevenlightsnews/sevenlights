@@ -9,7 +9,7 @@ type = "page"
 
 Seven Lights is an independent news site. Each day it publishes a short factual summary of the stories that multiple established news organizations are reporting, with links to that reporting.
 
-There is no advertising on this site: no display ads, no sponsored posts, no affiliate links, no paid placement. There is no opinion, analysis, commentary, or editorial. It is just news, and the reporting it links to is the news itself.
+There is no advertising on this site: no display ads, no sponsored posts, no affiliate links, no paid placement. There is no opinion, analysis, commentary, or editorial. It is just news, and the reporting it links to is the news itself. The site is funded entirely by voluntary reader donations — see [Support Seven Lights](/support/).
 
 ## How a story gets published
 

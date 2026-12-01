@@ -90,6 +90,11 @@ name = "Daily Editions"
 url = "/editions/"
 weight = 13
 
+[[menus.main]]
+name = "Support Seven Lights"
+url = "/support/"
+weight = 14
+
 [outputs]
 home = ["HTML","RSS"]
 
@@ -142,3 +147,8 @@ names = ["Entertainment", "Pop Culture"]
 custom_css = ["custom.css"]
 show_recent_posts = false
 
+
+# Hugo >=0.147 defaults goldmark renderer.unsafe to false, which silently
+# strips raw HTML blocks from markdown content. Restore the classic default.
+[markup.goldmark.renderer]
+  unsafe = true
