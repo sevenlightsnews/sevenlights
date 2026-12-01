@@ -1,0 +1,19 @@
+{{- /* Site-owned sitemap (overrides Hugo's internal default).
+     SEO prune 2026-12-01: only story pages, home, and core pages ship.
+     Editions and podcast pages stay on-site (nav + RSS) but are excluded
+     here so the sitemap signals exactly what we want indexed.
+     NOTE: in the sitemap template context `.Pages` is NOT the page list;
+     iterate .Site.AllPages and filter by kind + path prefix. */ -}}
+{{- $kinds := slice "home" "page" "section" -}}
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{{- range .Site.AllPages }}
+{{- if and (in $kinds .Kind) .Lastmod (not (hasPrefix .RelPermalink "/editions/")) (not (hasPrefix .RelPermalink "/podcast/")) }}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    <lastmod>{{ safeHTML ( .Lastmod.Format "2006-01-02T15:04:05-07:00" ) }}</lastmod>
+  </url>
+{{- end }}
+{{- end }}
+</urlset>

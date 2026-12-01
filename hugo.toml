@@ -4,6 +4,17 @@ title = "Seven Lights"
 
 theme="ananke"
 
+# SEO prune (2026-12-01): tag pages removed site-wide — 1,499 thin
+# auto-generated pages were flooding the sitemap and GSC refused to index
+# them. Front-matter `tags` kept for data/search only. Category term
+# pages still build (nav needs them) but are excluded from the sitemap
+# and carry noindex,follow (see layouts/baseof.html override).
+[taxonomies]
+  category = "categories"
+
+[sitemap]
+  disableKinds = ["taxonomy", "term"]
+
 # Search index: Hugo-native JSON output consumed by Fuse.js on /search/.
 # Generated at build time from content — no external tools, no API keys.
 [outputFormats.searchindex]

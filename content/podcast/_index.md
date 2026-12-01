@@ -1,6 +1,7 @@
 ---
 title: "Podcast"
 description: "The Seven Lights Daily Brief — a short daily news podcast in the professional broadcast tradition: calm, factual, and commercial-free."
+disableKinds: ["sitemap"]
 outputs:
   - html
   - podcast
