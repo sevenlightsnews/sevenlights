@@ -1,7 +1,7 @@
 +++
 title = "Kim Jong Un to Pay State Visit to China at Xi's Invitation"
 date = 2026-11-30T03:35:00-05:00
-lastmod = 2026-12-01T03:05:00-05:00
+lastmod = 2026-12-02T03:10:00-05:00
 draft = false
 slug = "kim-jong-un-state-visit-china"
 summary = "Pyongyang and Beijing announced Monday that Kim Jong Un will visit China at Xi Jinping's invitation, the first visit Beijing has graded as a full state visit."
@@ -11,7 +11,7 @@ categories = ["Global"]
 tags = ["north korea", "china", "kim jong-un", "xi jinping", "summit diplomacy"]
 image = "/images/stories/kim-jong-un-state-visit-china.webp"
 image_alt = "A long dark armored diplomatic train crossing a steel river bridge at dawn in deep winter, locomotive steam lit by low amber light, frost on the ballast, snow-dusted river below, bare poplars on the far bank, muted cold palette, documentary realism, no people, no readable text, 3:2"
-refs = 11
+refs = 15
 +++
 
 ![A long dark armored diplomatic train crossing a steel river bridge at dawn in deep winter, locomotive steam lit by low amber light, frost on the ballast, snow-dusted river below, bare poplars on the far bank, muted cold palette, documentary realism, no people, no readable text, 3:2](/images/stories/kim-jong-un-state-visit-china.webp)
@@ -34,6 +34,8 @@ The visit had been anticipated since Saturday, when South Korea's spy agency sai
 
 **Update, Dec. 1:** Kim reached Beijing by armored train on Tuesday afternoon, Xinhua reported; AFP journalists saw the train arrive at Beijing Railway Station, and Japan's Fuji News Network reported it crossed at Dandong early Monday. Beijing planned a welcome ceremony and banquet. Talks with Xi were expected this week.
 
+**Update, Dec. 2:** Kim and Xi held talks Tuesday at the Great Hall of the People, their eighth meeting and second this year, after Beijing staged a formal welcoming ceremony indoors. Both leaders hailed 2026 as a landmark year in bilateral relations. Xinhua said Xi urged closer solidarity in an international situation "marked by changes and turbulence" and called for exchanges of experience in party and state governance. KCNA quoted Kim as saying the development of relations with China was the "first strategic task" of Pyongyang's foreign policy. In a detail absent from the North Korean account, Xinhua said Kim congratulated Xi on hosting the China-Russia-US summit in Shenzhen last month. Xi said Wednesday that "important agreements" had been reached during the visit, including steps to promote China-North Korea economic and trade ties, France 24 reported. Analysts said the visit, the first graded as a state visit in 44 years, positions Xi to carry Kim's message to Trump at this month's G20 summit in Miami.
+
 ## Sources
 
 - [The Guardian](https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping)
@@ -41,9 +43,13 @@ The visit had been anticipated since Saturday, when South Korea's spy agency sai
 - [France 24](https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china)
 - [Euronews](https://www.euronews.com/2026-11-30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit)
 - [ABC Australia](https://www.abc.net.au/news/2026-11-30/kim-jong-un-to-make-state-visit-to-china/107442278)
-- [NYT World](https://www.nytimes.com/2026-11-29/world/asia/kim-jong-un-north-korea-china-visit.html)
+- [NYT World](https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html)
 - [The Guardian](https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china)
 - [SCMP](https://www.scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit)
 - [France 24](https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping)
 - [Channel NewsAsia](https://www.channelnewsasia.com/east-asia/kim-jong-un-china-first-state-visit-stakes-6595041)
 - [Sky News](https://news.sky.com/story/kim-jong-un-arrives-in-china-for-first-state-visit-13618596)
+- [SCMP](https://www.scmp.com/news/china/diplomacy/article/3376544/xi-jinping-pledges-closer-party-ties-north-korea-during-kim-jong-uns-historic-visit)
+- [Hong Kong Free Press](https://hongkongfp.com/2026/12/01/north-koreas-kim-jong-un-arrives-in-beijing-for-state-visit-with-xi/)
+- [France 24](https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit)
+- [Euronews](https://www.euronews.com/video/2026/12/02/chinas-xi-rolls-out-the-red-carpet-for-kim-jong-un-in-beijing)
