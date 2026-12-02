@@ -31,4 +31,4 @@ Payments are processed by Stripe on their own secure page. Seven Lights never se
 
 Donations do not change what gets published. Story selection follows the published rule on the [about page](/about/) — at least three unrelated news organizations must report an event before it appears here — and no donor, large or small, gets influence over selection, placement, or wording. There is no paid placement of any kind.
 
-If you would rather support the site without money, link to stories, share them, or subscribe to the site's [RSS feeds](/index.xml) — readers arriving through a link or a feed cost the same as readers arriving anywhere else, and they are the reason the site keeps growing.
+If you would rather support the site without money, link to stories, share them, or subscribe to the site's [RSS feeds](/feeds/) — readers arriving through a link or a feed cost the same as readers arriving anywhere else, and they are the reason the site keeps growing.

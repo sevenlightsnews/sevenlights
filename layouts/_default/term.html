@@ -32,6 +32,9 @@
         {{ with $cats }}{{ if gt (len (index . 0).names) 1 }}&middot; also includes stories filed under: {{ delimit (after 1 (index . 0).names) ", " }}{{ end }}{{ end }}
       </p>{{ end }}
       {{ partials.Include "sevenlights-dateline.html" (dict "pages" $pages) }}
+      {{ with .OutputFormats.Get "rss" }}
+      <p class="sevenlights-cattotal"><a href="{{ .RelPermalink }}">RSS feed for this category</a> — every story here, straight to your reader. No tracking.</p>
+      {{ end }}
     </header>
 
     {{ if not $pages }}

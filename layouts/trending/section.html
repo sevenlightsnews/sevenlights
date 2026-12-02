@@ -1,0 +1,27 @@
+{{- /* Trending page (2026-12-02): stories from the last 3 days ranked by
+       breadth of coverage. Same ranking as /trending/index.xml. */ -}}
+{{ define "main" }}
+  {{ $window := now.AddDate 0 0 -3 }}
+  {{ $pages := where (where site.RegularPages "Section" "stories") "Date" "gt" $window }}
+  {{ $sorted := first 20 (sort $pages "Params.refs" "desc") }}
+  <div class="sevenlights-category">
+    <header class="sevenlights-category-header">
+      <h1 class="sevenlights-category-title">Trending</h1>
+      <p class="sevenlights-cattotal">The stories the most independent publications are reporting right now
+        &middot; last 3 days &middot; <a href="/trending/index.xml">RSS feed</a></p>
+    </header>
+    {{ if not $sorted }}
+      <p class="sevenlights-empty">No stories in the last three days yet.</p>
+    {{ end }}
+    {{ range $i, $p := $sorted }}
+      <article class="sevenlights-daygroup">
+        <h2 class="sevenlights-dayhead">
+          <span class="sevenlights-today-tag">{{ add $i 1 }}</span> —
+          <a class="no-underline" href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>
+          <span class="sevenlights-daycount">{{ $p.Params.refs | default 0 }} publications</span>
+        </h2>
+        <p>{{ $p.Description }}</p>
+      </article>
+    {{ end }}
+  </div>
+{{ end }}

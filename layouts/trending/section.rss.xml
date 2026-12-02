@@ -1,0 +1,31 @@
+{{- /* Trending RSS feed (2026-12-02): stories from the last 3 days ranked by
+       breadth of coverage (`refs` = number of independent publications with a
+       source link on the story). Rebuilt on every daily deploy. */ -}}
+{{- $window := now.AddDate 0 0 -3 -}}
+{{- $pages := where (where site.RegularPages "Section" "stories") "Date" "gt" $window -}}
+{{- $sorted := sort $pages "Params.refs" "desc" -}}
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safe.HTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.Title }} — Trending</title>
+    <link>{{ .Permalink }}</link>
+    <pubDate>{{ now.Format "Mon, 02 Jan 06 15:04:05 -0700" }}</pubDate>
+    <generator>Seven Lights</generator>
+    <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <lastBuildDate>{{ now.Format "Mon, 02 Jan 06 15:04:05 -0700" }}</lastBuildDate>
+    <description>Stories gaining the most coverage right now, ranked by the number of independent publications reporting each story.</description>
+    <atom:link href="{{ "/trending/index.xml" | relURL }}" rel="self" type="application/rss+xml" />
+    {{- range first 20 $sorted }}
+    <item>
+      <title>{{ .Title }}</title>
+      <link>{{ .Permalink }}</link>
+      <pubDate>{{ .Date.Format "Mon, 02 Jan 06 15:04:05 -0700" }}</pubDate>
+      <guid>{{ .Permalink }}</guid>
+      <description>{{ printf "Covered by %d independent publications. %s" (.Params.refs | default 0) .Description | html }}</description>
+      {{- range .Params.categories }}
+      <category>{{ . }}</category>
+      {{- end }}
+    </item>
+    {{- end }}
+  </channel>
+</rss>

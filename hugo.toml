@@ -97,6 +97,8 @@ weight = 14
 
 [outputs]
 home = ["HTML","RSS"]
+# Trending section publishes an RSS feed ranked by coverage breadth (2026-12-02).
+trending = ["HTML","RSS"]
 
 [params]
 description = "Independent news and analysis."
