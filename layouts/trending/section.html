@@ -1,17 +1,30 @@
-{{- /* Trending page (2026-12-02): stories from the last 3 days ranked by
-       breadth of coverage. Same ranking as /trending/index.xml. */ -}}
+{{- /* Trending page (2026-12-02): top 5 stories by breadth of coverage.
+       Window starts at 3 days and widens (7d, 14d, all) until at least 5
+       stories are available — a trending list shorter than 5 reads as thin. */ -}}
 {{ define "main" }}
-  {{ $window := now.AddDate 0 0 -3 }}
-  {{ $pages := where (where site.RegularPages "Section" "stories") "Date" "gt" $window }}
-  {{ $sorted := first 20 (sort $pages "Params.refs" "desc") }}
+  {{ $pages := where (where site.RegularPages "Section" "stories") "Date" "gt" (now.AddDate 0 0 -3) }}
+  {{ $windowlabel := "last 3 days" }}
+  {{ if lt (len $pages) 5 }}
+    {{ $pages = where (where site.RegularPages "Section" "stories") "Date" "gt" (now.AddDate 0 0 -7) }}
+    {{ $windowlabel = "last 7 days" }}
+  {{ end }}
+  {{ if lt (len $pages) 5 }}
+    {{ $pages = where (where site.RegularPages "Section" "stories") "Date" "gt" (now.AddDate 0 0 -14) }}
+    {{ $windowlabel = "last 14 days" }}
+  {{ end }}
+  {{ if lt (len $pages) 5 }}
+    {{ $pages = where site.RegularPages "Section" "stories" }}
+    {{ $windowlabel = "all recent stories" }}
+  {{ end }}
+  {{ $sorted := first 5 (sort $pages "Params.refs" "desc") }}
   <div class="sevenlights-category">
     <header class="sevenlights-category-header">
       <h1 class="sevenlights-category-title">Trending</h1>
       <p class="sevenlights-cattotal">The stories the most independent publications are reporting right now
-        &middot; last 3 days &middot; <a href="/trending/index.xml">RSS feed</a></p>
+        &middot; {{ $windowlabel }} &middot; <a href="/trending/index.xml">RSS feed</a></p>
     </header>
     {{ if not $sorted }}
-      <p class="sevenlights-empty">No stories in the last three days yet.</p>
+      <p class="sevenlights-empty">No stories published yet.</p>
     {{ end }}
     {{ range $i, $p := $sorted }}
       <article class="sevenlights-daygroup">

@@ -1,9 +1,18 @@
-{{- /* Trending RSS feed (2026-12-02): stories from the last 3 days ranked by
-       breadth of coverage (`refs` = number of independent publications with a
-       source link on the story). Rebuilt on every daily deploy. */ -}}
-{{- $window := now.AddDate 0 0 -3 -}}
-{{- $pages := where (where site.RegularPages "Section" "stories") "Date" "gt" $window -}}
-{{- $sorted := sort $pages "Params.refs" "desc" -}}
+{{- /* Trending RSS feed (2026-12-02): top 5 stories ranked by breadth of
+       coverage (`refs` = independent publications with a source link).
+       Window starts at 3 days, widens (7d, 14d, all) until >=5 stories.
+       Rebuilt on every daily deploy. */ -}}
+{{- $pages := where (where site.RegularPages "Section" "stories") "Date" "gt" (now.AddDate 0 0 -3) -}}
+{{- if lt (len $pages) 5 -}}
+  {{- $pages = where (where site.RegularPages "Section" "stories") "Date" "gt" (now.AddDate 0 0 -7) -}}
+{{- end -}}
+{{- if lt (len $pages) 5 -}}
+  {{- $pages = where (where site.RegularPages "Section" "stories") "Date" "gt" (now.AddDate 0 0 -14) -}}
+{{- end -}}
+{{- if lt (len $pages) 5 -}}
+  {{- $pages = where site.RegularPages "Section" "stories" -}}
+{{- end -}}
+{{- $sorted := first 5 (sort $pages "Params.refs" "desc") -}}
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safe.HTML }}
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>

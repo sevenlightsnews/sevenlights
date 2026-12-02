@@ -10,7 +10,7 @@ RSS is the most private way to follow Seven Lights: a feed reader pulls the text
 **All news** — every story the moment it publishes:
 [https://sevenlights.org/index.xml](https://sevenlights.org/index.xml)
 
-**Trending** — the stories the most independent publications are reporting right now (last 3 days, ranked by breadth of coverage):
+**Trending** — the five stories the most independent publications are reporting right now (top 5 by breadth of coverage):
 [https://sevenlights.org/trending/index.xml](https://sevenlights.org/trending/index.xml)
 
 **Categories** — one feed per section:
