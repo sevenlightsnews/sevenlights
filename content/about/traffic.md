@@ -1,8 +1,8 @@
 +++
 title = "Traffic Statistics"
 description = "Seven Lights readership, measured at the Cloudflare edge with bots and scrapers filtered out. Updated daily."
-date = 2026-12-02T09:09:39Z
-lastmod = 2026-12-02T09:09:39Z
+date = 2026-12-02T17:10:11Z
+lastmod = 2026-12-02T17:10:11Z
 draft = false
 +++
 
@@ -13,10 +13,10 @@ _Dec 1_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 6,577 |
-| Unique human visitors (daily avg) | 1,334 |
-| Automated traffic filtered out | 34,351 |
-| Episode downloads (media server) | 2 |
+| Human page requests | 6,393 |
+| Unique human visitors (daily avg) | 399 |
+| Automated traffic filtered out | 34,535 |
+| Episode downloads (media server) | 6 |
 
 
 **Last 7 days**  
@@ -24,10 +24,10 @@ _Nov 25–Dec 1_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 38,201 |
-| Unique human visitors (daily avg) | 1,346 |
-| Automated traffic filtered out | 149,267 |
-| Episode downloads (media server) | 68 |
+| Human page requests | 38,150 |
+| Unique human visitors (daily avg) | 1,334 |
+| Automated traffic filtered out | 149,318 |
+| Episode downloads (media server) | 72 |
 
 
 **Last 30 days**  
@@ -35,23 +35,23 @@ _Nov 2–Dec 1_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 89,430 |
-| Unique human visitors (daily avg) | 675 |
-| Automated traffic filtered out | 2,640,714 |
-| Episode downloads (media server) | 177 |
+| Human page requests | 89,455 |
+| Unique human visitors (daily avg) | 648 |
+| Automated traffic filtered out | 2,640,689 |
+| Episode downloads (media server) | 181 |
 
 
 ## Most-read pages (last 7 days, humans only)
 
 | Page | Requests |
 |---|---|
-| `/2026/11/29/mike-love-beach-boys-dies-85/` | 2,446 |
+| `/2026/11/29/mike-love-beach-boys-dies-85/` | 2,447 |
 | `/2026/12/01/anthropic-delays-model-training-safety/` | 2,397 |
-| `/categories/entertainment/` | 2,092 |
-| `/2026/11/29/manhattan-beach-earthquake-aftershocks/` | 1,855 |
-| `/categories/us/` | 1,074 |
+| `/categories/entertainment/` | 2,094 |
+| `/2026/11/29/manhattan-beach-earthquake-aftershocks/` | 1,856 |
+| `/categories/us/` | 1,075 |
 | `/` | 871 |
-| `/2026/11/29/united-fidelity-bank-failure/` | 775 |
+| `/2026/11/29/united-fidelity-bank-failure/` | 776 |
 | `/2026/11/27/1password-github-breach/` | 687 |
 
 ## Episode downloads (last 30 days)
@@ -71,4 +71,4 @@ Episode downloads are counted at the media server. Plays inside Spotify and Appl
 
 _On a few days the per-day detail sample caps out during bot floods; human counts for those days are a lower bound._
 
-_Last updated: 2026-12-02 09:09 UTC, measured at the Cloudflare edge._
+_Last updated: 2026-12-02 17:10 UTC, measured at the Cloudflare edge._
