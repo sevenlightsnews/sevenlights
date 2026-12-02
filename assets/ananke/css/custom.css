@@ -671,3 +671,30 @@
 .sevenlights-footer-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; }
 .sevenlights-footer-links a { color: rgba(255, 255, 255, 0.7); text-decoration: none; font-size: 0.92rem; }
 .sevenlights-footer-links a:hover { color: #fff; text-decoration: underline; }
+
+/* Month-collapsed day nav (2026-12-02): accordion on all screens,
+   sticky left sidebar on desktop. Pure <details> — no JS. */
+.sevenlights-daynav { margin: 0.75rem 0 1rem; }
+.sevenlights-daynav-label { display: block; color: #666; margin-bottom: 0.4rem; }
+.sevenlights-daynav-month { margin-bottom: 0.3rem; }
+.sevenlights-daynav-month summary {
+  cursor: pointer; font-weight: 700; color: #101c33; font-size: 0.95rem;
+  list-style: none; user-select: none;
+}
+.sevenlights-daynav-month summary::-webkit-details-marker { display: none; }
+.sevenlights-daynav-month summary::after { content: " \25B8"; color: #8a6d1e; }
+.sevenlights-daynav-month[open] summary::after { content: " \25BE"; }
+.sevenlights-daynav-days {
+  display: flex; flex-wrap: wrap; gap: 0.3rem 0.6rem;
+  padding: 0.35rem 0 0.15rem 0.75rem;
+}
+.sevenlights-daynav-days .sevenlights-daynav-link { font-size: 0.9rem; }
+@media (min-width: 1024px) {
+  .sevenlights-catbody { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 2rem; align-items: start; }
+  .sevenlights-daynav {
+    position: sticky; top: 56px;
+    max-height: calc(100vh - 72px); overflow-y: auto;
+    border-right: 1px solid #e2ddd2; padding-right: 1rem;
+  }
+  .sevenlights-daynav-days { flex-direction: column; gap: 0.25rem; }
+}
