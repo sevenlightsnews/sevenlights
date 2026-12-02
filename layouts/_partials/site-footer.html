@@ -1,17 +1,17 @@
-{{/* Site-owned footer override (editor, 2026-12-01): copy of the Ananke
-     theme footer with a Support link added. Theme files are never touched;
-     Hugo's lookup order prefers layouts/_partials/ over the theme. */}}
-<footer class="{{ .Site.Params.background_color_class | compare.Default "bg-black" }} bottom-0 w-100 pa3" role="contentinfo">
-  <div class="flex justify-between">
-  <a class="f4 fw4 hover-white white-70 dn dib-ns pv2 ph3 no-underline" href="{{ .Site.Home.Permalink }}" >
-    &copy; {{ with .Site.Copyright | compare.Default .Site.Title }} {{ . | safe.HTML }} {{ now.Format "2006"}} {{ end }}
-  </a>
-  <div>
-    <a class="f4 fw4 hover-white white-70 dn dib-ns pv2 ph3 no-underline" href="/feeds/">Feeds</a>
-    <a class="f4 fw4 hover-white white-70 dn dib-ns pv2 ph3 no-underline" href="/trending/">Trending</a>
-    <a class="f4 fw4 hover-white white-70 dn dib-ns pv2 ph3 no-underline" href="/support/">Support</a>
-    <a class="f4 fw4 hover-white white-70 dn dib-ns pv2 ph3 no-underline" href="/about/traffic/">Traffic</a>
-  </div>
+{{/* Site-owned footer override (editor, 2026-12-01; restyled 2026-12-02):
+     brand-navy footer with links visible on ALL viewports — the Ananke
+     original used bg-black + `dn dib-ns` (links hidden on mobile), which
+     rendered as an empty black bar on phones. Theme files never touched. */}}
+<footer class="sevenlights-footer" role="contentinfo">
+  <div class="sevenlights-footer-inner">
+    <a class="sevenlights-footer-brand" href="{{ .Site.Home.Permalink }}">&copy; {{ .Site.Title }} {{ now.Format "2006" }}</a>
+    <nav class="sevenlights-footer-links" aria-label="Site">
+      <a href="/feeds/">Feeds</a>
+      <a href="/trending/">Trending</a>
+      <a href="/about/">About</a>
+      <a href="/support/">Support</a>
+      <a href="/about/traffic/">Traffic</a>
+    </nav>
     <div>{{ partials.IncludeCached "social/follow.html" . }}</div>
   </div>
 </footer>

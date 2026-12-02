@@ -3,14 +3,18 @@
      Story pages, section pages, navigation, footer and metadata stay Ananke.
 
      Front page (editor rules, 2026-10-22; layout updated 2026-10-28;
-     thumbnails re-added at the editor's request 2026-10-31; follow-up
-     "Updated" stories included at the editor's request 2026-11-05):
-       - the day's date and time (server-rendered at build, refreshed live by JS)
-       - every category lists ALL of today's stories as a thumbnail (the story's
-         own `image` front-matter) beside the title link — no summaries, no
-         story counts — PLUS stories whose follow-up notes were updated within
-         the last 48 hours, marked with an "Updated" pill. Order: highest `refs`
-         front-matter value (source-link count) first, newest first on ties. */}}
+     thumbnails re-added 2026-10-31; "Updated" stories 2026-11-05;
+     front-page discipline sprint 2026-12-02, Semafor-pattern borrow):
+       - the day's date and time (server-rendered at build)
+       - sticky category bar under the hero (7 categories + Trending)
+       - LEAD story: today's highest-`refs` story gets a large type treatment
+       - "At a glance": numbered top-5 by `refs` (publications reporting)
+       - every category lists ALL of today's stories as a thumbnail beside the
+         title link + a meta line ("N publications · 9:12 AM") — plus follow-up
+         updates within 48h marked with an "Updated" pill.
+       - rows without an image keep the thumbnail rail (placeholder block) so
+         the text column stays aligned.
+     Order everywhere: highest `refs` (source-link count) first, newest on ties. */}}
 
 {{ define "header" }}
   <header class="sevenlights-hero">
@@ -31,14 +35,64 @@
 {{ end }}
 
 {{ define "main" }}
+  {{ $today := now.Format "2006-01-02" }}
+  {{ $since := now.AddDate 0 0 -2 }}
+  {{ $allstories := where site.RegularPages "Section" "stories" }}
+  {{ $allToday := slice }}
+  {{ range $allstories }}
+    {{ $isToday := eq (.Date.Format "2006-01-02") $today }}
+    {{ $isRecentUpdate := and (ne .Lastmod.Unix .Date.Unix) (.Lastmod.After $since) }}
+    {{ if or $isToday $isRecentUpdate }}{{ $allToday = $allToday | append . }}{{ end }}
+  {{ end }}
+  {{ $ranked := sort $allToday "Params.refs" "desc" }}
+
+  <nav class="sevenlights-stickynav" aria-label="Sections">
+    <a class="sevenlights-stickynav-home" href="/">Home</a>
+    {{ range $c := site.Params.siteCategories }}
+      <a href="/categories/{{ $c.term }}/">{{ $c.label }}</a>
+    {{ end }}
+    <a href="/trending/">Trending</a>
+  </nav>
+
   <div class="sevenlights-home">
     {{ with .Content }}
       <div class="sevenlights-home-intro nested-links">{{ . }}</div>
     {{ end }}
 
-    {{ $today := now.Format "2006-01-02" }}
-    {{ $since := now.AddDate 0 0 -2 }}
-    {{ $allstories := where site.RegularPages "Section" "stories" }}
+    {{ with $ranked }}
+      {{ $lead := index . 0 }}
+      <section class="sevenlights-lead" aria-label="Top story">
+        {{ with index $lead.Params.categories 0 }}
+          <a class="sevenlights-lead-kicker" href="/categories/{{ . | urlize }}/">{{ . }}</a>
+        {{ end }}
+        <h2 class="sevenlights-lead-title">
+          <a href="{{ $lead.RelPermalink }}">{{ $lead.Title }}</a>
+        </h2>
+        {{ with $lead.Params.image }}
+          <a class="sevenlights-lead-imglink" href="{{ $lead.RelPermalink }}" tabindex="-1" aria-hidden="true">
+            <img class="sevenlights-lead-img" src="{{ . }}" width="800" height="340" alt="" fetchpriority="high" decoding="async">
+          </a>
+        {{ end }}
+        <p class="sevenlights-meta">
+          {{ with $lead.Params.refs }}{{ . }} publications reporting{{ end }}
+          {{ if $lead.Params.refs }} &middot; {{ end }}{{ ($lead.Date | time.In "America/New_York") | time.Format "3:04 PM" }}
+          {{ if ne $lead.Lastmod.Unix $lead.Date.Unix }} &middot; <span class="sevenlights-pill">Updated</span>{{ end }}
+        </p>
+      </section>
+
+      <section class="sevenlights-glance" aria-label="At a glance">
+        <h2 class="sevenlights-glance-head">At a glance <span class="sevenlights-glance-sub">— the five stories the most publications are reporting</span></h2>
+        <ol class="sevenlights-glance-list">
+          {{ range first 5 $ranked }}
+            <li>
+              <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+              <span class="sevenlights-meta">{{ with .Params.refs }}{{ . }} pubs{{ end }} &middot; {{ index .Params.categories 0 }}</span>
+            </li>
+          {{ end }}
+        </ol>
+      </section>
+    {{ end }}
+
     {{ range $c := site.Params.siteCategories }}
       {{ $catpages := where $allstories "Params.categories" "intersect" $c.names }}
       {{ $todays := slice }}
@@ -58,11 +112,18 @@
               <li class="sevenlights-titleitem">
                 {{ with $story.Params.image }}
                   <a class="sevenlights-thumblink" href="{{ $story.RelPermalink }}" tabindex="-1" aria-hidden="true">
-                    <img class="sevenlights-thumb" src="{{ . }}" width="160" height="67" alt="" loading="lazy" decoding="async">
+                    <img class="sevenlights-thumb" src="{{ . }}" width="160" height="90" alt="" loading="lazy" decoding="async">
                   </a>
+                {{ else }}
+                  <span class="sevenlights-thumb sevenlights-thumbph" aria-hidden="true"></span>
                 {{ end }}
-                <a class="sevenlights-titlelink" href="{{ $story.RelPermalink }}">{{ $story.Title }}</a>
-                {{ if ne $story.Lastmod.Unix $story.Date.Unix }}<span class="sevenlights-pill">Updated</span>{{ end }}
+                <div class="sevenlights-titletext">
+                  <a class="sevenlights-titlelink" href="{{ $story.RelPermalink }}">{{ $story.Title }}</a>
+                  <p class="sevenlights-meta">
+                    {{ with $story.Params.refs }}{{ . }} publications &middot; {{ end }}{{ ($story.Date | time.In "America/New_York") | time.Format "3:04 PM" }}
+                    {{ if ne $story.Lastmod.Unix $story.Date.Unix }} &middot; <span class="sevenlights-pill">Updated</span>{{ end }}
+                  </p>
+                </div>
               </li>
             {{ end }}
           </ul>

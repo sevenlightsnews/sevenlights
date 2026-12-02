@@ -254,7 +254,7 @@
 }
 .sevenlights-titleitem {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 0.75rem;
   padding: 0.3rem 0;
   border-bottom: 1px solid #efe9dd;
@@ -264,13 +264,16 @@
 .sevenlights-thumb {
   display: block;
   width: 160px;
-  height: 67px;
+  height: 90px;
   object-fit: cover;
   border-radius: 3px;
 }
+/* Rows without an image keep the rail so the text column stays aligned. */
+.sevenlights-thumbph { background: linear-gradient(135deg, #f4efe6, #e6dcc8); }
+.sevenlights-titletext { flex: 1 1 auto; min-width: 0; }
 .sevenlights-titleitem:hover .sevenlights-thumb { opacity: 0.85; }
 @media (max-width: 480px) {
-  .sevenlights-thumb { width: 110px; height: 46px; }
+  .sevenlights-thumb { width: 110px; height: 62px; }
 }
 .sevenlights-titlelink {
   color: #1a1a1a;
@@ -570,3 +573,101 @@
 @media (max-width: 480px) {
   .sevenlights-updated-meta { white-space: normal; }
 }
+
+/* ---------- Front-page discipline sprint (2026-12-02) ---------- */
+/* Sticky section bar under the hero (mobile-first horizontal scroller). */
+.sevenlights-stickynav {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  background: #101c33;
+  padding: 0.55rem 1rem;
+  white-space: nowrap;
+  font-size: 0.9rem;
+}
+.sevenlights-stickynav a {
+  color: rgba(255, 255, 255, 0.82);
+  text-decoration: none;
+}
+.sevenlights-stickynav a:hover { color: #fff; text-decoration: underline; }
+.sevenlights-stickynav-home { font-weight: 700; }
+
+/* Lead story: today's highest-refs story, dominant type. */
+.sevenlights-lead {
+  padding: 1.25rem 0 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #101c33;
+}
+.sevenlights-lead-kicker {
+  display: inline-block;
+  color: #7a5c1e;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  text-decoration: none;
+}
+.sevenlights-lead-kicker:hover { text-decoration: underline; }
+.sevenlights-lead-title { margin: 0.25rem 0 0.6rem; font-size: clamp(1.4rem, 3.4vw, 2.05rem); line-height: 1.22; }
+.sevenlights-lead-title a { color: #1a1a1a; text-decoration: none; }
+.sevenlights-lead-title a:hover { color: #7a5c1e; text-decoration: underline; }
+.sevenlights-lead-imglink { display: block; line-height: 0; margin-bottom: 0.5rem; }
+.sevenlights-lead-img {
+  width: 100%;
+  max-width: 800px;
+  max-height: 340px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* "At a glance" numbered digest — Semafor-pattern module. */
+.sevenlights-glance {
+  margin: 0 0 1.25rem;
+  padding: 0.8rem 1rem;
+  background: #f4efe6;
+  border-radius: 4px;
+}
+.sevenlights-glance-head {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+.sevenlights-glance-sub {
+  color: #777;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.85rem;
+}
+.sevenlights-glance-list { list-style: decimal; margin: 0; padding-left: 1.4rem; }
+.sevenlights-glance-list li { padding: 0.22rem 0; }
+.sevenlights-glance-list a { color: #1a1a1a; font-weight: 600; text-decoration: none; }
+.sevenlights-glance-list a:hover { color: #7a5c1e; text-decoration: underline; }
+.sevenlights-glance-list .sevenlights-meta { color: #777; font-size: 0.78rem; }
+
+/* Metadata line under story rows (credibility: who's reporting, when). */
+.sevenlights-meta { margin: 0.15rem 0 0; font-size: 0.78rem; color: #777; }
+.sevenlights-meta .sevenlights-pill { vertical-align: 0.1rem; }
+
+/* Footer: brand navy, links visible on every viewport (fixes the
+   bg-black + dn-dib-ns empty black bar on mobile). */
+.sevenlights-footer { background: #101c33; color: rgba(255, 255, 255, 0.7); padding: 0.9rem 1rem; }
+.sevenlights-footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+  max-width: 60rem;
+  margin: 0 auto;
+}
+.sevenlights-footer-brand { color: rgba(255, 255, 255, 0.85); text-decoration: none; font-weight: 600; }
+.sevenlights-footer-brand:hover { color: #fff; }
+.sevenlights-footer-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; }
+.sevenlights-footer-links a { color: rgba(255, 255, 255, 0.7); text-decoration: none; font-size: 0.92rem; }
+.sevenlights-footer-links a:hover { color: #fff; text-decoration: underline; }
