@@ -1,7 +1,7 @@
 +++
 title = "Nvidia's Huang to Testify Before Three House Panels as He Rebuilds Compliance"
 date = 2026-12-01T03:05:00-05:00
-lastmod = 2026-12-02T03:10:00-05:00
+lastmod = 2026-12-03T03:25:00-05:00
 draft = false
 slug = "huang-congress-testimony-nvidia-compliance"
 summary = "Nvidia's newly reinstated chief executive will answer questions from three House panels this week about how advanced chips reached China, a day after the company said its new compliance chief will report to him."
@@ -11,7 +11,7 @@ categories = ["Business"]
 tags = ["nvidia", "jensen huang", "corporate governance", "compliance", "semiconductor industry"]
 image = "/images/stories/huang-congress-testimony-nvidia-compliance.webp"
 image_alt = "Close view of a graphics processing circuit board on an antistatic mat in a clean server-room aisle, rows of rack servers with faint green indicator lights receding into darkness, cool blue light, documentary realism, no people, no readable text, 3:2"
-refs = 11
+refs = 12
 +++
 
 ![Close view of a graphics processing circuit board on an antistatic mat in a clean server-room aisle, rows of rack servers with faint green indicator lights receding into darkness, cool blue light, documentary realism, no people, no readable text, 3:2](/images/stories/huang-congress-testimony-nvidia-compliance.webp)
@@ -30,6 +30,8 @@ Huang's testimony is expected behind closed doors.
 
 **Update, Dec. 2:** Huang submitted to a marathon closed-door interview of about 12 hours with House committees on Tuesday. The Republican chairman of one panel accused Huang of "willful blindness" on chips and national security, CNBC reported. Two Republican committee chairs emerged questioning his grasp of national-security risks, and a top House Republican said Huang "recanted" his prior position that there had been little or no chip smuggling into China, Axios reported. That Republican said Huang answered many questions with "I don't know" or "I don't recall," including on the business model of Megaspeed, the Chinese reseller at the center of the smuggling inquiries. Huang told lawmakers Nvidia did not believe the chips it sold would reach China, and that the government never warned him about the potential espionage concerns, MarketWatch reported. Representatives Brian Mast and John Moolenaar, chairman of the House Select Committee on the Chinese Communist Party, spoke to reporters after meeting Huang on Tuesday. The California attorney general was preparing an aggressive probe of Huang and the company, CBS News reported.
 
+**Update, Dec. 3:** The chairman of the House Intelligence Committee, Representative Rick Crawford, sent Huang a letter Wednesday requesting that he appear at a classified hearing on December 9 to discuss Nvidia's security protocols and the intelligence community's role in protecting cutting-edge American technology. Huang faces a public hearing before the Senate Banking Committee on Thursday. The transcript of Tuesday's closed-door interview is expected to be released midweek, the House select committee on China said. Representative Gregory Meeks said Huang had received guidance from the White House about his testimony, Axios reported.
+
 ## Sources
 
 - [The Guardian](https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels)
@@ -41,4 +43,5 @@ Huang's testimony is expected behind closed doors.
 - [The Wall Street Journal](https://www.wsj.com/politics/policy/five-takeaways-from-jensen-huangs-marathon-interview-with-lawmakers-b315b4b4?mod=pls_whats_news_us_business_f)
 - [MarketWatch](https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories)
 - [NPR](https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings)
-- [Axios](https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling)
+- [Axios](https://www.axios.com/2026-12-02/jensen-huang-nvidia-gop-rebuke-china-smuggling)
+- [The Washington Examiner](https://www.washingtonexaminer.com/news/house/4821080/intelligence-chairman-requests-classified-hearing-jensen-huang/)

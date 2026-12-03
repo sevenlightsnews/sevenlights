@@ -1,7 +1,7 @@
 +++
 title = "Federal Judge Halts Firing-Squad Execution of Fort Hood Shooter"
 date = 2026-12-01T03:05:00-05:00
-lastmod = 2026-12-01T03:05:00-05:00
+lastmod = 2026-12-03T03:25:00-05:00
 draft = false
 slug = "nidal-hasan-execution-stayed-federal-judge"
 summary = "A federal judge in Kansas stayed the firing-squad execution of Nidal Hasan, scheduled for Thursday, giving the Fort Hood shooter time to challenge his death sentence."
@@ -11,7 +11,7 @@ categories = ["US"]
 tags = ["fort hood", "nidal hasan", "death penalty", "military justice", "federal courts"]
 image = "/images/stories/nidal-hasan-execution-stayed-federal-judge.webp"
 image_alt = "A federal courthouse exterior in a midwestern American city on a grey winter afternoon, wet granite steps and bronze doors, a black government van behind metal barricades, bare trees and furled flags, muted stone palette, documentary realism, no people, no readable text, 3:2"
-refs = 6
+refs = 11
 +++
 
 ![A federal courthouse exterior in a midwestern American city on a grey winter afternoon, wet granite steps and bronze doors, a black government van behind metal barricades, bare trees and furled flags, muted stone palette, documentary realism, no people, no readable text, 3:2](/images/stories/nidal-hasan-execution-stayed-federal-judge.webp)
@@ -30,6 +30,8 @@ The case drew national attention after Defense Secretary Pete Hegseth said last 
 
 The Army now must decide whether to press the appeal or wait for Hasan's petition. The stay holds unless a higher court lifts it. No new execution date has been set.
 
+**Update, Dec. 3:** A three-judge panel of the Tenth Circuit Court of Appeals lifted the stay on Wednesday, ruling that the district court committed a legal error and "thus abused its discretion" in pausing the execution so that Hasan could seek to overturn his death sentence. The panel wrote that the "government's interest in implementing Hasan's sentence is magnified by the heinous nature of his crimes," and that "unduly delaying his scheduled execution would frustrate the death penalty by undermining its retributive and deterrent functions." Acting army secretary Adam Telle said the execution by firing squad would now take place at Fort Hood on Saturday, December 5, at 1 p.m. Central time, pushed back from Thursday "due to court proceedings and to allow for survivor and family witness travel." Hasan, assisted by American Civil Liberties Union lawyers, filed an emergency request with the Supreme Court to stay the execution. The application remained pending before the high court.
+
 ## Sources
 
 - [The Guardian](https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter)
@@ -37,4 +39,9 @@ The Army now must decide whether to press the appeal or wait for Hasan's petitio
 - [France 24](https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution)
 - [Euronews](https://www.euronews.com/2026/12/01/us-judge-pauses-scheduled-firing-squad-execution-of-fort-hood-shooter)
 - [BBC](https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&amp;at_campaign=rss)
-- [Al Jazeera](https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss)
+- [Al Jazeera](https://www.aljazeera.com/news/2026-11-30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss)
+- [The Guardian](https://www.theguardian.com/us-news/2026/dec/02/fort-hood-shooter-execution-appeals-court-decision)
+- [The Hill](https://thehill.com/regulation/court-battles/6255561-appeals-court-allows-hasan-execution/)
+- [NBC News](https://www.nbcnews.com/politics/national-security/federal-appeals-court-rules-firing-squad-execution-nidal-hasan-back-rcna610968)
+- [CBS News](https://www.cbsnews.com/video/fort-hood-shooters-execution-firing-squad-can-move-forward-court-rules/)
+- [The New York Times](https://www.nytimes.com/2026-12-02/us/politics/nidal-hasan-execution-death-sentence.html)
