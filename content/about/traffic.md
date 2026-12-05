@@ -1,8 +1,8 @@
 +++
 title = "Traffic Statistics"
 description = "Seven Lights readership, measured at the Cloudflare edge with bots and scrapers filtered out. Updated daily."
-date = 2026-12-05T09:04:44Z
-lastmod = 2026-12-05T09:04:44Z
+date = 2026-12-05T17:10:15Z
+lastmod = 2026-12-05T17:10:15Z
 draft = false
 +++
 
@@ -13,10 +13,10 @@ _Dec 4_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 1,904 |
+| Human page requests | 1,903 |
 | Unique human visitors (daily avg) | 850 |
-| Automated traffic filtered out | 5,608 |
-| Episode downloads (media server) | 0 |
+| Automated traffic filtered out | 5,609 |
+| Episode downloads (media server) | 3 |
 
 
 **Last 7 days**  
@@ -24,10 +24,10 @@ _Nov 28–Dec 4_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 30,259 |
-| Unique human visitors (daily avg) | 1,074 |
-| Automated traffic filtered out | 131,965 |
-| Episode downloads (media server) | 76 |
+| Human page requests | 30,770 |
+| Unique human visitors (daily avg) | 1,089 |
+| Automated traffic filtered out | 131,456 |
+| Episode downloads (media server) | 79 |
 
 
 **Last 30 days**  
@@ -35,10 +35,10 @@ _Nov 5–Dec 4_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 95,339 |
-| Unique human visitors (daily avg) | 665 |
-| Automated traffic filtered out | 2,492,179 |
-| Episode downloads (media server) | 203 |
+| Human page requests | 94,448 |
+| Unique human visitors (daily avg) | 701 |
+| Automated traffic filtered out | 2,493,172 |
+| Episode downloads (media server) | 206 |
 
 
 ## Most-read pages (last 7 days, humans only)
@@ -48,11 +48,11 @@ _Nov 5–Dec 4_
 | `/2026/11/29/mike-love-beach-boys-dies-85/` | 2,458 |
 | `/2026/12/01/anthropic-delays-model-training-safety/` | 2,411 |
 | `/2026/11/29/manhattan-beach-earthquake-aftershocks/` | 1,867 |
-| `/categories/entertainment/` | 1,761 |
-| `/` | 794 |
+| `/categories/entertainment/` | 1,800 |
+| `/categories/us/` | 911 |
 | `/2026/11/29/united-fidelity-bank-failure/` | 789 |
-| `/categories/us/` | 678 |
-| `/2026/12/01/star-wars-starfighter-trailer-gosling/` | 555 |
+| `/` | 774 |
+| `/categories/global/` | 632 |
 
 ## Episode downloads (last 30 days)
 
@@ -64,11 +64,11 @@ _Nov 5–Dec 4_
 | `2026-10-30-daily-brief.mp3` | 8 |
 | `2026-11-04-daily-brief.mp3` | 8 |
 | `2026-11-14-daily-brief.mp3` | 8 |
-| `2026-11-09-daily-brief.mp3` | 7 |
-| `2026-10-31-daily-brief.mp3` | 7 |
+| `2026-11-06-daily-brief.mp3` | 8 |
+| `2026-11-07-daily-brief.mp3` | 8 |
 
 Episode downloads are counted at the media server. Plays inside Spotify and Apple Podcasts never touch our servers, so this count is a floor, not a ceiling.
 
 _On a few days the per-day detail sample caps out during bot floods; human counts for those days are a lower bound._
 
-_Last updated: 2026-12-05 09:04 UTC, measured at the Cloudflare edge._
+_Last updated: 2026-12-05 17:10 UTC, measured at the Cloudflare edge._
