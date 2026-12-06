@@ -1,8 +1,8 @@
 +++
 title = "Traffic Statistics"
 description = "Seven Lights readership, measured at the Cloudflare edge with bots and scrapers filtered out. Updated daily."
-date = 2026-12-06T17:10:55Z
-lastmod = 2026-12-06T17:10:55Z
+date = 2026-12-06T21:58:09Z
+lastmod = 2026-12-06T21:58:09Z
 draft = false
 +++
 
@@ -35,9 +35,9 @@ _Nov 6–Dec 5_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 101,405 |
-| Unique human visitors (daily avg) | 733 |
-| Automated traffic filtered out | 2,285,173 |
+| Human page requests | 101,497 |
+| Unique human visitors (daily avg) | 731 |
+| Automated traffic filtered out | 2,285,081 |
 | Episode downloads (media server) | 205 |
 
 
@@ -71,4 +71,4 @@ Episode downloads are counted at the media server. Plays inside Spotify and Appl
 
 _On a few days the per-day detail sample caps out during bot floods; human counts for those days are a lower bound._
 
-_Last updated: 2026-12-06 17:10 UTC, measured at the Cloudflare edge._
+_Last updated: 2026-12-06 21:58 UTC, measured at the Cloudflare edge._
