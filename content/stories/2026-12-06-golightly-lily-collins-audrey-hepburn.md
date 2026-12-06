@@ -16,7 +16,7 @@ refs = 3
 
 ![A 1960s New York townhouse exterior at dawn, bare tree branches against iron railings, a lighted doorway and a stone step, a newspaper resting on the stoop, soft morning light, muted warm palette, documentary realism, no people, no readable text, 3:2](/images/stories/golightly-lily-collins-audrey-hepburn.webp)
 
-Golightly is officially titled, and Lily Collins will star as Audrey Hepburn in the film. Gia Coppola, who directed The Last Showgirl, will direct from a screenplay by Olivia Milch, based on an earlier script by Alena Smith, The Playlist reported.
+Golightly is officially titled, and Lily Collins will star as Audrey Hepburn in the film. Gia Coppola, who directed The Last Showgirl, will direct from a screenplay by Olivia Milch, based on an earlier script by Alena Smith, The Playlist reported. Both screenplays draw on Sam Wasson's book Fifth Avenue, 5 A.M.: Audrey Hepburn, Breakfast At Tiffany's And The Dawn Of The Modern Woman, which recounts the making of the original film, The Playlist reported.
 
 The film is not a full biopic. It focuses on Hepburn's time making the romantic comedy Breakfast at Tiffany's, an Oscar-winning film based on Truman Capote's novella about a New York socialite, Holly Golightly, who falls for a young writer, Vulture reported. The picture will center on the pre-production of the original film, which Blake Edwards directed. Marilyn Monroe had been Capote's first choice to play Holly Golightly in the original, The Playlist noted.
 

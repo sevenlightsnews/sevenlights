@@ -30,6 +30,6 @@ The closure may proceed. The ban on the name stands. The appeals court will deci
 
 ## Sources
 
-- [The Hill](https://thehill.com/regulation/court-battles/6259760-judge-reverses-kennedy-center-closure)
+- [The Hill](https://thehill.com/regulation/court-battles/6259760-judge-reverses-kennedy-center-closure/)
 - [NBC Politics](https://www.nbcnews.com/politics/trump-administration/judge-kennedy-center-trump-close-renovations-rcna598372)
-- [CBS Politics](https://www.cbsnews.com/news/judge-kennedy-center-renovations-close)
+- [CBS Politics](https://www.cbsnews.com/news/judge-kennedy-center-renovations-close/)

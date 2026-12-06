@@ -30,8 +30,8 @@ Pardons since the start of the second term have drawn scrutiny. Lawmakers have a
 
 ## Sources
 
-- [The Hill](https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday)
+- [The Hill](https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday/)
 - [PBS Headlines](https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction)
-- [CBS News](https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency)
+- [CBS News](https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/)
 - [NPR](https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday)
 - [BBC](https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&amp;at_campaign=rss)

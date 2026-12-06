@@ -24,6 +24,8 @@ Howard G. Buffett was named chairman of Berkshire Hathaway as previously planned
 
 Buffett died this week at 96. He pledged nearly all of his wealth to the family foundations, according to NPR, and one of those foundations has quietly become a major backer of global family planning efforts.
 
+The Susan Thompson Buffett Foundation provided $23 million in seed money when Colorado launched an experiment offering reliable, long-acting birth control, often for free, NPR reported. By 2015 then-Governor John Hickenlooper said the effort had produced a dramatic drop in teenage pregnancies and significant savings, and the state took over the program. Tax records show the foundation gave away more than $1.4 billion last year, and Buffett gave the foundation more than $3 billion over the last three years, NPR reported.
+
 The giving began in earnest this summer. Peter, Howard and Susie were asked by their father to quickly give away his Berkshire Hathaway shares, currently valued at more than $158 billion, CNBC reported. Peter Buffett said he knows his generation has a difficult assignment, and that you cannot pull a U-Haul behind a hearse.
 
 Business Insider reported that Buffett had been planning for his death for decades.

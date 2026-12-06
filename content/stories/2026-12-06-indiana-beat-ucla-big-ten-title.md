@@ -20,7 +20,7 @@ No. 11 Indiana beat No. 14 UCLA 31-21 on Saturday night at Lucas Oil Stadium in 
 
 The game was the final Big Ten championship game in Indianapolis, The Athletic reported. Indiana improved to 11-2, and UCLA fell to 10-3 with its third straight loss.
 
-The running game controlled the match, particularly in the second half. Indiana finished with 188 rushing yards, led by Turbo Richard, who gained 94 yards on 17 carries, and Lee Beebe, who added 88, The Athletic reported. The defense held after UCLA pulled within 24-21 late in the fourth quarter.
+The running game controlled the match, particularly in the second half. Indiana finished with 188 rushing yards, led by Turbo Richard, who gained 94 yards on 17 carries, and Lee Beebe, who added 88 yards and a score on 18 carries, The Athletic reported. The defense held after UCLA pulled within 24-21 late in the fourth quarter. The Bruins were flagged 12 times for 111 yards and managed 289 total yards to Indiana's 303. Indiana won the first-down battle 17-13 and held the ball for 33:50 to 26:10, The Athletic reported.
 
 Quarterback Josh Hoover threw two touchdown passes, completing 8 of 13 for 115 yards, and lost a fumble that UCLA returned for a touchdown. Hoover connected with Tyler Morris for a 43-yard touchdown with 2:57 remaining to restore a 10-point lead. Hoover transferred from TCU for his final college season.
 

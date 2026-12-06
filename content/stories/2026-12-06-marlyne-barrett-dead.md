@@ -24,9 +24,9 @@ Barrett played charge nurse Maggie Lockwood on Chicago Med for ten seasons. She 
 
 Barrett's death was recorded in the roundups of the year's losses in entertainment. US Magazine listed Oscar winner Michael Caine and actor Chi McBride among the stars who died in 2026, and reported that Hollywood mourned the deaths of many of its leading figures.
 
-Born in New York to a family of medical professionals, Barrett briefly followed that path, earning a degree in nursing before moving into entertainment, the AV Club reported. Beyond Chicago Med she had roles in Damages and in the later seasons of The Wire.
+Born in New York to a family of medical professionals, Barrett briefly followed that path, earning a degree in nursing before moving into entertainment, the AV Club reported. A career as a DJ, local actor and regional theater director followed, and she appeared in a small role in the film Hitch, Variety reported. Beyond Chicago Med she had roles in Damages and in the later seasons of The Wire.
 
-NBC, Universal Television and Wolf Entertainment issued a joint statement on Instagram. "Marlyne's contributions to Chicago Med were invaluable and her loss is immeasurable to all of us - her friends and family, her colleagues and, of course, those fans who truly adored her," the statement said. The joint statement was shared with Deadline.
+NBC, Universal Television and Wolf Entertainment issued a joint statement on Instagram. "Marlyne's contributions to Chicago Med were invaluable and her loss is immeasurable to all of us - her friends and family, her colleagues and, of course, those fans who truly adored her," the statement said. "Her character, Maggie Lockwood, was always patient-focused and she gave voice to all of us in some of the darkest and scariest times of our lives. We will miss her dearly." The joint statement was shared with Deadline.
 
 ## Sources
 
