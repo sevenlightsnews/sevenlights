@@ -1,7 +1,7 @@
 +++
 title = "Eisenkot Tells Israel's President He Has Formed a Government to Oust Netanyahu"
 date = 2026-12-06T16:45:00-05:00
-lastmod = 2026-12-06T16:45:00-05:00
+lastmod = 2026-12-07T03:05:00-05:00
 draft = false
 slug = "eisenkot-announces-government-oust-netanyahu"
 summary = "Gadi Eisenkot informed President Isaac Herzog on Sunday that he has formed a government to replace Prime Minister Benjamin Netanyahu, to be put to a confidence vote in the Knesset within days."
@@ -11,7 +11,7 @@ categories = ['Global']
 tags = ['israel', 'eisenkot', 'netanyahu', 'knesset', 'coalition']
 image = "/images/stories/eisenkot-announces-government-oust-netanyahu.webp"
 image_alt = "The Knesset building in Jerusalem at dusk, a modern cubic legislature of pale limestone lit from within, an empty flag plaza and low stone walls in the foreground, cypress trees at the sides, deep blue twilight sky, warm floodlights on Jerusalem stone, documentary realism, no people, no readable text, 3:2"
-refs = 5
+refs = 8
 +++
 
 ![The Knesset building in Jerusalem at dusk, a modern cubic legislature of pale limestone lit from within, an empty flag plaza and low stone walls in the foreground, cypress trees at the sides, deep blue twilight sky, warm floodlights on Jerusalem stone, documentary realism, no people, no readable text, 3:2](/images/stories/eisenkot-announces-government-oust-netanyahu.webp)
@@ -32,6 +32,8 @@ Eisenkot, the child of Moroccan immigrants who grew up in the Red Sea port of Ei
 
 Yashar is set to match Likud's 27 seats by absorbing a smaller allied faction. The government requires only a simple majority. Eisenkot has vowed to keep negotiating to expand the coalition after it is sworn in.
 
+**Update, Dec. 7, 2026:** President Isaac Herzog told Eisenkot by phone, "I wish you every success." The confidence vote in the Knesset must be held within a week. All six lawmakers of former prime minister Naftali Bennett's Together faction have broken with their leader to pursue independent coalition negotiations with Eisenkot.
+
 ## Sources
 
 - [The Guardian](https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change)
@@ -39,3 +41,6 @@ Yashar is set to match Likud's 27 seats by absorbing a smaller allied faction. T
 - [NYT World](https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government)
 - [France 24](https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu)
 - [Al Jazeera](https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss)
+- [The Guardian](https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates)
+- [Euronews](https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government)
+- [The Wall Street Journal](https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834?mod=rss_worldnews)

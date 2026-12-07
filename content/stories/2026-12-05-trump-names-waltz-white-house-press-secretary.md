@@ -1,7 +1,7 @@
 +++
 title = "Trump Names Waltz White House Press Secretary"
 date = 2026-12-05T03:20:00-05:00
-lastmod = 2026-12-05T03:20:00-05:00
+lastmod = 2026-12-07T03:05:00-05:00
 draft = false
 slug = "trump-names-waltz-white-house-press-secretary"
 summary = "President Trump said Friday that UN Ambassador Mike Waltz will become White House press secretary on January 1, the third appointment to the podium in his second term."
@@ -11,7 +11,7 @@ categories = ["Politics"]
 tags = ["mike waltz", "press secretary", "white house", "trump administration"]
 image = "/images/stories/trump-names-waltz-white-house-press-secretary.webp"
 image_alt = "The empty white house press briefing room at dusk, a plain wooden lectern ringed by microphones under soft overhead light, rows of empty chairs, dark blue drapes, polished floor, neutral tones, documentary realism, no people, no seal, no readable text, 3:2"
-refs = 5
+refs = 8
 +++
 
 ![The empty white house press briefing room at dusk, a plain wooden lectern ringed by microphones under soft overhead light, rows of empty chairs, dark blue drapes, polished floor, neutral tones, documentary realism, no people, no seal, no readable text, 3:2](/images/stories/trump-names-waltz-white-house-press-secretary.webp)
@@ -30,6 +30,8 @@ Trump named him national security adviser at the start of his second term, then 
 
 Waltz returns to the West Wing after a year and a half at the UN. He takes the podium on January 1.
 
+**Update, Dec. 7, 2026:** Waltz vowed to be a "fighter" for the president, saying he could handle the press corps if he could "take on terrorists." A close adviser called the move from the United Nations a revival of Waltz's comeback into the president's inner circle. At the UN, Waltz worked on the Gaza Board of Peace and the election of the next UN secretary-general, and in October he rebuked Cuban officials who interrupted his speech.
+
 ## Sources
 
 - [Axios](https://www.axios.com/2026-12-05/trump-mike-waltz-white-house-press-secretary)
@@ -37,3 +39,6 @@ Waltz returns to the West Wing after a year and a half at the UN. He takes the p
 - [NPR](https://www.npr.org/2026-12-05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary)
 - [The New York Times](https://www.nytimes.com/2026-12-04/us/politics/trump-michael-waltz-white-house-press-secretary.html)
 - [The Hill](https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary/)
+- [Axios](https://www.axios.com/2026/12/05/waltz-press-secretary-trump-promotion)
+- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4824521/press-secretary-mike-waltz-terrorists-media/)
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary)

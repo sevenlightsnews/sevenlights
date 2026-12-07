@@ -1,7 +1,7 @@
 +++
 title = "Marlyne Barrett, Chicago Med Star, Dead at 48"
 date = 2026-12-06T03:20:00-05:00
-lastmod = 2026-12-06T03:20:00-05:00
+lastmod = 2026-12-07T03:05:00-05:00
 draft = false
 slug = "marlyne-barrett-dead"
 summary = "Marlyne Barrett, who played charge nurse Maggie Lockwood across ten seasons of NBC's Chicago Med, has died at 48 after a brief illness, the network confirmed on Saturday."
@@ -11,7 +11,7 @@ categories = ['Entertainment']
 tags = ['chicago-med', 'marlyne-barrett', 'television', 'obituary']
 image = "/images/stories/marlyne-barrett-dead.webp"
 image_alt = "An empty hospital corridor at night, polished floor reflecting cold overhead lights, a nurses station with an unattended chair and a stainless steel cart, doors receding into shadow, muted teal and grey palette, documentary realism, no people, no readable text, 3:2"
-refs = 4
+refs = 6
 +++
 
 ![An empty hospital corridor at night, polished floor reflecting cold overhead lights, a nurses station with an unattended chair and a stainless steel cart, doors receding into shadow, muted teal and grey palette, documentary realism, no people, no readable text, 3:2](/images/stories/marlyne-barrett-dead.webp)
@@ -28,9 +28,13 @@ Born in New York to a family of medical professionals, Barrett briefly followed 
 
 NBC, Universal Television and Wolf Entertainment issued a joint statement on Instagram. "Marlyne's contributions to Chicago Med were invaluable and her loss is immeasurable to all of us - her friends and family, her colleagues and, of course, those fans who truly adored her," the statement said. "Her character, Maggie Lockwood, was always patient-focused and she gave voice to all of us in some of the darkest and scariest times of our lives. We will miss her dearly." The joint statement was shared with Deadline.
 
+**Update, Dec. 7, 2026:** Barrett disclosed a diagnosis of uterine and ovarian cancer in July 2022 and underwent chemotherapy before announcing in 2024 that she was in remission. She continued filming Chicago Med throughout treatment, explaining that staying active and maintaining a sense of normalcy helped her cope. Cast colleagues paid tribute to her in the days after her death.
+
 ## Sources
 
 - [US Magazine](https://www.usmagazine.com/celebrity-news/pictures/celebrity-deaths-of-2026-grateful-deads-bob-weir-and-more-stars-we-lost/)
 - [Hollywood Reporter](https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-chicago-med-chicago-fire-the-wire-actress-1236770103/)
 - [Vulture](http://www.vulture.com/article/marlyne-barrett-chicago-med-dead.html?utm_source=rss&amp;utm_medium=social_acct&amp;utm_campaign=feed-part)
 - [AV Club](https://www.avclub.com/marlyne-barrett-dies-chicago-med-the-wire)
+- [The Shade Room](https://theshaderoom.com/marlyne-barrett-chicago-med-star-passes-away-ollowing-brief-illness-shade-room/)
+- [The Hollywood Reporter](https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-dead-chicago-med-cast-tributes-1236770310/)
