@@ -1,7 +1,7 @@
 +++
 title = "Eisenkot Tells Israel's President He Has Formed a Government to Oust Netanyahu"
 date = 2026-12-06T16:45:00-05:00
-lastmod = 2026-12-07T03:05:00-05:00
+lastmod = 2026-12-08T03:45:00-05:00
 draft = false
 slug = "eisenkot-announces-government-oust-netanyahu"
 summary = "Gadi Eisenkot informed President Isaac Herzog on Sunday that he has formed a government to replace Prime Minister Benjamin Netanyahu, to be put to a confidence vote in the Knesset within days."
@@ -11,7 +11,7 @@ categories = ['Global']
 tags = ['israel', 'eisenkot', 'netanyahu', 'knesset', 'coalition']
 image = "/images/stories/eisenkot-announces-government-oust-netanyahu.webp"
 image_alt = "The Knesset building in Jerusalem at dusk, a modern cubic legislature of pale limestone lit from within, an empty flag plaza and low stone walls in the foreground, cypress trees at the sides, deep blue twilight sky, warm floodlights on Jerusalem stone, documentary realism, no people, no readable text, 3:2"
-refs = 8
+refs = 11
 +++
 
 ![The Knesset building in Jerusalem at dusk, a modern cubic legislature of pale limestone lit from within, an empty flag plaza and low stone walls in the foreground, cypress trees at the sides, deep blue twilight sky, warm floodlights on Jerusalem stone, documentary realism, no people, no readable text, 3:2](/images/stories/eisenkot-announces-government-oust-netanyahu.webp)
@@ -34,6 +34,8 @@ Yashar is set to match Likud's 27 seats by absorbing a smaller allied faction. T
 
 **Update, Dec. 7, 2026:** President Isaac Herzog told Eisenkot by phone, "I wish you every success." The confidence vote in the Knesset must be held within a week. All six lawmakers of former prime minister Naftali Bennett's Together faction have broken with their leader to pursue independent coalition negotiations with Eisenkot.
 
+**Update, Dec. 8, 2026:** Eisenkot is pressing to broaden his coalition ahead of the crucial Knesset vote, while Netanyahu's camp escalated its attack, accusing him of "treason" for proposing a minority government resting on the Arab parties' support. Commentators described the bid to seat the 38th government as a gamble, given the 47-seat foundation and unresolved agreements. Eisenkot, 66, the former chief of the general staff who leads the Yashar party, has repeated that he will seek another election if he cannot widen the base after taking office.
+
 ## Sources
 
 - [The Guardian](https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change)
@@ -44,3 +46,6 @@ Yashar is set to match Likud's 27 seats by absorbing a smaller allied faction. T
 - [The Guardian](https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates)
 - [Euronews](https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government)
 - [The Wall Street Journal](https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834?mod=rss_worldnews)
+- [The Economist](https://www.economist.com/middle-east-and-africa/2026/12/07/gadi-eisenkots-bid-to-form-israels-government-is-a-gamble)
+- [Euronews](https://www.euronews.com/2026/12/08/europe-today-gadi-eisenkot-wants-to-broaden-coalition-in-israel)
+- [France 24](https://www.france24.com/en/video/20261207-israel-who-is-gadi-eisenkot)

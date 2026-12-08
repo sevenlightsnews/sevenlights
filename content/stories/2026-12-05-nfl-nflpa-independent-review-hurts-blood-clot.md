@@ -1,7 +1,7 @@
 +++
 title = "NFL, Union Agree on Independent Review of Hurts Blood-Clot Care"
 date = 2026-12-05T03:20:00-05:00
-lastmod = 2026-12-05T03:20:00-05:00
+lastmod = 2026-12-08T03:46:00-05:00
 draft = false
 slug = "nfl-nflpa-independent-review-hurts-blood-clot"
 summary = "The NFL and the players' union announced Friday an independent investigation by three medical experts into the Philadelphia Eagles' handling of Jalen Hurts's blood-clot diagnosis."
@@ -11,7 +11,7 @@ categories = ["Sports"]
 tags = ["nfl", "jalen hurts", "philadelphia eagles", "nflpa"]
 image = "/images/stories/nfl-nflpa-independent-review-hurts-blood-clot.webp"
 image_alt = "A empty professional football stadium interior at night, green turf under white floodlights, a medical cart parked near the sideline with a stretcher folded beside it, tiered seating in shadow, cool blue and green tones, documentary realism, no people, no readable text, no logos, 3:2"
-refs = 3
+refs = 7
 +++
 
 ![A empty professional football stadium interior at night, green turf under white floodlights, a medical cart parked near the sideline with a stretcher folded beside it, tiered seating in shadow, cool blue and green tones, documentary realism, no people, no readable text, no logos, 3:2](/images/stories/nfl-nflpa-independent-review-hurts-blood-clot.webp)
@@ -30,8 +30,14 @@ Commissioner Roger Goodell defended the league's medical protocols in October, a
 
 The three-member panel's recommendations, which the NFLPA said it expects to be implemented, will determine whether further action follows.
 
+**Update, Dec. 8, 2026:** Nicole Lynn, Hurts's agent, said Monday that tests over the past week showed the blood clots have decreased and that Hurts is "continuing to progress well, gradually increasing his rehabilitation and football-related activities under medical supervision." No timeline for a return to football was set. The Eagles (4-8) play at home Sunday against Indianapolis and can miss the playoffs for the first time in Nick Sirianni's six seasons. "I miss him like crazy," Sirianni said.
+
 ## Sources
 
 - [The Guardian](https://www.theguardian.com/sport/2026/dec/04/nfl-investigate-philadelphia-agles-handling-jalen-hurts-blood-clot-diagnosis)
 - [Sky Sports](https://www.skysports.com/nfl/news/12040/13620026/jalen-hurts-nfl-and-players-union-launch-investigation-into-handling-of-quarterbacks-blood-clot-diagnosis)
 - [The Athletic](https://www.nytimes.com/athletic/7836648/2026-12-04/jalen-hurts-blood-clot-nfl-eagles-review/)
+- [The Guardian](https://www.theguardian.com/sport/2026/dec/07/jalen-hurts-blood-clots-recovery-philadelphia-eagles)
+- [ProFootball Talk](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-hurtss-blood-clots-have-decreased-rehab-activities-are-gradually-increasing)
+- [Sky Sports](https://www.skysports.com/nfl/news/12040/13621370/jalen-hurts-making-positive-progress-in-blood-clots-recovery-according-to-agent-of-philadelphia-eagles-quarterback)
+- [The Athletic](https://www.nytimes.com/athletic/7846009/2026/12/07/eagles-jalen-hurts-blood-clots-return-football/)
