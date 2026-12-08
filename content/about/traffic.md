@@ -1,8 +1,8 @@
 +++
 title = "Traffic Statistics"
 description = "Seven Lights readership, measured at the Cloudflare edge with bots and scrapers filtered out. Updated daily."
-date = 2026-12-08T09:18:01Z
-lastmod = 2026-12-08T09:18:01Z
+date = 2026-12-08T17:10:36Z
+lastmod = 2026-12-08T17:10:36Z
 draft = false
 +++
 
@@ -13,10 +13,10 @@ _Dec 7_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 4,575 |
+| Human page requests | 4,556 |
 | Unique human visitors (daily avg) | 758 |
-| Automated traffic filtered out | 16,744 |
-| Episode downloads (media server) | 1 |
+| Automated traffic filtered out | 16,762 |
+| Episode downloads (media server) | 2 |
 
 
 **Last 7 days**  
@@ -24,10 +24,10 @@ _Dec 1–Dec 7_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 29,714 |
-| Unique human visitors (daily avg) | 1,211 |
-| Automated traffic filtered out | 113,121 |
-| Episode downloads (media server) | 68 |
+| Human page requests | 29,666 |
+| Unique human visitors (daily avg) | 1,193 |
+| Automated traffic filtered out | 113,166 |
+| Episode downloads (media server) | 69 |
 
 
 **Last 30 days**  
@@ -35,10 +35,10 @@ _Nov 8–Dec 7_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 106,364 |
-| Unique human visitors (daily avg) | 775 |
-| Automated traffic filtered out | 1,474,747 |
-| Episode downloads (media server) | 221 |
+| Human page requests | 106,516 |
+| Unique human visitors (daily avg) | 769 |
+| Automated traffic filtered out | 1,474,507 |
+| Episode downloads (media server) | 222 |
 
 
 ## Most-read pages (last 7 days, humans only)
@@ -47,12 +47,12 @@ _Nov 8–Dec 7_
 |---|---|
 | `/2026/12/05/bitcoin-falls-below-50000-encryption-fears/` | 2,614 |
 | `/2026/12/01/anthropic-delays-model-training-safety/` | 2,426 |
-| `/categories/entertainment/` | 1,080 |
-| `/categories/global/` | 965 |
-| `/` | 876 |
+| `/categories/entertainment/` | 1,073 |
+| `/categories/global/` | 1,005 |
+| `/` | 895 |
 | `/2026/12/01/star-wars-starfighter-trailer-gosling/` | 573 |
+| `/categories/us/` | 554 |
 | `/2026/12/01/senate-democrats-majority-leader-vote/` | 550 |
-| `/2026/12/07/mh370-deep-sea-search-resumes/` | 544 |
 
 ## Episode downloads (last 30 days)
 
@@ -71,4 +71,4 @@ Episode downloads are counted at the media server. Plays inside Spotify and Appl
 
 _On a few days the per-day detail sample caps out during bot floods; human counts for those days are a lower bound._
 
-_Last updated: 2026-12-08 09:18 UTC, measured at the Cloudflare edge._
+_Last updated: 2026-12-08 17:10 UTC, measured at the Cloudflare edge._
