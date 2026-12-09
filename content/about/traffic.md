@@ -1,8 +1,8 @@
 +++
 title = "Traffic Statistics"
 description = "Seven Lights readership, measured at the Cloudflare edge with bots and scrapers filtered out. Updated daily."
-date = 2026-12-09T08:54:56Z
-lastmod = 2026-12-09T08:54:56Z
+date = 2026-12-09T17:10:28Z
+lastmod = 2026-12-09T17:10:28Z
 draft = false
 +++
 
@@ -16,7 +16,7 @@ _Dec 8_
 | Human page requests | 3,457 |
 | Unique human visitors (daily avg) | 801 |
 | Automated traffic filtered out | 10,622 |
-| Episode downloads (media server) | 2 |
+| Episode downloads (media server) | 9 |
 
 
 **Last 7 days**  
@@ -24,10 +24,10 @@ _Dec 2–Dec 8_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 26,594 |
+| Human page requests | 26,595 |
 | Unique human visitors (daily avg) | 1,135 |
-| Automated traffic filtered out | 89,389 |
-| Episode downloads (media server) | 68 |
+| Automated traffic filtered out | 89,388 |
+| Episode downloads (media server) | 75 |
 
 
 **Last 30 days**  
@@ -35,10 +35,10 @@ _Nov 9–Dec 8_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 108,346 |
-| Unique human visitors (daily avg) | 778 |
-| Automated traffic filtered out | 1,413,862 |
-| Episode downloads (media server) | 218 |
+| Human page requests | 107,388 |
+| Unique human visitors (daily avg) | 756 |
+| Automated traffic filtered out | 1,414,820 |
+| Episode downloads (media server) | 225 |
 
 
 ## Most-read pages (last 7 days, humans only)
@@ -46,7 +46,7 @@ _Nov 9–Dec 8_
 | Page | Requests |
 |---|---|
 | `/2026/12/05/bitcoin-falls-below-50000-encryption-fears/` | 2,618 |
-| `/categories/entertainment/` | 1,577 |
+| `/categories/entertainment/` | 1,575 |
 | `/categories/global/` | 966 |
 | `/` | 835 |
 | `/categories/us/` | 637 |
@@ -71,4 +71,4 @@ Episode downloads are counted at the media server. Plays inside Spotify and Appl
 
 _On a few days the per-day detail sample caps out during bot floods; human counts for those days are a lower bound._
 
-_Last updated: 2026-12-09 08:54 UTC, measured at the Cloudflare edge._
+_Last updated: 2026-12-09 17:10 UTC, measured at the Cloudflare edge._
