@@ -1,7 +1,7 @@
 +++
 title = "TikTok Settlement of $300 Million Earmarked for Trump's Washington Arch"
 date = 2026-12-08T03:36:00-05:00
-lastmod = 2026-12-08T03:36:00-05:00
+lastmod = 2026-12-09T03:25:00-05:00
 draft = false
 slug = "tiktok-settlement-funds-washington-arch"
 summary = "The administration plans to apply a $300 million TikTok settlement to President Trump's proposed 250-foot triumphal arch in Washington, and Vice President Vance confirmed the funding Monday."
@@ -11,7 +11,7 @@ categories = ['US']
 tags = ['washington', 'tiktok', 'national park service', 'legal settlements']
 image = "/images/stories/tiktok-settlement-funds-washington-arch.webp"
 image_alt = "An empty construction site on a broad Washington monumental axis at golden hour, survey stakes and orange safety fencing in the foreground, a tower crane silhouette, the Washington Monument rising in hazy distance, smooth walkways and bare winter trees, warm low sunlight, documentary realism, no people, no readable text, 3:2"
-refs = 5
+refs = 7
 audio = false
 +++
 
@@ -31,10 +31,14 @@ The transfer drew objections from Public Employees for Environmental Responsibil
 
 The arch's financing had been unclear since the project's unveiling. The administration's confirmation establishes the settlement as its funding source. Litigation over the arch continues.
 
+**Update, Dec. 9, 2026:** The White House confirmed to NPR that the arch is expected to be funded with $300 million from the TikTok settlement. The White House said the Justice Department vetted the fund transfer and judged it legal, but legal experts disagreed: Adam Zimmerman, a law professor at USC, said the transfer is unlawful because only Congress has authority to control federal spending. The Justice Department said it has written an internal memo justifying the action but has not released it. House Speaker Mike Johnson, asked whether he was aware of the plan, said: "I have not seen that." PBS reported the administration has tapped at least $300 million from TikTok and other settlement payments for the Washington projects, including the White House ballroom. Democrats are preparing to block funding for the construction agenda when they take the House majority in January.
+
 ## Sources
 
 - [The Guardian](https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch)
 - [PBS](https://www.pbs.org/newshour/show/trump-seeks-to-divert-tiktok-settlement-funds-to-build-his-triumphal-arch)
 - [The Hill](https://thehill.com/policy/energy-environment/6264074-tiktok-settlement-trump-dc-projects-kennedy-center-arch/)
 - [CBS News](https://www.cbsnews.com/video/trump-used-dojs-tiktok-settlement-funds-fund-dc-makeover-projects/)
-- [NPR](https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money)
+- [NPR](https://www.npr.org/2026-12-07/nx-s1-6067974/trump-arch-tiktok-settlement-money)
+- [The Hill](https://thehill.com/homenews/administration/6267126-trump-tiktok-settlement-arch/)
+- [NPR Politics](https://www.npr.org/2026-12-08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors)

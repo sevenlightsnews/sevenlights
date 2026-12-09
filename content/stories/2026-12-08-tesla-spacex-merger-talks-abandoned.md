@@ -1,7 +1,7 @@
 +++
 title = "Tesla and SpaceX Abandon Merger Talks; Shares Slide"
 date = 2026-12-08T03:32:00-05:00
-lastmod = 2026-12-08T03:32:00-05:00
+lastmod = 2026-12-09T03:25:00-05:00
 draft = false
 slug = "tesla-spacex-merger-talks-abandoned"
 summary = "Tesla said in a filing Monday that it and SpaceX ended talks on a combination after failing to agree on valuation, sending its shares down 11 per cent."
@@ -11,7 +11,7 @@ categories = ['Business']
 tags = ['tesla', 'spacex', 'mergers', 'stock market']
 image = "/images/stories/tesla-spacex-merger-talks-abandoned.webp"
 image_alt = "A lower Manhattan financial district street at dusk, glass office towers reflecting a deep red sunset, blurred pedestrians in motion on a wet pavement, a sleek electric sedan parked at the curb, somber winter light, documentary realism, no readable text, no logos, 3:2"
-refs = 5
+refs = 8
 audio = false
 +++
 
@@ -33,6 +33,8 @@ A merger would have drawn intense regulatory scrutiny. Tesla operates a large ca
 
 The two companies continue a joint venture in chip manufacturing in Texas, Terafab, which Musk has called vital to supplying semiconductors for their artificial-intelligence and robotics ambitions. SpaceX said its standalone strategy remains its focus.
 
+**Update, Dec. 9, 2026:** Wall Street rebounded on Tuesday as technology stocks led early gains, with the Nasdaq up more than 0.9 per cent and the S&P 500 up 0.6 per cent, and Nvidia recovering about one per cent after losing more than five per cent following its announcement of a delay to its quarterly reporting. MarketWatch reported that one analyst saw Tesla shares falling another 26 per cent now that the merger is off the table. The Wall Street Journal examined why the tie-up unraveled and why a combination could still happen.
+
 ## Sources
 
 - [The Guardian](https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks)
@@ -40,3 +42,6 @@ The two companies continue a joint venture in chip manufacturing in Texas, Teraf
 - [CNBC](https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html)
 - [The New York Times](https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html)
 - [BBC](https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&amp;at_campaign=rss)
+- [City A.M.](https://www.cityam.com/ftse-100-live-uk-stocks-to-open-lower-ai-sell-off-drags-on/)
+- [MarketWatch](https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories)
+- [The Wall Street Journal](https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594?mod=pls_whats_news_us_business_f)
