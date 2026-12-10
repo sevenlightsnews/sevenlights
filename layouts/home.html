@@ -44,7 +44,27 @@
     {{ $isRecentUpdate := and (ne .Lastmod.Unix .Date.Unix) (.Lastmod.After $since) }}
     {{ if or $isToday $isRecentUpdate }}{{ $allToday = $allToday | append . }}{{ end }}
   {{ end }}
-  {{ $ranked := sort $allToday "Params.refs" "desc" }}
+  {{/* Lead + At a glance rank ONLY stories dated the top day (today; or the most
+      recent day that has stories, before the daily publish). Follow-up updates
+      to older stories never float into the top section — they stay in the
+      category blocks with their "Updated" pill. */}}
+  {{ $rankDay := $today }}
+  {{ $rankPool := slice }}
+  {{ range $allstories }}
+    {{ if eq (.Date.Format "2006-01-02") $rankDay }}{{ $rankPool = $rankPool | append . }}{{ end }}
+  {{ end }}
+  {{ if not $rankPool }}
+    {{ $maxDate := "" }}
+    {{ range $allstories }}
+      {{ $d := .Date.Format "2006-01-02" }}
+      {{ if gt $d $maxDate }}{{ $maxDate = $d }}{{ end }}
+    {{ end }}
+    {{ $rankDay = $maxDate }}
+    {{ range $allstories }}
+      {{ if eq (.Date.Format "2006-01-02") $rankDay }}{{ $rankPool = $rankPool | append . }}{{ end }}
+    {{ end }}
+  {{ end }}
+  {{ $ranked := sort $rankPool "Params.refs" "desc" }}
 
   <nav class="sevenlights-stickynav" aria-label="Sections">
     <a class="sevenlights-stickynav-home" href="/">Home</a>
@@ -81,7 +101,7 @@
       </section>
 
       <section class="sevenlights-glance" aria-label="At a glance">
-        <h2 class="sevenlights-glance-head">At a glance <span class="sevenlights-glance-sub">— the five stories the most publications are reporting</span></h2>
+        <h2 class="sevenlights-glance-head">At a glance <span class="sevenlights-glance-sub">— today's five stories the most publications are reporting</span></h2>
         <ol class="sevenlights-glance-list">
           {{ range first 5 $ranked }}
             <li>
