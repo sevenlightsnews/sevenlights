@@ -1,7 +1,7 @@
 +++
 title = "US Prosecutors Charge Three in $2.5 Billion Nvidia Chip Diversion to China"
 date = 2026-12-09T03:25:00-05:00
-lastmod = 2026-12-09T03:25:00-05:00
+lastmod = 2026-12-10T03:10:00-05:00
 draft = false
 slug = "megaspeed-nvidia-chip-indictment"
 summary = "A United States indictment made public Tuesday charges three men with conspiring to divert more than $2.5 billion of Nvidia-equipped servers to China for the Singapore firm Megaspeed."
@@ -11,7 +11,7 @@ categories = ['Business']
 tags = ['megaspeed', 'nvidia', 'export controls', 'chip smuggling']
 image = "/images/stories/megaspeed-nvidia-chip-indictment.webp"
 image_alt = "A dim cold-aisle corridor of a data center, tall server racks glowing with small blue and green indicator lights, neatly cabled bundles, reflective epoxy floor, a stack of plain cardboard shipping crates sealed with tape at the far end, cool clinical lighting, documentary realism, no readable text, no letters, no logos, no writing"
-refs = 5
+refs = 9
 audio = false
 +++
 
@@ -29,6 +29,8 @@ Megaspeed became a customer of Nvidia in 2023 and bought billions of dollars of 
 
 An Nvidia spokesperson said the company was "cooperating with the US government and law enforcement to aid its work on this matter." The charges deepen the scandal over Huang's relationship with a former Megaspeed executive suspected of being a Chinese intelligence asset. The indictment makes clear that US attorneys reject Huang's assessment of the company.
 
+**Update, Dec. 10, 2026:** Megaspeed said on Dec. 9 that Shao had never worked for the company and that it had never authorized him to act on its behalf. Supermicro said it had blocked Megaspeed as a customer in February 2025 and has never been a target of the criminal investigation. NBC News reported that a lawsuit by former Supermicro executive Brown alleges an internal email warning preceded the scheme that prosecutors say began in 2024: Brown said he replied that federal rules prohibited a proposed sale to the University of Science and Technology of China and copied senior executives, including chief executive Charles Liang and co-founder Yih-Shyan "Wally" Liaw. The defendants have said the university transaction never occurred. Bloomberg reported that Shao's electronics company had sold underwear to the American manufacturer before the server purchases. Liaw was charged separately in March with conspiring to divert Supermicro servers containing Nvidia chips to China and has pleaded not guilty.
+
 ## Sources
 
 - [BBC News](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&amp;at_campaign=rss)
@@ -36,3 +38,7 @@ An Nvidia spokesperson said the company was "cooperating with the US government 
 - [The New York Times](https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html)
 - [Euronews](https://www.euronews.com/2026/12/08/ceo-linked-to-megaspeed-charged-with-conspiring-to-divert-nvidia-chips-to-china)
 - [France 24](https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed)
+- [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-10/china-executive-charged-by-us-sold-underwear-before-nvidia-chips)
+- [CNBC](https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html)
+- [The Wall Street Journal](https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=pls_whats_news_us_business_f)
+- [BBC News](https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&amp;at_campaign=rss)
