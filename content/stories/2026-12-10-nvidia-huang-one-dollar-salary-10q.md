@@ -11,7 +11,7 @@ categories = ['Business']
 tags = ['nvidia', 'jensen huang', 'sec', 'executive compensation', 'export controls']
 image = "/images/stories/nvidia-huang-one-dollar-salary-10q.webp"
 image_alt = "Stacks of unbound corporate financial filings and a binder on a polished conference table in a glass-walled boardroom at dusk, a lone leather chair pushed back, city skyline blurred through the window, muted gray and green tones, documentary realism, no readable text, no letters, no logos, no faces"
-refs = 6
+refs = 9
 audio = false
 +++
 
@@ -31,6 +31,8 @@ Huang resigned as chief executive on Nov. 17, days after reports of extramarital
 
 The board's investigation continues. Huang is due to give closed-door testimony in Washington in the coming days.
 
+**Update, Dec. 11, 2026:** Huang appeared at the Capitol on Thursday for a closed, classified hearing of the House Intelligence Committee. Lawmakers said his apology failed to sway them and that he had acted too late to check chip smuggling; Business Insider reported he gave members few answers. Huang also announced plans to change how Nvidia does business so the company controls where its chips are used and keeps ownership of them. Bloomberg reported the pledge risks turning Nvidia into a global gatekeeper for artificial-intelligence computing.
+
 ## Sources
 
 - [CNBC](https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html)
@@ -39,3 +41,6 @@ The board's investigation continues. Huang is due to give closed-door testimony 
 - [MarketWatch](https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories)
 - [Fortune](https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation/)
 - [Forbes](https://www.forbes.com/sites/siladityaray/2026/12/10/nvidia-warns-it-could-lose-classified-us-government-contracts-amid-jensen-huang-scandal/)
+- [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership)
+- [MarketWatch](https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories)
+- [Business Insider](https://www.businessinsider.com/jensen-huang-gives-house-intel-few-answers-2026-12)
