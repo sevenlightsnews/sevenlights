@@ -1,8 +1,8 @@
 +++
 title = "Traffic Statistics"
 description = "Seven Lights readership, measured at the Cloudflare edge with bots and scrapers filtered out. Updated daily."
-date = 2026-12-12T17:10:09Z
-lastmod = 2026-12-12T17:10:09Z
+date = 2026-12-12T22:01:46Z
+lastmod = 2026-12-12T22:01:46Z
 draft = false
 +++
 
@@ -16,7 +16,7 @@ _Dec 11_
 | Human page requests | 10,333 |
 | Unique human visitors (daily avg) | 862 |
 | Automated traffic filtered out | 21,968 |
-| Episode downloads (media server) | 11 |
+| Episode downloads (media server) | 35 |
 
 
 **Last 7 days**  
@@ -26,8 +26,8 @@ _Dec 5–Dec 11_
 |---|---|
 | Human page requests | 48,698 |
 | Unique human visitors (daily avg) | 1,163 |
-| Automated traffic filtered out | 126,125 |
-| Episode downloads (media server) | 68 |
+| Automated traffic filtered out | 126,131 |
+| Episode downloads (media server) | 92 |
 
 
 **Last 30 days**  
@@ -35,10 +35,10 @@ _Nov 12–Dec 11_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 131,706 |
+| Human page requests | 132,239 |
 | Unique human visitors (daily avg) | 797 |
-| Automated traffic filtered out | 617,231 |
-| Episode downloads (media server) | 242 |
+| Automated traffic filtered out | 616,766 |
+| Episode downloads (media server) | 266 |
 
 
 ## Most-read pages (last 7 days, humans only)
@@ -61,12 +61,12 @@ _Nov 12–Dec 11_
 | `2026-11-01-daily-brief.mp3` | 10 |
 | `2026-11-08-daily-brief-v2.mp3` | 10 |
 | `2026-11-14-daily-brief.mp3` | 10 |
+| `2026-10-29-daily-brief.mp3` | 9 |
 | `2026-10-28-daily-brief.mp3` | 9 |
+| `2026-10-30-daily-brief.mp3` | 8 |
 | `2026-10-31-daily-brief.mp3` | 8 |
-| `2026-10-29-daily-brief.mp3` | 8 |
 | `2026-11-04-daily-brief.mp3` | 8 |
-| `2026-11-12-daily-brief.mp3` | 8 |
 
 Episode downloads are counted at the media server. Plays inside Spotify and Apple Podcasts never touch our servers, so this count is a floor, not a ceiling.
 
-_Last updated: 2026-12-12 17:10 UTC, measured at the Cloudflare edge._
+_Last updated: 2026-12-12 22:01 UTC, measured at the Cloudflare edge._
