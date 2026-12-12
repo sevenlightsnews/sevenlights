@@ -1,7 +1,7 @@
 +++
 title = "House Passes Stopgap Bill to Avert Shutdown as Senate Seeks Its Own"
 date = 2026-12-10T03:10:00-05:00
-lastmod = 2026-12-10T03:10:00-05:00
+lastmod = 2026-12-12T03:00:00-05:00
 draft = false
 slug = "house-passes-stopgap-avert-shutdown"
 summary = "The House voted 344-74 Wednesday to fund the government through March 19, two days before funding lapses, while Senate Republicans advanced a competing package and passed a stock-trading ban for senior officials."
@@ -11,7 +11,7 @@ categories = ['Politics']
 tags = ['government shutdown', 'continuing resolution', 'congress', 'stock trading', 'house republicans']
 image = "/images/stories/house-passes-stopgap-avert-shutdown.webp"
 image_alt = "A legislative chamber at night seen from the rear, rows of empty wooden desks under brass chandeliers, a large voting board glowing dimly out of focus, tall arched windows, warm amber light, stately and quiet mood, documentary realism, no readable text, no letters, no faces"
-refs = 6
+refs = 9
 audio = false
 +++
 
@@ -31,6 +31,8 @@ A broader prohibition sponsored by Representative Anna Paulina Luna, a Republica
 
 The Senate's choice of vehicle was expected by Friday, when agencies' appropriations lapse. A shutdown would begin with the agencies not covered by earlier spending measures.
 
+**Update, Dec. 12, 2026:** The Senate approved the House-passed short-term spending bill Friday night, 85-14, with 10 Democrats and 4 Republicans voting against, averting another government shutdown ahead of Friday's midnight deadline. The vote keeps the government funded into March. Majority Leader John Thune fought to attach the farm bill and the National Defense Authorization Act to the spending measure but lost to the will of the House; Speaker Mike Johnson passed the 'skinny' stopgap legislation Wednesday, and a Senate vote to move forward with Thune's plan failed the same day on bipartisan opposition. The effort to include a massive defense supplemental with disaster funding and language restricting offensive military action in Iran is off the table. With five workdays left on the schedule, House leaders say they will return next week to try to pass the NDAA, a FISA Section 702 extension and a college sports bill; the Senate faces a similar list, plus the farm bill, which the House passed Friday. Thune had hoped to confirm nearly a dozen judges before Democrats take over.
+
 ## Sources
 
 - [Axios](https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill)
@@ -39,3 +41,7 @@ The Senate's choice of vehicle was expected by Friday, when agencies' appropriat
 - [PBS NewsHour](https://www.pbs.org/newshour/politics/watch-live-house-passes-short-term-government-funding-bill-in-bid-to-avoid-shutdown)
 - [The Guardian](https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials)
 - [NPR](https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban)
+- [Axios](https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline)
+- [The Guardian](https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates)
+- [The New York Times](https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html)
+

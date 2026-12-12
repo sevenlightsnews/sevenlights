@@ -1,7 +1,7 @@
 +++
 title = "Nvidia Cuts Huang's Pay to $1 and Confirms Federal Probes in Delayed Filing"
 date = 2026-12-10T03:10:00-05:00
-lastmod = 2026-12-10T03:10:00-05:00
+lastmod = 2026-12-12T03:00:00-05:00
 draft = false
 slug = "nvidia-huang-one-dollar-salary-10q"
 summary = "Nvidia filed its delayed quarterly report Wednesday, confirming investigations by the SEC, Justice and Commerce departments and cutting CEO Jensen Huang's base salary to one dollar through fiscal 2028."
@@ -11,7 +11,7 @@ categories = ['Business']
 tags = ['nvidia', 'jensen huang', 'sec', 'executive compensation', 'export controls']
 image = "/images/stories/nvidia-huang-one-dollar-salary-10q.webp"
 image_alt = "Stacks of unbound corporate financial filings and a binder on a polished conference table in a glass-walled boardroom at dusk, a lone leather chair pushed back, city skyline blurred through the window, muted gray and green tones, documentary realism, no readable text, no letters, no logos, no faces"
-refs = 9
+refs = 10
 audio = false
 +++
 
@@ -33,6 +33,8 @@ The board's investigation continues. Huang is due to give closed-door testimony 
 
 **Update, Dec. 11, 2026:** Huang appeared at the Capitol on Thursday for a closed, classified hearing of the House Intelligence Committee. Lawmakers said his apology failed to sway them and that he had acted too late to check chip smuggling; Business Insider reported he gave members few answers. Huang also announced plans to change how Nvidia does business so the company controls where its chips are used and keeps ownership of them. Bloomberg reported the pledge risks turning Nvidia into a global gatekeeper for artificial-intelligence computing.
 
+**Update, Dec. 12, 2026:** Huang has now been grilled by Congress three times this month, and NPR examined whether he can survive as chief executive. At last week's Senate Banking Committee hearing, Huang said he did not recall when he was told the company was put on stop-ship. 'For one of the most powerful, smartest CEOs that this country's ever produced, you seem to recall - not have any recall of a lot of things that are going to be very convenient,' said Arizona Democrat Senator Ruben Gallego. YouTube co-founder Steve Chen put his name on a 'Stand With Jensen' petition that drew more than 200,000 signatories. Nvidia's share price has tanked recently, erasing nearly $2.5 trillion of value, according to NPR. Analyst Alex Kantrowitz said that if Huang can put Nvidia back on track he may have a future: 'His image will always be tarnished,' but he can continue to sell the company's computing power and chips to companies building AI models.
+
 ## Sources
 
 - [CNBC](https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html)
@@ -44,3 +46,4 @@ The board's investigation continues. Huang is due to give closed-door testimony 
 - [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership)
 - [MarketWatch](https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories)
 - [Business Insider](https://www.businessinsider.com/jensen-huang-gives-house-intel-few-answers-2026-12)
+- [NPR](https://www.npr.org/2026/12/11/nx-s1-6070727/can-jensen-huang-survive-as-nvidia-ceo)
