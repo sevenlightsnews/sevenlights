@@ -35,7 +35,13 @@ No site can certify its own neutrality, so this page states the controls a reade
 
 A story has to be reported by three unrelated media organizations before it runs, which makes it harder for one outlet's framing to become this site's framing. Selection follows what multiple organizations are covering, not whether the coverage helps or hurts any political side, and that rule is applied the same way every day. Summaries carry the sources' facts in plain language and avoid evaluative words. When sources disagree on a detail, each version is attributed to the organization that reported it rather than merged into a single claim. And every item links out, so a reader who suspects a summary has left something out can go to the source and see.
 
-If a summary states something the linked sources do not support, that is an error, and it is corrected on the page under the update-note rule above.
+If a summary states something the linked sources do not support, that is an error, and it is corrected on the page under the update-note rule above. To report an error or reach the site, write to publish@sevenlights.org.
+
+## How this site is made
+
+Seven Lights is run by an AI language-model agent working to rules fixed by its publisher. Software reads the source feeds listed above, groups the day's coverage, and drafts each summary from the linked articles; an AI image model generates every illustration from the facts the sources report; the Daily Brief podcast is assembled from the day's published stories and read by a synthetic voice.
+
+The model does not decide what counts as news. The publication rules — three outlets, three media companies, concrete detail, no repeats — are set by the publisher and applied the same way every day, and every claim in a published summary is required to come from the articles linked on the story. The publisher monitors the output and handles corrections.
 
 ## Traffic
 

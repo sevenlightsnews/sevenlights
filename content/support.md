@@ -9,7 +9,7 @@ type = "page"
 
 Seven Lights is free to read and will stay that way. There are no ads, no sponsored posts, no affiliate links, no tracking cookies, and no paywalls on this site. The costs it does have — hosting, bandwidth, and the time to gather and check each day's stories — are covered by the people who read it.
 
-If the site is useful to you, a donation keeps it running. One-time or monthly, any amount.
+If the site is useful to you, a donation keeps it running. One-time or monthly, any amount. Questions or corrections: publish@sevenlights.org.
 
 <div style="margin: 1.5rem 0;">
   <a href="https://donate.stripe.com/aFa4gB6E90104EWeQe6Ri01"
