@@ -1,7 +1,7 @@
 +++
 title = "Blast at Serbian Explosives Factory Injures Hundreds Near Belgrade"
 date = 2026-12-12T03:00:00-05:00
-lastmod = 2026-12-13T03:00:00-05:00
+lastmod = 2026-12-14T03:00:00-05:00
 draft = false
 slug = "serbia-explosives-factory-blast"
 summary = "A powerful explosion at a defence-industry explosives factory in a suburb southwest of Belgrade early on Saturday injured hundreds, damaged homes and forced evacuations."
@@ -11,7 +11,7 @@ categories = ['Global']
 tags = ['serbia', 'belgrade', 'factory explosion', 'evacuation', 'industrial accident']
 image = "/images/stories/serbia-explosives-factory-blast.webp"
 image_alt = "An industrial district at night with thick smoke rising above burning sheds, fire engines with flashing lights parked on a wet road, residents watching from a distance behind a cordon, orange firelight against a dark winter sky, documentary realism, no readable text, no letters, no faces"
-refs = 9
+refs = 12
 audio = false
 +++
 
@@ -33,6 +33,8 @@ The evacuation of the affected part of Baric continued, and officials said the c
 
 **Update, Dec. 13, 2026:** Outgoing Prime Minister Djuro Macut said 11 people had died and 1,772 others were injured in the blasts, and declared three days of national mourning beginning Sunday. Authorities ordered the full evacuation of Baric, whose population is about 6,500, and told residents to avoid municipal drinking water. Acting President Aleksandar Cupic asked the public not to speculate about the cause and convened a meeting of the National Security Council; officials said investigators would examine all possible causes, including sabotage. The state-owned Prva Iskra plant produces TNT and other high explosives and has been hit by at least two prior fatal explosions in the past three decades. European Commission President Ursula von der Leyen said the EU is ready to help.
 
+**Update, Dec. 14, 2026:** The death toll rose to 14, with emergency workers recovering two more bodies from houses and one from a nearby factory on Sunday, and more than 1,700 people remain injured, the Guardian reported. Serbia increased security at military and defence-industry facilities after a meeting of the national security council, acting President Aleksandar Cupic said, reiterating warnings against speculation about the cause: "No cause is rejected outright." Nenad Nesovic, head of the military security agency (VBA), said it was impossible at this stage "to say with certainty whether this was an act of sabotage, an isolated accident caused by technical or technological factors or the result of human error." The blast registered as a 2.8-magnitude tremor, and the country's seismological institute recorded more than 10 detonations in five minutes, the BBC reported. The factory's director, Stanoje Biocanin, told state broadcaster RTS that the initial explosion took place in a building where explosives were dried using an automated process "that should have been absolutely safe," and that pieces of equipment sent flying may have triggered subsequent blasts in other parts of the facility. Smaller detonations were still occurring at the factory, but the situation was "currently completely under control," interior ministry official Dragan Mikovic said.
+
 ## Sources
 
 - [France 24](https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations)
@@ -43,4 +45,7 @@ The evacuation of the affected part of Baric continued, and officials said the c
 - [The Guardian](https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates)
 - [RFE/RL](https://www.rferl.org/a/three-days-of-mourning-after-deadly-serbian-explosives-factory-blasts/33918812.html)
 - [BBC World](https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&amp;at_campaign=rss)
-- [France 24](https://www.france24.com/en/serbia-massive-blasts-at-explosives-factory-hundreds-wounded)
+|- [France 24](https://www.france24.com/en/serbia-massive-blasts-at-explosives-factory-hundreds-wounded)
+|- [The Guardian](https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory)
+|- [Euronews](https://www.euronews.com/2026/12/14/europe-today-serbia-tightens-security-after-deadly-factory-blast)
+|- [Sky News](https://news.sky.com/story/three-days-of-mourning-begin-after-deadly-blast-at-serbia-explosives-factory-13623247)
