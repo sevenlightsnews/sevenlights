@@ -16,16 +16,20 @@
   <main style="max-width:42rem;margin:2rem auto;padding:0 1rem;">
     <h1>{{ .Title }}</h1>
     {{ .Content }}
-    <p><a href="https://podcasts.apple.com/us/podcast/seven-lights-daily-brief/id6826963027" rel="nofollow">Subscribe on Apple Podcasts</a> &middot; <a href="https://media.sevenlights.org/podcast.xml">RSS feed</a> &middot; <a href="https://open.spotify.com/show/01Ng55J4evVvFQjhyw1IAE" rel="nofollow">Spotify</a></p>
+    <p style="margin:1.5rem 0 .5rem;font-weight:600;">Listen &amp; subscribe</p>
+    <div style="display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2rem;">
+      <a href="https://podcasts.apple.com/us/podcast/seven-lights-daily-brief/id6826963027" rel="nofollow" style="flex:1 1 auto;text-align:center;padding:.55rem .9rem;border-radius:6px;background:#8A44FF;color:#fff;text-decoration:none;font-weight:600;">Apple Podcasts</a>
+      <a href="https://open.spotify.com/show/01Ng55J4evVvFQjhyw1IAE" rel="nofollow" style="flex:1 1 auto;text-align:center;padding:.55rem .9rem;border-radius:6px;background:#1DB954;color:#fff;text-decoration:none;font-weight:600;">Spotify</a>
+      <a href="https://podverse.fm/search?q=Seven%20Lights%20Daily%20Brief" rel="nofollow" style="flex:1 1 auto;text-align:center;padding:.55rem .9rem;border-radius:6px;background:#3D5AFE;color:#fff;text-decoration:none;font-weight:600;">Podverse</a>
+      <a href="https://media.sevenlights.org/podcast.xml" style="flex:1 1 auto;text-align:center;padding:.55rem .9rem;border-radius:6px;background:#F26522;color:#fff;text-decoration:none;font-weight:600;">RSS feed</a>
+    </div>
     <h2>Episodes</h2>
+    <p style="color:#666;margin-top:-.5rem;">Every episode opens with its own player &mdash; or subscribe once and they arrive automatically.</p>
     {{ range .Pages.ByDate.Reverse }}
-    <article style="margin-bottom:1.5rem;">
+    <article style="margin-bottom:1.25rem;">
       <h3 style="margin-bottom:.25rem;"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
       <p style="margin-top:0;color:#666;">{{ .Date.Format "January 2, 2006" }} &middot; {{ .Params.duration_human }}</p>
       <p>{{ .Params.summary }}</p>
-      <audio controls preload="none" style="width:100%;">
-        <source src="{{ .Params.audio }}" type="audio/mpeg">
-      </audio>
     </article>
     {{ end }}
   </main>
