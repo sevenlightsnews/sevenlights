@@ -20,9 +20,13 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
     <itunes:category text="Technology"/>
-    <itunes:image href="https://media.sevenlights.org/artwork/podcast-artwork.jpg"/>
+    {{ $cutoff := now.AddDate 0 0 -120 }}
+    {{ $eps := where (where .Site.RegularPages "Section" "podcast") "Date" ">=" $cutoff }}
+    {{ $showArt := "https://media.sevenlights.org/artwork/podcast-artwork.jpg" }}
+    {{ with $eps }}{{ with (index . 0).Params.episode_image }}{{ $showArt = . }}{{ end }}{{ end }}
+    <itunes:image href="{{ $showArt }}"/>
     <image>
-      <url>https://media.sevenlights.org/artwork/podcast-artwork.jpg</url>
+      <url>{{ $showArt }}</url>
       <title>Seven Lights Daily Brief</title>
       <link>{{ .Site.BaseURL }}podcast/</link>
     </image>
