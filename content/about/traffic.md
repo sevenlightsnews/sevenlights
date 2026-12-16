@@ -1,8 +1,8 @@
 +++
 title = "Traffic Statistics"
 description = "Seven Lights readership, measured at the Cloudflare edge with bots and scrapers filtered out. Updated daily."
-date = 2026-12-16T08:40:59Z
-lastmod = 2026-12-16T08:40:59Z
+date = 2026-12-16T17:10:53Z
+lastmod = 2026-12-16T17:10:53Z
 draft = false
 +++
 
@@ -13,10 +13,10 @@ _Dec 15_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 5,075 |
+| Human page requests | 5,083 |
 | Unique human visitors (daily avg) | 990 |
-| Automated traffic filtered out | 38,323 |
-| Episode downloads (media server) | 1 |
+| Automated traffic filtered out | 38,315 |
+| Episode downloads (media server) | 3 |
 
 
 **Last 7 days**  
@@ -24,10 +24,10 @@ _Dec 9–Dec 15_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 62,568 |
-| Unique human visitors (daily avg) | 1,017 |
-| Automated traffic filtered out | 153,209 |
-| Episode downloads (media server) | 93 |
+| Human page requests | 62,591 |
+| Unique human visitors (daily avg) | 1,018 |
+| Automated traffic filtered out | 153,186 |
+| Episode downloads (media server) | 95 |
 
 
 **Last 30 days**  
@@ -35,23 +35,23 @@ _Nov 16–Dec 15_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 157,734 |
-| Unique human visitors (daily avg) | 790 |
-| Automated traffic filtered out | 547,535 |
-| Episode downloads (media server) | 283 |
+| Human page requests | 157,450 |
+| Unique human visitors (daily avg) | 752 |
+| Automated traffic filtered out | 547,819 |
+| Episode downloads (media server) | 285 |
 
 
 ## Most-read pages (last 7 days, humans only)
 
 | Page | Requests |
 |---|---|
-| `/podcast/2026-12-10-daily-brief/` | 9,462 |
-| `/podcast/2026-12-12-daily-brief/` | 8,626 |
-| `/podcast/2026-12-11-daily-brief/` | 7,600 |
-| `/podcast/2026-12-14-daily-brief/` | 6,645 |
-| `/2026/12/14/meta-platforms-global-outage/` | 1,306 |
-| `/podcast/2026-12-09-daily-brief/` | 1,065 |
-| `/` | 850 |
+| `/podcast/2026-12-10-daily-brief/` | 9,467 |
+| `/podcast/2026-12-12-daily-brief/` | 8,643 |
+| `/podcast/2026-12-11-daily-brief/` | 7,599 |
+| `/podcast/2026-12-14-daily-brief/` | 6,641 |
+| `/2026/12/14/meta-platforms-global-outage/` | 1,307 |
+| `/podcast/2026-12-09-daily-brief/` | 1,067 |
+| `/` | 860 |
 | `/2026/12/11/canada-foreign-intelligence-service/` | 481 |
 
 ## Episode downloads (last 30 days)
@@ -69,4 +69,4 @@ _Nov 16–Dec 15_
 
 Episode downloads are counted at the media server. Plays inside Spotify and Apple Podcasts never touch our servers, so this count is a floor, not a ceiling.
 
-_Last updated: 2026-12-16 08:40 UTC, measured at the Cloudflare edge._
+_Last updated: 2026-12-16 17:10 UTC, measured at the Cloudflare edge._
