@@ -1,7 +1,7 @@
 +++
 title = "Federal Officer Charged With Murder in the Shooting of Alex Pretti"
 date = 2026-12-16T03:00:00-05:00
-lastmod = 2026-12-16T03:00:00-05:00
+lastmod = 2026-12-17T03:00:00-05:00
 draft = false
 slug = "pretti-shooting-ochoa-charged"
 summary = "A Minnesota prosecutor charged a federal officer Tuesday with second-degree murder in the January shooting of Alex Pretti, an intensive care nurse killed during an immigration crackdown in Minneapolis."
@@ -11,7 +11,7 @@ categories = ["Global"]
 tags = ["alex pretti", "minneapolis", "jesus ochoa"]
 image = "/images/stories/pretti-shooting-ochoa-charged.webp"
 image_alt = "A wet Minneapolis street at winter dusk with a dropped pair of eyeglasses in the foreground, scattered paper flyers on asphalt, distant storefronts and bare trees under an overcast sky, no faces, no readable text"
-refs = 4
+refs = 7
 audio = false
 +++
 
@@ -29,9 +29,14 @@ The Department of Homeland Security said at the time that the agents fired in se
 
 Within weeks of the killing, the surge of federal forces into Minneapolis had ended and top immigration officials were forced out.
 
+**Update, December 17, 2026:** The charges set up a state-federal legal battle. Attorney General Keith Ellison said Ochoa allegedly made individual decisions he will be held accountable for, but that Donald Trump lit the fuse. The Department of Homeland Security called the charges politically motivated retaliation, said Minnesota's sanctuary policies made the situation more chaotic, and described the charged agent as a hero. Ochoa's defense is expected to argue broad federal immunity from state prosecution and possibly seek transfer to federal court. Cedrick Frazier, the county attorney-elect who takes office in 20 days, will inherit the case.
+
 ## Sources
 
 - [BBC News](https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss)
 - [CBC News](https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754?cmp=rss)
 - [South China Morning Post](https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown)
 - [Sky News](https://news.sky.com/story/immigration-officer-charged-with-homicide-over-alex-prettis-shooting-during-anti-ice-protests-13624238)
+- [Axios](https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge)
+- [PBS](https://www.pbs.org/newshour/show/minnesota-charges-against-agent-in-pretti-killing-set-up-state-federal-legal-battle)
+- [NPR](https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti)
