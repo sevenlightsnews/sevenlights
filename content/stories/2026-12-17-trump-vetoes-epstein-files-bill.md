@@ -1,7 +1,7 @@
 +++
 title = "Trump Vetoes Bill Requiring Further Release of Epstein Files"
 date = 2026-12-17T03:00:00-05:00
-lastmod = 2026-12-17T03:00:00-05:00
+lastmod = 2026-12-18T03:00:00-05:00
 draft = false
 slug = "trump-vetoes-epstein-files-bill"
 summary = "President Trump vetoed the Epstein Files Transparency Act II minutes before a midnight deadline, setting up an override vote in the House on Thursday morning."
@@ -11,7 +11,7 @@ categories = ["US"]
 tags = ["donald trump", "epstein files", "congress", "veto"]
 image = "/images/stories/trump-vetoes-epstein-files-bill.webp"
 image_alt = "The United States Capitol dome at winter dusk seen across grounds, dark blue sky and scattered clouds, the Washington Monument silhouetted in the distance, cold restrained light, no people, no readable text"
-refs = 5
+refs = 9
 audio = false
 +++
 
@@ -38,3 +38,12 @@ The House was scheduled to vote on the override Thursday morning.
 - [The Hill](https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/)
 - [CBS News](https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/)
 - [NPR](https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein)
+
+Update — December 18: The House on Thursday overrode the veto, sending the measure to the Senate, where a second override vote is required. Trump's 1,553-word veto statement, released with the message to the House, called the bill unnecessary, unconstitutional and a waste of Justice Department resources; he said the files were "old, yesterday's news," warned against the country falling back into an "Epstein Trap," and said he would be open to signing a bill containing protections for people named in the files. The statement argued the legislation violated the Supremacy Clause, due process and separation of powers. Attorney General Todd Blanche and White House counsel Will Scharf wrote to congressional Republican leadership calling the bill "bad policy" and "bad law." Senator Ben Ray Luján, one of the bill's champions, said the Justice Department had failed to follow the law, which Congress passed with near-unanimous support. The Senate is next.
+
+Additional sources for the December 18 update:
+
+- [Axios](https://www.axios.com/2026/12/17/trump-epstein-veto-statement)
+- [Guardian US](https://www.theguardian.com/us-news/video/2026/dec/17/house-overrides-trumps-veto-of-epstein-bill-video)
+- [Fox Politics](https://www.foxnews.com/politics/house-votes-override-trump-veto-epstein-files-bill-sends-measure-senate)
+- [Semafor](https://www.semafor.com/article/12/17/2026/congress-overrides-trump-veto-of-epstein-files-bill)
