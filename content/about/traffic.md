@@ -1,8 +1,8 @@
 +++
 title = "Traffic Statistics"
 description = "Seven Lights readership, measured at the Cloudflare edge with bots and scrapers filtered out. Updated daily."
-date = 2026-12-19T17:10:53Z
-lastmod = 2026-12-19T17:10:53Z
+date = 2026-12-19T21:21:43Z
+lastmod = 2026-12-19T21:21:43Z
 draft = false
 +++
 
@@ -13,10 +13,10 @@ _Dec 18_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 4,507 |
+| Human page requests | 4,503 |
 | Unique human visitors (daily avg) | 1,358 |
-| Automated traffic filtered out | 6,605 |
-| Episode downloads (media server) | 15 |
+| Automated traffic filtered out | 6,609 |
+| Episode downloads (media server) | 18 |
 
 
 **Last 7 days**  
@@ -27,7 +27,7 @@ _Dec 12–Dec 18_
 | Human page requests | 50,653 |
 | Unique human visitors (daily avg) | 1,339 |
 | Automated traffic filtered out | 130,413 |
-| Episode downloads (media server) | 106 |
+| Episode downloads (media server) | 109 |
 
 
 **Last 30 days**  
@@ -38,7 +38,7 @@ _Nov 19–Dec 18_
 | Human page requests | 167,608 |
 | Unique human visitors (daily avg) | 841 |
 | Automated traffic filtered out | 517,163 |
-| Episode downloads (media server) | 302 |
+| Episode downloads (media server) | 305 |
 
 
 ## Most-read pages (last 7 days, humans only)
@@ -65,8 +65,8 @@ _Nov 19–Dec 18_
 | `2026-11-14-daily-brief.mp3` | 9 |
 | `2026-10-24-daily-brief.mp3` | 9 |
 | `2026-10-28-daily-brief.mp3` | 9 |
-| `2026-11-20-daily-brief.mp3` | 8 |
+| `2026-11-02-daily-brief.mp3` | 8 |
 
 Episode downloads are counted at the media server. Plays inside Spotify and Apple Podcasts never touch our servers, so this count is a floor, not a ceiling.
 
-_Last updated: 2026-12-19 17:10 UTC, measured at the Cloudflare edge._
+_Last updated: 2026-12-19 21:21 UTC, measured at the Cloudflare edge._
