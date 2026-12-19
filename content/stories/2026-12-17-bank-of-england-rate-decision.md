@@ -1,7 +1,7 @@
 +++
 title = "Bank of England Weighs Knife-Edge Vote on a Rate Hike Above 4 Per Cent"
 date = 2026-12-17T03:00:00-05:00
-lastmod = 2026-12-19T03:00:00-05:00
+lastmod = 2026-12-19T16:30:00-05:00
 draft = false
 slug = "bank-of-england-rate-decision"
 summary = "The Bank of England announces Thursday whether it will raise its benchmark rate from 4 per cent to 4.25 per cent, a decision expected to split its rate-setting committee."
@@ -36,3 +36,9 @@ The decision is expected at midday. Economists say a rise on Thursday could aver
 - [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-17/what-to-expect-from-today-s-knife-edge-boe-decision-video)
 - [City A.M.](https://www.cityam.com/boe-told-to-hold-interest-rates-in-shock-call-from-top-economists/)
 - [BBC Business](https://www.bbc.co.uk/news/business/live/c3dky111m40o?at_medium=RSS&amp;at_campaign=rss)
+
+Update — December 19: The Bank of England's Monetary Policy Committee held the benchmark rate at four per cent, rejecting the move to 4.25 per cent that most analysts had expected. Five of the committee's nine members supported the hold, swayed by the "limited evidence" of knock-on effects from earlier price rises, and the bank suggested a hike could come as soon as February while members await further evidence on the inflationary pressures associated with the Iran war. The pound fell after the announcement, and the FTSE 100 ended the week higher.
+
+Additional source for the December 19 update:
+
+- [City A.M.](https://www.cityam.com/bank-of-england-holds-interest-rates-at-four-per-cent/)
