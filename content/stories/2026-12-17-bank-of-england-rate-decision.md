@@ -1,7 +1,7 @@
 +++
 title = "Bank of England Weighs Knife-Edge Vote on a Rate Hike Above 4 Per Cent"
 date = 2026-12-17T03:00:00-05:00
-lastmod = 2026-12-17T03:00:00-05:00
+lastmod = 2026-12-19T03:00:00-05:00
 draft = false
 slug = "bank-of-england-rate-decision"
 summary = "The Bank of England announces Thursday whether it will raise its benchmark rate from 4 per cent to 4.25 per cent, a decision expected to split its rate-setting committee."
@@ -11,7 +11,7 @@ categories = ["Business"]
 tags = ["bank of england", "interest rates", "inflation", "monetary policy"]
 image = "/images/stories/bank-of-england-rate-decision.webp"
 image_alt = "The glass and stone exterior of the Bank of England on a City of London street in winter, bare trees and empty pavement, overcast morning light reflecting in the windows, restrained grey and stone palette, no people, no readable text"
-refs = 3
+refs = 5
 audio = false
 +++
 
@@ -34,3 +34,5 @@ The decision is expected at midday. Economists say a rise on Thursday could aver
 - [BBC News](https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&amp;at_campaign=rss)
 - [City A.M.](https://www.cityam.com/bank-of-england-set-to-hike-interest-rates-in-knife-edge-vote/)
 - [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-17/what-to-expect-from-today-s-knife-edge-boe-decision-video)
+- [City A.M.](https://www.cityam.com/boe-told-to-hold-interest-rates-in-shock-call-from-top-economists/)
+- [BBC Business](https://www.bbc.co.uk/news/business/live/c3dky111m40o?at_medium=RSS&amp;at_campaign=rss)

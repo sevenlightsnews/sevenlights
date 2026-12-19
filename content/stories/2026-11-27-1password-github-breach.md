@@ -1,7 +1,7 @@
 +++
 title = "1Password Discloses Breach of Customer Data and Source Code"
 date = 2026-11-27T03:00:00-05:00
-lastmod = 2026-11-27T03:00:00-05:00
+lastmod = 2026-12-19T03:00:00-05:00
 draft = false
 slug = "1password-github-breach"
 summary = "The password manager 1Password said Wednesday that a hacker used a compromised employee GitHub account to steal customer records and private source code, though customer vaults were not touched."
@@ -11,7 +11,7 @@ categories = ["Technology"]
 tags = ["1password", "data breach", "github", "cybersecurity", "source code"]
 image = "/images/stories/1password-github-breach.webp"
 image_alt = "Dark data-center corridor with rows of server racks, scattered green and amber indicator lights, an open padlock hanging from a cable tray in the foreground, cool blue light, long shadows, ominous quiet mood, editorial photojournalism, no people, no readable text, 3:2"
-refs = 3
+refs = 6
 +++
 
 ![Dark data-center corridor with rows of server racks, scattered green and amber indicator lights, an open padlock hanging from a cable tray in the foreground, cool blue light, long shadows, ominous quiet mood, editorial photojournalism, no people, no readable text, 3:2](/images/stories/1password-github-breach.webp)
@@ -37,3 +37,6 @@ The episode recalls the first stage of LastPass's 2022 breach, in which an attac
 - [SecurityWeek](https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/)
 - [BleepingComputer](https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/)
 - [The Register](https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317)
+- [SecurityWeek](https://www.securityweek.com/1password-suffers-second-breach-after-supply-chain-attack/)
+- [BleepingComputer](https://www.bleepingcomputer.com/news/security/1password-breach-tied-to-fake-job-interview-ssh-key-theft/)
+- [The Register](https://www.theregister.com/security/2026-12-17/1password-says-fake-job-interview-led-to-breach-of-source-code-and-customer-data/5334812)
