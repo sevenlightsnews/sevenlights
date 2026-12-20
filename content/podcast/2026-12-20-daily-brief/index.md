@@ -2,8 +2,8 @@
 title = "Daily Brief: December 20, 2026"
 date = 2026-12-20T04:00:00-05:00
 author = "Seven Lights"
-audio = "https://media.sevenlights.org/podcasts/2026-12-20-daily-brief.mp3"
-audio_bytes = 12448957
+audio = "https://media.sevenlights.org/podcasts/2026-12-20-daily-brief-v2.mp3"
+audio_bytes = 12439344
 duration = "777"
 duration_human = "13 min"
 explicit = false
