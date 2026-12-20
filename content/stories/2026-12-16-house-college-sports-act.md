@@ -1,7 +1,7 @@
 +++
 title = "House Passes College Sports Bill With Cap on International Athletes"
 date = 2026-12-16T03:00:00-05:00
-lastmod = 2026-12-16T03:00:00-05:00
+lastmod = 2026-12-20T03:00:00-05:00
 draft = false
 slug = "house-college-sports-act"
 summary = "The House passed the Protect College Sports Act on Tuesday, 218-205, a revised overhaul of college athletics that caps international athletes at 20 per cent of most varsity rosters and limits coaches' buyouts, sending the bill back to the Senate."
@@ -11,7 +11,7 @@ categories = ["Politics"]
 tags = ["college sports", "protect college sports act", "ncaa", "house of representatives"]
 image = "/images/stories/house-college-sports-act.webp"
 image_alt = "An empty college football stadium at night with floodlights on, crisp turf markings and goal posts, a few plain helmets on a sideline table in the foreground, cool blue palette, documentary realism, no faces, no readable text"
-refs = 4
+refs = 6
 audio = false
 +++
 
@@ -29,9 +29,13 @@ Republican Sen. Ted Cruz, who negotiated the bill with Democratic Sen. Maria Can
 
 The bill is part of a legislative rush that includes the defense policy bill, the farm bill and an extension of a warrantless surveillance law.
 
+**Update, Dec. 20, 2026:** The Senate approved the bill 71-27 early Sunday, sending the Protect College Sports Act to President Trump's desk. Sen. Ted Cruz, who led the effort with Sen. Maria Cantwell, said "Thousands of student athletes are counting on us." Trump has backed the measure.
+
 ## Sources
 
 - [The Guardian](https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports)
 - [The Hill](https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/)
 - [CBS News](https://www.cbsnews.com/news/house-passes-protect-college-sports-act/)
 - [The New York Times](https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html)
+- [Guardian US](https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa)
+- [The Hill](https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/)
