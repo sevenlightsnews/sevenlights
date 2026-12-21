@@ -1,7 +1,7 @@
 +++
 title = "'Avengers: Doomsday' Sets Record With 75 Million Dollars in Previews"
 date = 2026-12-20T03:00:00-05:00
-lastmod = 2026-12-20T03:00:00-05:00
+lastmod = 2026-12-21T03:00:00-05:00
 draft = false
 slug = "avengers-doomsday-record-previews"
 summary = "'Avengers: Doomsday' earned a record 75 million dollars in Thursday previews, surpassing the preview mark set by 'Spider-Man: Brand New Day,' and its global cumulative total had reached 533 million dollars by Saturday."
@@ -11,7 +11,7 @@ categories = ["Entertainment"]
 tags = ["avengers doomsday", "box office", "marvel", "dune part three", "russo brothers"]
 image = "/images/stories/avengers-doomsday-record-previews.webp"
 image_alt = "A cinema lobby at night, queues of silhouetted patrons outside a marquee-lit entrance, ticket booths and stanchions, warm glow spilling across wet pavement, city lights in the background, no faces in focus, documentary realism, no readable text"
-refs = 3
+refs = 5
 audio = false
 +++
 
@@ -25,8 +25,12 @@ It opened into a competing franchise release. "Dune: Part Three," directed by De
 
 Vulture noted that "Doomsday" had already surpassed one Spider-Man box office record within days of its opening. Trade coverage described the haul as an explosion: Deadline reported that international markets carried the cumulative total, with fans around the world rushing to see what happens as Marvel superheroes en masse are put into peril. The film's wide release follows Friday, when the preview record will be tested against general admissions.
 
+Dec. 21 update: The test produced the biggest opening weekend in box office history. "Avengers: Doomsday" earned an estimated 365 million dollars domestically over three days, along with the biggest opening day, 180 million dollars, The Playlist reported. The film added 610 million dollars internationally for a 975 million dollar global opening, according to SlashFilm, short of the 1.2 billion dollar global opening record held by "Avengers: Endgame."
+
 ## Sources
 
 - [The Playlist](https://theplaylist.net/avengers-doomsday-explodes-to-a-record-75-million-previews-at-thursdays-box-office-20261218/)
 - [Deadline](https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/)
 - [IndieWire](https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-record-breaking-75-million-in-previews-dune-3-1235238067/)
+- [The Playlist](https://theplaylist.net/avengers-doomsday-breaks-spider-man-brand-new-days-all-time-opening-weekend-box-office-record-20261220/)
+- [SlashFilm](https://www.slashfilm.com/2351673/avengers-doomsday-box-office-success-explained/)

@@ -1,7 +1,7 @@
 +++
 title = "Senate Approves Protect College Sports Act in Late-Vote Session, Sending Overhaul to Trump"
 date = 2026-12-20T16:00:00-05:00
-lastmod = 2026-12-20T16:00:00-05:00
+lastmod = 2026-12-21T03:00:00-05:00
 draft = false
 slug = "senate-passes-protect-college-sports-act"
 summary = "The Senate approved the Protect College Sports Act by a vote of 71-27 in the early hours of Sunday, giving final passage to a sweeping overhaul of college athletics that sets national rules on athlete pay, transfers and rosters."
@@ -31,6 +31,8 @@ The bill appeared stalled last week when the House blocked it from advancing. A 
 Opposition persisted to the end. Members of the Congressional Black Caucus and progressive Democrats objected to the compensation limits. "I think there are a whole bunch of things that need to be changed, including what I think is artificially capping the ability of some athletes to be compensated for their talents," Sen. Chris Van Hollen, D-Md., said.
 
 The bill now awaits Trump's signature.
+
+Dec. 21 update: The American Football Coaches Association and the National Association of Basketball Coaches issued statements opposing the bill's contract limits, saying the provisions could destabilize their sports by turning coaches into year-to-year employees, Axios reported. Axios illustrated the buyout cap with an example: coach Kiffin's current breakage would be roughly $62.4 million, or 80 percent of his remaining salary on a seven-year contract, had he left the Tigers today; had the restriction been in place when he signed his deal, the figure would have been less than $400,000.
 
 ## Sources
 
