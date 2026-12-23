@@ -1,7 +1,7 @@
 +++
 title = "US Senate Passes Chip Export Controls in Wake of Nvidia Scandal"
 date = 2026-12-22T03:00:00-05:00
-lastmod = 2026-12-22T03:00:00-05:00
+lastmod = 2026-12-23T03:00:00-05:00
 draft = false
 slug = "senate-chip-export-controls-bill"
 summary = "The Senate unanimously approved new export controls on artificial intelligence chips early Sunday amid the controversy over the alleged diversion of Nvidia processors to China, sending the legislation to the House."
@@ -11,7 +11,7 @@ categories = ["Business"]
 tags = ["nvidia", "semiconductors", "export-controls", "chips", "trade"]
 image = "/images/stories/senate-chip-export-controls-bill.webp"
 image_alt = "Wafers stacked on a cleanroom bench under cool white light, robotic arm above a semiconductor fabrication line through glass, shallow depth of field, wide landscape composition, documentary realism, no readable text"
-refs = 4
+refs = 7
 audio = false
 +++
 
@@ -27,9 +27,14 @@ The measure is backed by Warren and Republican Tom Cotton. "Passing these bills 
 
 China's Foreign Ministry spokesperson Guo Jiakun urged Washington on Monday to stop politicizing and weaponizing trade issues. He said Beijing would act to protect China's sovereignty, security and development interests, as well as the interests of Chinese companies. The administration began reviewing applications for exports of Nvidia's older H200 chips to China on a case-by-case basis in January, subject to security conditions, Treasury Secretary Scott Bessent said.
 
+**Update — Dec. 23, 2026:** The House passed the export-control package unanimously on Monday, voting 331-0 under suspension of the rules, which requires a two-thirds majority, and sent the measures to President Trump's desk. Trump told The Wall Street Journal he was undecided on signing, saying the bill "could drive these stocks down very substantially." China's foreign ministry said Beijing would take resolute measures to safeguard its interests, and the European Commission said it was ready to take necessary steps to protect European interests, keeping all options on the table. The package includes the Match Act, which would impose export restrictions on allies shipping chip technology to China. The Democratic-controlled Congress is due to be sworn in Jan. 3, and Trump has threatened to veto legislation he dislikes from it.
+
 ## Sources
 
 - [The Guardian](https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia)
 - [Mercopress](https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss)
 - [The Hindu](https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece)
 - [Voanews](https://www.voanews.com/a/us-senate-passes-bill-to-tighten-ai-chip-exports-to-china-20261221/8238446.html)
+- [Guardian US](https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips)
+- [The Hill](https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/)
+- [Axios](https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia)

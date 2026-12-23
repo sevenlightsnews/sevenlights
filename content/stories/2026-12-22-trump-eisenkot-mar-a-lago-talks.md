@@ -1,7 +1,7 @@
 +++
 title = "Trump to Meet Israel's New Premier Eisenkot at Mar-a-Lago as Iran and Gaza Top the Agenda"
 date = 2026-12-22T03:00:00-05:00
-lastmod = 2026-12-22T03:00:00-05:00
+lastmod = 2026-12-23T03:00:00-05:00
 draft = false
 slug = "trump-eisenkot-mar-a-lago-talks"
 summary = "US President Donald Trump hosts Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on Tuesday for their first face-to-face meeting, with Iran, Gaza, Syria and military aid on the agenda."
@@ -11,7 +11,7 @@ categories = ["Global"]
 tags = ["trump", "israel", "eisenkot", "mar-a-lago", "diplomacy"]
 image = "/images/stories/trump-eisenkot-mar-a-lago-talks.webp"
 image_alt = "A palm-lined estate driveway at dusk in Florida, iron gates open under warm lamplight, a black SUV waiting at the entrance, sea-dark sky above coconut palms, wide landscape composition, documentary realism, no readable text"
-refs = 5
+refs = 7
 audio = false
 +++
 
@@ -29,6 +29,8 @@ Trump, while at times expressing frustration with Netanyahu, ultimately deferred
 
 Eisenkot departed Israel overnight and spoke to journalists on the tarmac, describing the trip as the first visit to the United States for a meeting with the greatest friend of the State of Israel. Outcomes on military aid, Iran and the Syrian negotiations are expected after Tuesday's talks.
 
+**Update — Dec. 23, 2026:** The meeting took place at Mar-a-Lago on Tuesday. Afterward President Trump told reporters there was "no immediate plan" regarding Iran, saying he was not looking for anything immediate and that Iran, facing high inflation and an oil shortage, was "doing very poorly." The statement set aside for now fresh strikes that Benjamin Netanyahu had pushed for. The two leaders discussed trade, Hamas, Hezbollah, the Gaza peace effort and Israel's relations with post-Assad Syria. Eisenkot, on his first foreign trip since taking office, thanked Trump for his contribution to Israel's national security and called him the best friend of Israel. Trump appeared to urge Netanyahu to stop stoking the right-wing protests against Eisenkot's coalition government that descended into violence last week: "Bibi is a respected man. And I would imagine that would all settle down." Eisenkot presented Trump with a sculpture containing stone from the area in Gaza where his son Gal died in 2023 during military operations to recover hostages from the Oct. 7 attacks.
+
 ## Sources
 
 - [Al-Monitor](https://www.al-monitor.com/originals/2026/12/trump-israels-eisenkot-meet-first-time-iran-and-gaza-agenda)
@@ -36,3 +38,5 @@ Eisenkot departed Israel overnight and spoke to journalists on the tarmac, descr
 - [France 24](https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu)
 - [The Hindu](https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece)
 - [Al Jazeera](https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss)
+- [Al-Monitor](https://www.al-monitor.com/originals/2026/12/trump-says-no-iran-plans-after-meeting-new-israel-pm)
+- [France 24](https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot)

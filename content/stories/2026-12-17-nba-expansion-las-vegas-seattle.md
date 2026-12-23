@@ -1,7 +1,7 @@
 +++
 title = "NBA Set to Vote on Las Vegas Expansion Team, Seattle Decision to Follow"
 date = 2026-12-17T03:00:00-05:00
-lastmod = 2026-12-17T03:00:00-05:00
+lastmod = 2026-12-23T03:00:00-05:00
 draft = false
 slug = "nba-expansion-las-vegas-seattle"
 summary = "The NBA's board of governors will vote next week on approving a Las Vegas expansion franchise owned by Walmart heiress Nancy Walton Laurie, with a Seattle decision to follow."
@@ -11,7 +11,7 @@ categories = ["Sports"]
 tags = ["nba", "expansion", "las vegas", "seattle"]
 image = "/images/stories/nba-expansion-las-vegas-seattle.webp"
 image_alt = "An empty professional basketball arena at night seen from the upper stands, polished court and darkened seating bowl, scoreboards dim, single work light on the parquet-free center circle, cool blue palette, no people, no readable text"
-refs = 4
+refs = 6
 audio = false
 +++
 
@@ -29,9 +29,13 @@ Commissioner Adam Silver has pointed to the endurance of Seattle's attachment to
 
 The Las Vegas vote is set for next week. The Seattle terms remain under negotiation.
 
+**Update — Dec. 23, 2026:** The NBA's Board of Governors voted unanimously on Tuesday to approve the Las Vegas expansion franchise, awarding the league's 31st team to the ownership group led by Walmart heiress Nancy Walton Laurie and her husband Bill. The team is set to begin play in the 2029-30 season, the league's first expansion since the Charlotte Bobcats joined in 2004. ESPN reported the franchise was sold for $10.5 billion, with the Lauries committing an additional $2.5 billion toward a new arena designed specifically for NBA basketball. Commissioner Adam Silver said Las Vegas is one of the world's most dynamic sports and entertainment markets. The league continues to consider a return to Seattle, which lost the SuperSonics when the team relocated to Oklahoma City in 2008.
+
 ## Sources
 
 - [The Athletic](https://www.nytimes.com/athletic/7868663/2026/12/16/nba-expansion-las-vegas-vote-seattle-team/)
 - [CBS Sports](https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-seattle/)
 - [The Guardian](https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029)
 - [SI](https://www.si.com/mx/basquetbol/volveran-supersonics-nba-espera-sumar-nuevos-equipos-las-vegas-seattle?utm_source=RSS)
+- [Guardian Sport](https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball)
+- [BBC Sport](https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&amp;at_campaign=rss)
