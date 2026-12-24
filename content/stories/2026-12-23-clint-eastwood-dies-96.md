@@ -1,7 +1,7 @@
 +++
 title = "Clint Eastwood, Actor and Director Who Defined an Era, Dies at 96"
 date = 2026-12-23T03:00:00-05:00
-lastmod = 2026-12-23T03:00:00-05:00
+lastmod = 2026-12-24T03:00:00-05:00
 draft = false
 slug = "clint-eastwood-dies-96"
 summary = "Clint Eastwood, the actor who rose from spaghetti Westerns and Dirty Harry to become an Oscar-winning director, has died at 96, his family said Tuesday."
@@ -11,7 +11,7 @@ categories = ["Entertainment"]
 tags = ["clint-eastwood", "hollywood", "obituary", "filmmaker", "dirty-harry"]
 image = "/images/stories/clint-eastwood-dies-96.webp"
 image_alt = "An empty director's chair on a quiet studio backlot at golden hour with lighting rigs in the soft background, wide landscape composition, documentary realism, no readable text"
-refs = 5
+refs = 8
 audio = false
 +++
 
@@ -27,6 +27,8 @@ Eastwood served one term as mayor of Carmel, elected as an independent in the 19
 
 Tributes from across the film industry were expected. Eastwood's career, which spanned nearly seven decades on both sides of the camera, ended at his home in Carmel.
 
+Update — December 24, 2026: The Monterey County coroner confirmed that Eastwood died of natural causes, according to the Deadline and Rolling Stone reports, which said the family confirmed the cause to the coroner's office and sheriff's department Wednesday. Publications including Vulture compiled tributes from directors, actors and fellow filmmakers, and the family said Eastwood died peacefully at his ranch in Carmel.
+
 ## Sources
 
 - [Boston Globe](https://www.boston.com/culture/entertainment/2026/12/22/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96/)
@@ -34,3 +36,6 @@ Tributes from across the film industry were expected. Eastwood's career, which s
 - [US Magazine](https://www.usmagazine.com/celebrity-news/news/clint-eastwood-dead-at-96-actor-and-director-died-at-home/)
 - [Variety](https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/)
 - [The Playlist](https://theplaylist.net/clint-eastwood-legendary-filmmaker-hollywood-dead-obituary-20261222/)
+- [Deadline](https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/)
+- [Rolling Stone Movies](https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-cause-of-death-revealed-1235683100/)
+- [Vulture](http://www.vulture.com/article/clint-eastwood-tributes.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
