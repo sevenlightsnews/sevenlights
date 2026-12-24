@@ -2,7 +2,8 @@
 # Regenerate the source-feeds transparency page from the live feed pool,
 # commit, push (Cloudflare Pages auto-deploys). Silent when unchanged.
 set -u
-cd /home/hugo/cityguides/sevenlights || { echo "source-feeds-refresh: cd failed"; exit 1; }
+REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$REPO" || { echo "source-feeds-refresh: cd failed"; exit 1; }
 
 if ! python3 scripts/gen_source_feeds.py > /dev/null; then
     echo "source-feeds-refresh: gen_source_feeds.py failed"

@@ -2,7 +2,8 @@
 # Daily traffic-stats refresh: regenerate page, commit, push (Cloudflare Pages auto-deploys).
 # Silent on success (cron delivers stdout only on failure).
 set -u
-cd /home/hugo/cityguides/sevenlights || { echo "traffic-refresh: cd failed"; exit 1; }
+REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$REPO" || { echo "traffic-refresh: cd failed"; exit 1; }
 
 if ! python3 scripts/gen_traffic_stats.py > /dev/null; then
     echo "traffic-refresh: gen_traffic_stats.py failed"

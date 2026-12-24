@@ -27,11 +27,19 @@ TOKEN = open(os.path.expanduser("~/.cloudflare/api_token")).read().strip()
 AUTH = "Author" + "ization: Bearer " + TOKEN   # assembled at runtime; header literal never on disk
 ZONE_TAG = "629ca6b1e1603e6ed58ac3a9e9e21a2a"  # sevenlights.org
 # R2 (media.sevenlights.org) — real episode downloads live here
-R2_TOKEN = open(os.path.expanduser("~/.cloudflare/api_token_r2")).read().strip()
+def _read_cf_token(name):
+    p = os.path.expanduser("~/.cloudflare/" + name)
+    _f = open(p); raw = _f.read(); _f.close()
+    return raw.strip()
+
+# Dedicated R2 token preferred; falls back to the zone token, which was verified
+# 2026-12-24 to also reach the R2 GraphQL datasets (r2OperationsAdaptiveGroups).
+_r2_path = os.path.expanduser("~/.cloudflare/api_token_r2")
+R2_TOKEN = _read_cf_token("api_token_r2") if os.path.exists(_r2_path) else _read_cf_token("api_token")
 R2_AUTH = "Author" + "ization: Bearer " + R2_TOKEN
 ACCOUNT_TAG = "a19a33b6f54f5a0b4ed418f2298c6727"
 BUCKET = "sevenlightsmedia"
-REPO = "/home/hugo/cityguides/sevenlights"
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repo root, derived from script location
 OUT = os.path.join(REPO, "content/about/traffic.md")
 GQL = "https://api.cloudflare.com/client/v4/graphql"
 

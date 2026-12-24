@@ -8,8 +8,10 @@ import importlib.util
 import sys
 from urllib.parse import urlparse
 
-CORE = "/home/hugo/.hermes/scripts/news_digest_core.py"
-OUT = "/home/hugo/cityguides/sevenlights/content/about/source-feeds.md"
+import os
+_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repo root, derived from script location
+CORE = os.path.expanduser("~/.hermes/scripts/news_digest_core.py")
+OUT = os.path.join(_REPO, "content/about/source-feeds.md")
 
 # Pipeline category key -> (site section label, order)
 SECTIONS = [
