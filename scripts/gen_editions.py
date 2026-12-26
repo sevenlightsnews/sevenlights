@@ -39,15 +39,22 @@ def main() -> int:
         if os.path.exists(ed_file):
             continue
         os.makedirs(ed_dir, exist_ok=True)
-        # 06:00 ET = the pipeline's publish time; keeps the edition sorted
-        # with its day regardless of individual story timestamps.
+        # 03:00 ET = the pipeline's story publish time (stories stamp 03:00).
+        # The stamp MUST precede the day's first CF build: Hugo's
+        # buildFuture=false skips future-dated pages, and the morning build
+        # (~05:00, after the ~04:45 editions push) ran before a 06:00 stamp,
+        # so the edition page only went live on the 12:10 traffic-refresh push.
+        # 03:00 is always safe: this page is created ~03:10+ at the earliest,
+        # so every build carrying it runs after its stamp. Keeps the edition
+        # sorted with its day in date-ordered listings (home RSS includes
+        # edition pages alongside stories).
         # ET: DST runs Mar-Nov (approx); editions only need stable ordering.
         offset = "-04:00" if 3 <= day.month <= 11 else "-05:00"
         with open(ed_file, "w") as f:
             f.write(
                 "+++\n"
                 f'title = "{title}"\n'
-                f"date = {d}T06:00:00{offset}\n"
+                f"date = {d}T03:00:00{offset}\n"
                 "+++\n"
             )
         created += 1
