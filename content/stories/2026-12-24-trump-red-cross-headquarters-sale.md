@@ -31,9 +31,14 @@ The president said he is exploring using the buildings as additional White House
 
 The Red Cross said it will meet with the White House. Until that meeting occurs, the contract stands and the investigation by congressional Democrats moves forward.
 
+**Dec. 26 update:** Congressional Democrats have moved to organize opposition to the sale. House Democratic Leader Hakeem Jeffries called the sale "the classic definition of corrupt self-dealing," adding: "We will not let it stand." Reps. Robert Garcia (D-Calif.) and Rick Larsen (D-Wash.), the incoming chairs of the House Oversight and Transportation and Infrastructure committees, issued a joint statement vowing to stop the sale. Sen. Maggie Hassan (D-N.H.), who will have the authority to issue subpoenas without Republican sign-off when she takes the gavel of the Senate Homeland Security and Governmental Affairs Committee in January, is demanding that the General Services Administration turn over eight sets of documents, including property appraisals and legal opinions justifying the sale. Axios reported that the deal could be scaled back or scrapped depending on how much space the Red Cross needs, with the sale expected to close within 90 days.
+
 ## Sources
 
 - [Axios](https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation)
+- [Axios](https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house)
+- [The Hill](https://thehill.com/homenews/senate/6300600-gop-to-block-trump-red-cross-sale/)
+- [NPR](https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq)
 - [The Hill](https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/)
 - [Washington Post](https://www.washingtonpost.com/politics/2026/12/23/is-trumps-red-cross-property-deal-legalits-complicated/)
 - [Seattle Times](https://www.seattletimes.com/nation-world/nation/red-cross-says-it-will-meet-with-white-house-following-report-its-headquarters-will-be-sold/?utm_source=RSS&amp;utm_medium=Referral&amp;utm_campaign=RSS_nation)
