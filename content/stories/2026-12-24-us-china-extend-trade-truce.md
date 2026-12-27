@@ -31,6 +31,8 @@ Coverage of the decision in Washington also noted concurrent movement on artific
 
 The truce holds until July 10, 2027. Both governments have committed to continuing consultations through the bilateral economic and trade mechanism, and neither has announced further tariff increases or new export restrictions.
 
+Update — Dec. 27, 2026: Wall Street Journal reported that U.S. stocks rose in a shortened Christmas Eve trading session after the extension was confirmed. BBC Business reported that Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said the extension "avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries," and that China's Commerce Ministry confirmed the agreement, saying it followed "important consensus reached by the two heads of state" at their meeting in Miami this month. The truce, which had paused steep tariff threats between the sides, was set to expire on Jan. 10.
+
 ## Sources
 
 - [NPR Economy](https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce)
