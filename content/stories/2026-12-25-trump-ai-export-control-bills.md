@@ -1,7 +1,7 @@
 +++
 title = "Trump Says He Will Sign Bills Restricting AI Chip Exports to China"
 date = 2026-12-25T03:00:00-05:00
-lastmod = 2026-12-26T16:00:00-05:00
+lastmod = 2026-12-28T03:00:00-05:00
 draft = false
 slug = "trump-ai-export-control-bills"
 summary = "President Trump said Thursday he would sign legislation tightening restrictions on China's access to advanced American artificial intelligence chips, prompting Beijing to warn of countermeasures."
@@ -29,6 +29,8 @@ Chinese officials warned that the export controls would likely cause a trade war
 The legislation arrives as both governments operate under the extended trade truce. Mr. Trump announced the six-month extension on Wednesday, the day before his statement on the chip bills, according to the PBS NewsHour and Reuters.
 
 Dec. 26 update: Speaking at his Mar-a-Lago resort on Christmas Eve, Mr. Trump said he would sign the bill but reserved discretion over its implementation. "A lot of the details are up to the president," he said, adding that the United States would "guard our lead chips" while selling others around the world. The bill, which Congress passed unanimously, allows the president to decide which chips may be sold. NPR reported the remarks came after Mr. Trump shared misgivings about the legislation, which has drawn stern protests from Beijing.
+
+Dec. 28 update: Mr. Trump reversed course again on Sunday, saying he would not sign the Export Controls Modernization Act of 2026 but would allow it to become law. "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump," he wrote on his social media platform, the PBS NewsHour reported. The measure, which Congress passed unanimously, will become law Jan. 1 without his signature. Mr. Trump blamed the bill for China ending its pledge to buy American agricultural exports, including wheat and soybeans, writing that "all of that is DEAD" and attributing it to the "false bravado" of certain senators. He had told NBC News late last week that he had decided to sign the bill, a turn from his previously stated aversion to the legislation, according to Yahoo Finance. Beijing had warned of retaliation in response to the measure; the Chinese Embassy in Washington did not immediately respond to a request for comment.
 
 ## Sources
 

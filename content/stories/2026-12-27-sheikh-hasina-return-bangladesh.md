@@ -1,7 +1,7 @@
 +++
 title = "Ousted Premier Hasina to Return to Bangladesh Monday Despite Death Sentence"
 date = 2026-12-27T03:00:00-05:00
-lastmod = 2026-12-27T03:00:00-05:00
+lastmod = 2026-12-28T03:00:00-05:00
 draft = false
 slug = "sheikh-hasina-return-bangladesh"
 summary = "Sheikh Hasina, the ousted prime minister of Bangladesh, will attempt to enter her country Monday through the Benapole border crossing, her Awami League party said, more than two years after she fled to exile in India."
@@ -28,6 +28,8 @@ Supporters of Hasina took to the streets in the days before the planned return, 
 The former premier's transit runs through Petrapole, a major trade gateway between the two countries just west of Benapole, where bus services had been suspended. Traders feared the return would disrupt commerce. "One thing that is clear is there will be chaos," said Sasanka Chakraborty, head of Petrapole's customs agents' union. "We are hearing highways have been blocked which means deliveries will take longer, and we will have to bear the economic cost of that." Local traders also feared a fresh deterioration in relations between New Delhi and Dhaka, already strained since Hasina's ouster.
 
 Hasina's party said she would attempt the crossing on Monday. Whether she reaches the border, and what follows her entry, remained unresolved as both governments held security positions along the frontier.
+
+Dec. 28 update: Hasina reached the Indian side of the Benapole crossing on Monday in her first public appearance since 2024, stepping out of a car at Petrapole dressed in a green, handwoven sari, smiling and waving to reporters. "I will try my best to return, I want to go back home. I want all international organisations to help me return to my country," she told reporters in Bengali, the CNA reported. Hundreds of supporters of the banned Awami League, many also in exile since 2024, gathered before dawn in Kolkata and set off in more than a dozen vehicles toward the Petrapole-Benapole crossing, where more than 1,500 security personnel, including female police officers, were deployed alongside a prison van, and army troops with tanks were seen, a Border Guard Bangladesh officer said. Bangladesh authorities denied her entry. "They put everything under lock and key and started throwing bombs. We cannot risk lives of so many people," Hasina said after emerging from the Indian side of the Petrapole Integrated Check Post, The Hindu reported; she said she would attempt again next month. Violence flared elsewhere in the country: a hospital official said at least one person was killed and more than 20 injured in clashes near Gopalganj, Hasina's stronghold, with about 20 to 25 people admitted with bullet injuries, several in critical condition. Prime Minister Tarique Rahman's government, which has demanded Hasina's formal extradition from India and said she faces arrest if she returns, called an urgent meeting with other political parties in Dhaka. Three persons, including an alleged Bangladesh Nationalist Party leader, were held with firearms in the border town of Bongaon, West Bengal, police said.
 
 ## Sources
 
