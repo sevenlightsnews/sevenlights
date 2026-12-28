@@ -1,72 +1,72 @@
 +++
 title = "Traffic Statistics"
 description = "Seven Lights readership, measured at the Cloudflare edge with bots and scrapers filtered out. Updated daily."
-date = 2026-12-27T17:10:32Z
-lastmod = 2026-12-27T17:10:32Z
+date = 2026-12-28T08:36:19Z
+lastmod = 2026-12-28T08:36:19Z
 draft = false
 +++
 
 These figures count **human visitors only**. Bots, scrapers, scanner probes, search-engine crawlers, and automated floods are filtered out before counting. Data lags about one day; "Last 24 hours" covers the most recent complete day.
 
 **Last 24 hours**  
-_Dec 26_
+_Dec 27_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 4,402 |
-| Unique human visitors (daily avg) | 1,327 |
-| Automated traffic filtered out | 12,562 |
-| Episode downloads (media server) | 1 |
+| Human page requests | 5,964 |
+| Unique human visitors (daily avg) | 1,561 |
+| Automated traffic filtered out | 9,616 |
+| Episode downloads (media server) | 0 |
 
 
 **Last 7 days**  
-_Dec 20–Dec 26_
+_Dec 21–Dec 27_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 37,726 |
-| Unique human visitors (daily avg) | 1,421 |
-| Automated traffic filtered out | 70,413 |
-| Episode downloads (media server) | 113 |
+| Human page requests | 37,915 |
+| Unique human visitors (daily avg) | 1,487 |
+| Automated traffic filtered out | 70,071 |
+| Episode downloads (media server) | 108 |
 
 
 **Last 30 days**  
-_Nov 27–Dec 26_
+_Nov 28–Dec 27_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 174,073 |
-| Unique human visitors (daily avg) | 905 |
-| Automated traffic filtered out | 483,167 |
-| Episode downloads (media server) | 362 |
+| Human page requests | 178,173 |
+| Unique human visitors (daily avg) | 912 |
+| Automated traffic filtered out | 476,495 |
+| Episode downloads (media server) | 357 |
 
 
 ## Most-read pages (last 7 days, humans only)
 
 | Page | Requests |
 |---|---|
-| `/podcast/2026-12-23-daily-brief/` | 2,910 |
-| `/podcast/2026-12-20-daily-brief/` | 1,424 |
-| `/` | 1,216 |
-| `/2026/12/23/spacex-starship-double-catch/` | 726 |
-| `/2026/12/23/clint-eastwood-dies-96/` | 712 |
-| `/2026/12/25/curiosity-longest-mars-mission/` | 656 |
-| `/2026/12/26/finland-shoots-down-suspected-russian-cruise-missile/` | 479 |
-| `/podcast/2026-12-22-daily-brief/` | 349 |
+| `/podcast/2026-12-23-daily-brief/` | 2,919 |
+| `/` | 1,304 |
+| `/2026/12/23/spacex-starship-double-catch/` | 731 |
+| `/2026/12/23/clint-eastwood-dies-96/` | 725 |
+| `/2026/12/25/curiosity-longest-mars-mission/` | 672 |
+| `/2026/12/27/harry-potter-hbo-uk-record-audience/` | 554 |
+| `/2026/12/26/finland-shoots-down-suspected-russian-cruise-missile/` | 543 |
+| `/2026/12/27/windows-smb-flaw-mitigations/` | 372 |
 
 ## Episode downloads (last 30 days)
 
 | File | Downloads |
 |---|---|
-| `2026-11-08-daily-brief-v2.mp3` | 10 |
-| `2026-11-01-daily-brief.mp3` | 9 |
+| `2026-11-08-daily-brief-v2.mp3` | 9 |
 | `2026-11-07-daily-brief.mp3` | 9 |
 | `2026-10-28-daily-brief.mp3` | 9 |
 | `2026-10-29-daily-brief.mp3` | 9 |
 | `2026-11-16-daily-brief.mp3` | 9 |
 | `2026-11-14-daily-brief.mp3` | 9 |
 | `2026-11-02-daily-brief.mp3` | 8 |
+| `2026-11-01-daily-brief.mp3` | 8 |
 
 Episode downloads are counted at the media server. Plays inside Spotify and Apple Podcasts never touch our servers, so this count is a floor, not a ceiling.
 
-_Last updated: 2026-12-27 17:10 UTC, measured at the Cloudflare edge._
+_Last updated: 2026-12-28 08:36 UTC, measured at the Cloudflare edge._
