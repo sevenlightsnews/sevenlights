@@ -1,7 +1,7 @@
 +++
 title = "Six Hospitalized in Shooting at Sikh Temple in Northern California"
 date = 2026-12-28T03:00:00-05:00
-lastmod = 2026-12-28T03:00:00-05:00
+lastmod = 2026-12-29T03:00:00-05:00
 draft = false
 slug = "sikh-temple-shooting-french-camp"
 summary = "Six people were hospitalized and one person detained after a shooting Sunday evening at a Sikh temple in French Camp, California, in San Joaquin County, the sheriff's office said."
@@ -28,6 +28,8 @@ Brent said investigators believed the shooting was an isolated, targeted inciden
 California Gov. Gavin Newsom said state law enforcement was on scene to assist local agencies and offered condolences to the victims. Xavier Becerra, governor-elect of California, said in a statement that no one should ever fear for their safety in a place of worship. Stockton city councilmember Mario Enriquez thanked the sheriff's office and other local agencies that responded.
 
 Investigators have not released the identity of the detained person or provided further details about what led to the gunfire.
+
+Dec. 29 update: The man wounded in the shooting has died, and five others were injured, authorities said Monday. A person arrested after the shooting has been released and no one else is in custody, the San Joaquin County Sheriff's Office said. The office said nothing indicated the shooting was "an act of bias, driven by anti-religious sentiment, or that the Sikh community was intentionally targeted," calling it an isolated incident. Hundreds of people were at the temple Sunday for the last day of Shaheedi Week, a weeklong observance honoring the martyrdom of Guru Gobind Singh's four sons and mother in December 1704, kept with prayer, devotional music, community meals and selfless service. Detectives were working to determine the circumstances leading up to the shooting; there had been an "altercation" at the temple earlier Sunday that was not reported to law enforcement, the sheriff's office said. The Sikh Coalition, a national group that defends the civil rights of Sikhs, said "no individual or group should ever air their personal grievances – violently or otherwise – in our sacred spaces."
 
 ## Sources
 
