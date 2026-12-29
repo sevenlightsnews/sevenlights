@@ -1,8 +1,8 @@
 +++
 title = "Traffic Statistics"
 description = "Seven Lights readership, measured at the Cloudflare edge with bots and scrapers filtered out. Updated daily."
-date = 2026-12-29T08:43:20Z
-lastmod = 2026-12-29T08:43:20Z
+date = 2026-12-29T17:10:35Z
+lastmod = 2026-12-29T17:10:35Z
 draft = false
 +++
 
@@ -13,10 +13,10 @@ _Dec 28_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 6,529 |
-| Unique human visitors (daily avg) | 1,439 |
-| Automated traffic filtered out | 13,589 |
-| Episode downloads (media server) | 4 |
+| Human page requests | 6,557 |
+| Unique human visitors (daily avg) | 1,455 |
+| Automated traffic filtered out | 13,561 |
+| Episode downloads (media server) | 13 |
 
 
 **Last 7 days**  
@@ -24,10 +24,10 @@ _Dec 22–Dec 28_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 40,134 |
-| Unique human visitors (daily avg) | 1,540 |
-| Automated traffic filtered out | 76,805 |
-| Episode downloads (media server) | 111 |
+| Human page requests | 40,080 |
+| Unique human visitors (daily avg) | 1,525 |
+| Automated traffic filtered out | 76,862 |
+| Episode downloads (media server) | 120 |
 
 
 **Last 30 days**  
@@ -35,20 +35,20 @@ _Nov 29–Dec 28_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 180,202 |
-| Unique human visitors (daily avg) | 909 |
-| Automated traffic filtered out | 475,119 |
-| Episode downloads (media server) | 357 |
+| Human page requests | 183,491 |
+| Unique human visitors (daily avg) | 905 |
+| Automated traffic filtered out | 471,845 |
+| Episode downloads (media server) | 366 |
 
 
 ## Most-read pages (last 7 days, humans only)
 
 | Page | Requests |
 |---|---|
-| `/podcast/2026-12-23-daily-brief/` | 2,928 |
-| `/` | 1,436 |
+| `/podcast/2026-12-23-daily-brief/` | 2,926 |
+| `/` | 1,389 |
 | `/podcast/2026-12-28-daily-brief/` | 1,257 |
-| `/2026/12/27/harry-potter-hbo-uk-record-audience/` | 1,152 |
+| `/2026/12/27/harry-potter-hbo-uk-record-audience/` | 1,153 |
 | `/2026/12/23/spacex-starship-double-catch/` | 734 |
 | `/2026/12/23/clint-eastwood-dies-96/` | 731 |
 | `/2026/12/25/curiosity-longest-mars-mission/` | 681 |
@@ -63,10 +63,10 @@ _Nov 29–Dec 28_
 | `2026-11-01-daily-brief.mp3` | 9 |
 | `2026-11-08-daily-brief-v2.mp3` | 9 |
 | `2026-10-28-daily-brief.mp3` | 9 |
+| `2026-11-16-daily-brief.mp3` | 9 |
 | `2026-11-14-daily-brief.mp3` | 9 |
 | `2026-11-30-daily-brief.mp3` | 8 |
-| `2026-11-12-daily-brief.mp3` | 8 |
 
 Episode downloads are counted at the media server. Plays inside Spotify and Apple Podcasts never touch our servers, so this count is a floor, not a ceiling.
 
-_Last updated: 2026-12-29 08:43 UTC, measured at the Cloudflare edge._
+_Last updated: 2026-12-29 17:10 UTC, measured at the Cloudflare edge._
