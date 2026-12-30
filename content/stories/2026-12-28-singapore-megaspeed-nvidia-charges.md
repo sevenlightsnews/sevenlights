@@ -1,7 +1,7 @@
 +++
 title = "Singapore Charges Megaspeed Over Transfer of Nvidia AI Chips"
 date = 2026-12-28T03:00:00-05:00
-lastmod = 2026-12-28T03:00:00-05:00
+lastmod = 2026-12-30T03:00:00-05:00
 draft = false
 slug = "singapore-megaspeed-nvidia-charges"
 summary = "Singapore became the first country to bring criminal charges against Megaspeed International Pte, charging the former Nvidia customer with conspiring to transfer 576 servers equipped with Nvidia AI chips worth almost $162 million."
@@ -11,7 +11,7 @@ categories = ["Business"]
 tags = ["megaspeed", "nvidia", "singapore", "export-controls", "chip-smuggling"]
 image = "/images/stories/singapore-megaspeed-nvidia-charges.webp"
 image_alt = "Server racks in a data center aisle lit by cool blue light, dense rows of networking equipment with cables running overhead, a technician's silhouette at the far end, wide landscape composition, documentary realism, no readable text"
-refs = 4
+refs = 5
 audio = false
 +++
 
@@ -25,9 +25,12 @@ Local police said in a statement that the charges linked Aperia — the subject 
 
 Bloomberg reported that the charges signaled the city-state's resolve to clamp down on the smuggling of Nvidia's AI chips to China. CNBC reported the servers at the center of the charges were valued at $161.84 million in total, and that prosecutors allege they represented proceeds of fraud.
 
+Dec. 30 update: The Singapore case, which has been adjourned to Feb. 22, makes Megaspeed the seventh company to be charged, according to ABC News. The wire service reported that the Singapore case does not involve violations of U.S. export controls. Megaspeed has also been named in a U.S. criminal investigation over allegations of circumventing export restrictions to route large quantities of the chips to Chinese companies; U.S. prosecutors earlier this month accused the Chinese businessperson Shuwei Shao and two others of conspiring to divert Nvidia-powered servers to China, alleging Shao financed purchases for Megaspeed and its customers, though Megaspeed has not been charged in the U.S. case. ABC News also reported that Megaspeed was previously led by Alice Huang, a businesswoman whose affair with Nvidia CEO Jensen Huang led to the tech CEO's resignation in November; U.S. officials have said they believe she was a Chinese intelligence asset. Jensen Huang was reinstated by the company's board less than two weeks later after intervention by U.S. President Donald Trump.
+
 ## Sources
 
 - [Bloomberg Tech](https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges)
 - [CNBC](https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html)
 - [NYT Business](https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html)
 - [Seattle Times](https://www.seattletimes.com/business/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/?utm_source=RSS&amp;utm_medium=Referral&amp;utm_campaign=RSS_business)
+- [ABC News](https://abcnews.com/Business/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204792)
