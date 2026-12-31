@@ -1,8 +1,8 @@
 +++
 title = "Traffic Statistics"
 description = "Seven Lights readership, measured at the Cloudflare edge with bots and scrapers filtered out. Updated daily."
-date = 2026-12-31T08:37:05Z
-lastmod = 2026-12-31T08:37:05Z
+date = 2026-12-31T17:10:16Z
+lastmod = 2026-12-31T17:10:16Z
 draft = false
 +++
 
@@ -13,10 +13,10 @@ _Dec 30_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 8,200 |
-| Unique human visitors (daily avg) | 1,513 |
-| Automated traffic filtered out | 14,007 |
-| Episode downloads (media server) | 1 |
+| Human page requests | 8,287 |
+| Unique human visitors (daily avg) | 1,468 |
+| Automated traffic filtered out | 13,920 |
+| Episode downloads (media server) | 4 |
 
 
 **Last 7 days**  
@@ -24,10 +24,10 @@ _Dec 24–Dec 30_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 46,927 |
+| Human page requests | 46,913 |
 | Unique human visitors (daily avg) | 1,422 |
-| Automated traffic filtered out | 102,555 |
-| Episode downloads (media server) | 77 |
+| Automated traffic filtered out | 102,569 |
+| Episode downloads (media server) | 80 |
 
 
 **Last 30 days**  
@@ -35,23 +35,23 @@ _Dec 1–Dec 30_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 189,524 |
-| Unique human visitors (daily avg) | 945 |
-| Automated traffic filtered out | 464,801 |
-| Episode downloads (media server) | 351 |
+| Human page requests | 189,146 |
+| Unique human visitors (daily avg) | 943 |
+| Automated traffic filtered out | 465,194 |
+| Episode downloads (media server) | 354 |
 
 
 ## Most-read pages (last 7 days, humans only)
 
 | Page | Requests |
 |---|---|
-| `/2026/12/29/apple-music-club-nye-dj-mixes/` | 8,087 |
-| `/podcast/2026-12-29-daily-brief/` | 3,619 |
-| `/` | 1,602 |
+| `/2026/12/29/apple-music-club-nye-dj-mixes/` | 8,082 |
+| `/podcast/2026-12-29-daily-brief/` | 3,621 |
+| `/` | 1,620 |
 | `/podcast/2026-12-28-daily-brief/` | 1,279 |
-| `/2026/12/27/harry-potter-hbo-uk-record-audience/` | 1,169 |
-| `/2026/12/25/curiosity-longest-mars-mission/` | 702 |
-| `/2026/12/26/finland-shoots-down-suspected-russian-cruise-missile/` | 600 |
+| `/2026/12/27/harry-potter-hbo-uk-record-audience/` | 1,170 |
+| `/2026/12/25/curiosity-longest-mars-mission/` | 703 |
+| `/2026/12/26/finland-shoots-down-suspected-russian-cruise-missile/` | 599 |
 | `/2026/12/28/serbia-saicic-presidential-victory/` | 430 |
 
 ## Episode downloads (last 30 days)
@@ -71,4 +71,4 @@ Episode downloads are counted at the media server. Plays inside Spotify and Appl
 
 _On a few days the per-day detail sample caps out during bot floods; human counts for those days are a lower bound._
 
-_Last updated: 2026-12-31 08:37 UTC, measured at the Cloudflare edge._
+_Last updated: 2026-12-31 17:10 UTC, measured at the Cloudflare edge._
