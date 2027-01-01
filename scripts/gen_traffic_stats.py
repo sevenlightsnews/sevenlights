@@ -74,21 +74,30 @@ ROLLUP = ('query($zt:String!,$from:String!,$to:String!){viewer{zones(filter:{zon
 def _gql_post(auth, body, label):
     """POST with retry: Cloudflare Analytics GraphQL throws transient
     INTERNAL_SERVER_ERROR (observed 2026-11-17 ray a5c05ed7ffd751aa-AMS);
-    a single 500 used to fail the whole daily refresh. 4 tries, 20s backoff."""
+    a single 500 used to fail the whole daily refresh. 4 tries, 20s backoff.
+    Also catches subprocess timeouts — 2027-01-01 one 90s-slow query crashed
+    the run because TimeoutExpired was never caught (API was healthy; the
+    identical query answered in 3s minutes later). curl --max-time 85 makes
+    curl exit cleanly before the 90s subprocess backstop."""
     last = ""
     for attempt in range(1, 5):
-        r = subprocess.run(["curl", "-s", "-X", "POST", GQL,
-                            "-H", auth, "-H", "Content-Type: application/json",
-                            "-d", body],
-                           capture_output=True, text=True, timeout=90)
         try:
-            d = json.loads(r.stdout)
-        except (json.JSONDecodeError, TypeError):
-            last = f"non-JSON response (rc={r.returncode})"
-        else:
-            if not d.get("errors"):
-                return d
-            last = json.dumps(d["errors"])[:400]
+            r = subprocess.run(["curl", "-s", "--max-time", "85", "-X", "POST", GQL,
+                                "-H", auth, "-H", "Content-Type: application/json",
+                                "-d", body],
+                               capture_output=True, text=True, timeout=90)
+            try:
+                d = json.loads(r.stdout)
+            except (json.JSONDecodeError, TypeError):
+                last = f"non-JSON response (rc={r.returncode})"
+            else:
+                if not d.get("errors"):
+                    return d
+                last = json.dumps(d["errors"])[:400]
+        except subprocess.TimeoutExpired:
+            last = f"curl exceeded 90s on attempt {attempt} (transient API/network slowness)"
+        except OSError as e:
+            last = f"curl launch failed: {e}"
         if attempt < 4:
             time.sleep(20 * attempt)
     raise SystemExit(f"{label} GraphQL errors after 4 tries: {last}")
