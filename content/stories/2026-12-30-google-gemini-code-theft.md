@@ -11,7 +11,7 @@ categories = ["Technology"]
 tags = ["google", "gemini", "data-breach", "fbi", "cybersecurity"]
 image = "/images/stories/google-gemini-code-theft.webp"
 image_alt = "A data center aisle with one server rack glowing cold blue against dark rows of equipment, abstract light streaks drawn out of the machine like escaping vapor, wide landscape composition, documentary realism, no readable text"
-refs = 3
+refs = 4
 audio = false
 +++
 
@@ -31,8 +31,11 @@ The breach can still be a problem in the future, depending on what was taken and
 
 The theft of model code adds to a recent wave of cyber-attacks around the world that have been linked to the rise of artificial intelligence, according to AppleInsider.
 
+Update — January 1, 2027: Google's rival artificial intelligence company Anthropic was unsuccessfully targeted by a cyberattack similar to the one that led to the Gemini code theft, according to Reuters. Anthropic detected and successfully blocked the attempts, The Hacker News reported, with no evidence of any material impact: no source code, customer or employee data, models, or model weights were stolen or accessed in an unauthorized manner. Chief executive Dario Amodei wrote on X that the company is making security its "top priority in the new year," adding that who resists an attack and who falls prey to one "can involve a lot of luck," and that its security needs to get much stronger in the near future.
+
 ## Sources
 
 - [AppleInsider](https://appleinsider.com/articles/26/12/29/google-gemini-models-stolen-in-major-ai-code-breach?utm_source=rss)
 - [SecurityWeek](https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/)
 - [BBC Tech](https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&amp;at_campaign=rss)
+- [The Hacker News](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)

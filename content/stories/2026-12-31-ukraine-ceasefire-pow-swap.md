@@ -11,7 +11,7 @@ categories = ["Global"]
 tags = ["ukraine","russia","ceasefire","prisoner-swap"]
 image = "/images/stories/ukraine-ceasefire-pow-swap.webp"
 image_alt = "A damaged apartment building in a snow-covered city street at dawn, smoke rising from broken windows, residents walking past a crater, documentary realism, no readable text"
-refs = 4
+refs = 7
 audio = false
 +++
 ![A damaged apartment building in a snow-covered city street at dawn, smoke rising from broken windows, residents walking past a crater, documentary realism, no readable text](/images/stories/ukraine-ceasefire-pow-swap.webp)
@@ -30,8 +30,13 @@ A Russian strike also left a blackout that temporarily stranded 223 miners under
 
 The exchange of prisoners preceded the truce. Moscow said Russia and Ukraine had swapped 350 prisoners of war each in a U.S.-brokered exchange. Officials on both sides were expected to report whether the second 48-hour truce held through January 1.
 
+Update — January 1, 2027: The exchange continued on the first day of the truce. Moscow and Kyiv swapped 350 servicemen each on Thursday at the Belarusian border, part of a total of more than 3,400 prisoners set to be released in several phases, according to RFE/RL. Ukraine's human rights ombudsman Dmytro Lubinets said a total of 1,702 Ukrainians had now returned home in four swaps since December 15, and that the sides had reached a preliminary agreement for another swap on January 7, in which 500 Ukrainians are expected to return. Ukraine reported 3,940 infringements of the ceasefire by Russian forces, mostly committed by drones, while Russia's Defence Ministry cited an overall decrease in the intensity of fire along the entire 1,250-kilometre front line. The ceasefire runs from December 31 to January 2, and it will be followed by another from January 6 to January 8 for Russian Orthodox Christmas.
+
 ## Sources
 - [SCMP](https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks)
 - [France 24](https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors)
 - [Euronews](https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect)
 - [The Hindu](https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/article71875093.ece)
+- [France 24](https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire)
+- [RFE/RL](https://www.rferl.org/a/ukraine-prisoners-of-war-exchange-russia/33930982.html)
+- [Straitstimes](https://www.straitstimes.com/world/europe/russia-kills-six-in-violation-of-ceasefire-ukraine-says)
