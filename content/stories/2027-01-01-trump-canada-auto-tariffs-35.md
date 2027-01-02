@@ -26,6 +26,8 @@ The move comes as Canada and the U.S. have been unable to strike a trade deal to
 
 The new rate is lower than the 50 per cent duty on Canadian car and auto-part imports that Trump previously vowed to impose by a Friday deadline, and the announced rate stops short of that figure. Canadian automakers and exporters face the higher rate on vehicles and parts entering the American market, and the Federal Register posting will set the date the tariff begins.
 
+Update — January 2, 2027: Prime Minister Mark Carney called the tariff increase "entirely unjustified" and said it violates the trilateral trade agreement, adding that Canada "will quickly respond" if the new tariffs take effect. Canadian officials said negotiations "will likely continue" despite the escalation. An Ipsos poll released in late December found that 55 per cent of respondents think Canada should wait until Trump leaves office before attempting a trade deal; earlier talks collapsed in August after Trump threatened a 50 per cent rate. The new rate takes effect within a week of details being published by the commerce department in the Federal Register, the White House said.
+
 ## Sources
 - [Politico](https://www.politico.com/news/2026/12/31/trump-canadian-auto-tariffs-01232054)
 - [The Political Wire](https://politicalwire.com/2026/12/31/trump-hikes-canada-auto-tariffs-to-35/)

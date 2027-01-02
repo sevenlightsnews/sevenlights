@@ -28,6 +28,8 @@ The court has seven seats. One was previously vacant, but Newsom nominee and for
 
 Newsom has said he will move to commute the sentences of the other 166 prisoners on death row. "These actions are not pardons — they are not forgiveness," he said. "They reflect my enduring conviction that the power to deliberately take a human life is one no government should possess."
 
+Update — January 2, 2027: Newsom resubmitted his request on Friday, saying he was "deeply disappointed" and asking the court to reconsider once the vacancy was resolved: "A matter this weighty merits an actual decision with at least four justices concurring, not a procedural default created by the court's own actions," he wrote. His office said he will commute the 167 death sentences of single-felony inmates before he leaves office on 4 January, accusing the high court of a "two-vote majority."
+
 ## Sources
 - [LA Times](https://www.latimes.com/california/story/2026-12-31/california-supreme-court-newsom-death-penalty-commutations-ruling)
 - [NPR](https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences)
