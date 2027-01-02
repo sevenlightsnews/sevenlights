@@ -1,22 +1,22 @@
 +++
 title = "Traffic Statistics"
 description = "Seven Lights readership, measured at the Cloudflare edge with bots and scrapers filtered out. Updated daily."
-date = 2027-01-02T09:09:59Z
-lastmod = 2027-01-02T09:09:59Z
+date = 2027-01-02T13:39:53Z
+lastmod = 2027-01-02T13:39:53Z
 draft = false
 +++
 
-These figures count **human visitors only**. Bots, scrapers, scanner probes, search-engine crawlers, and automated floods are filtered out before counting. Data lags about one day; "Last 24 hours" covers the most recent complete day.
+These figures count **human visitors only**. Bots, scrapers, scanner probes, search-engine crawlers, automated floods, and high-volume fixed-budget request patterns are filtered out before counting. Data lags about one day; "Last 24 hours" covers the most recent complete day.
 
 **Last 24 hours**  
 _Jan 1_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 8,597 |
-| Unique human visitors (daily avg) | 1,845 |
-| Automated traffic filtered out | 16,292 |
-| Episode downloads (media server) | 1 |
+| Human page requests | 1,955 |
+| Unique human visitors (daily avg) | 1,100 |
+| Automated traffic filtered out | 22,934 |
+| Episode downloads (media server) | 3 |
 
 
 **Last 7 days**  
@@ -24,10 +24,10 @@ _Dec 26–Jan 1_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 53,694 |
-| Unique human visitors (daily avg) | 1,524 |
-| Automated traffic filtered out | 112,626 |
-| Episode downloads (media server) | 46 |
+| Human page requests | 8,722 |
+| Unique human visitors (daily avg) | 745 |
+| Automated traffic filtered out | 157,598 |
+| Episode downloads (media server) | 48 |
 
 
 **Last 30 days**  
@@ -35,24 +35,24 @@ _Dec 3–Jan 1_
 
 | Metric | Count |
 |---|---|
-| Human page requests | 194,728 |
-| Unique human visitors (daily avg) | 1,008 |
-| Automated traffic filtered out | 448,751 |
-| Episode downloads (media server) | 347 |
+| Human page requests | 17,230 |
+| Unique human visitors (daily avg) | 432 |
+| Automated traffic filtered out | 626,249 |
+| Episode downloads (media server) | 349 |
 
 
 ## Most-read pages (last 7 days, humans only)
 
 | Page | Requests |
 |---|---|
-| `/2026/12/29/apple-music-club-nye-dj-mixes/` | 8,284 |
-| `/podcast/2026-12-29-daily-brief/` | 3,638 |
-| `/` | 1,740 |
-| `/podcast/2027-01-01-daily-brief/` | 1,706 |
-| `/podcast/2026-12-31-daily-brief/` | 1,636 |
-| `/podcast/2026-12-28-daily-brief/` | 1,293 |
-| `/2026/12/27/harry-potter-hbo-uk-record-audience/` | 1,191 |
-| `/2027/01/01/california-social-media-law-ruling/` | 884 |
+| `/` | 681 |
+| `/2026/12/26/finland-shoots-down-suspected-russian-cruise-missile/` | 99 |
+| `/about/` | 45 |
+| `/categories/technology/` | 38 |
+| `/podcast/` | 36 |
+| `/about/source-feeds/` | 35 |
+| `/podcast/2026-12-29-daily-brief/` | 35 |
+| `/podcast/2026-12-28-daily-brief/` | 30 |
 
 ## Episode downloads (last 30 days)
 
@@ -71,4 +71,4 @@ Episode downloads are counted at the media server. Plays inside Spotify and Appl
 
 _On a few days the per-day detail sample caps out during bot floods; human counts for those days are a lower bound._
 
-_Last updated: 2027-01-02 09:09 UTC, measured at the Cloudflare edge._
+_Last updated: 2027-01-02 13:39 UTC, measured at the Cloudflare edge._

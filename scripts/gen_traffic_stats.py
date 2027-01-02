@@ -9,10 +9,13 @@ full day of data.
 Method: adaptive metrics grouped by (clientIP, path, status), queried per
 day in path-families so bot floods cannot crowd human rows out of the
 10k-row sample. Human = HTML page request, status <400, IP outside known
-automation ranges (Cloudflare WARP exits, Googlebot, Apple services).
+automation/hosting ranges (WARP exits, search/AI crawlers, cloud+VPS
+providers RDAP-verified on this zone 2027-01-02), AND <= MAX_PAGE_REQS
+page requests per IP per day — fixed-budget crawler cohorts hit exactly
+10-90 pages/day while real readers stay low (audit 2027-01-02).
 Filtered out: scanner/probe paths, feeds, assets, podcast-app MP3/feed
-polling, 4xx/5xx, WARP-range floods. Automated volume shown =
-exact rollup total minus human page requests.
+polling, 4xx/5xx, WARP-range floods, high-volume automation.
+Automated volume shown = exact rollup total minus human page requests.
 """
 import glob
 import ipaddress
@@ -44,10 +47,51 @@ OUT = os.path.join(REPO, "content/about/traffic.md")
 GQL = "https://api.cloudflare.com/client/v4/graphql"
 
 BOT_NETS = [ipaddress.ip_network(n) for n in (
-    "2606:54c0::/29",      # Cloudflare WARP exit range (scraper floods hide here)
-    "66.249.64.0/18",      # Googlebot / Google-extended
-    "17.0.0.0/8",          # Apple services (podcast ingest, link previews)
+    # WARP exits / flood infrastructure
+    "2606:54c0::/29", "2a06:98c0::/29",
+    # Search + AI crawlers
+    "66.249.64.0/18",            # Googlebot / Google-extended
+    "192.178.0.0/16",            # Google podcast ingest
+    "136.64.0.0/14",             # Google GOOGL-2 (RDAP-verified)
+    "136.71.0.0/16", "136.107.0.0/16", "136.111.0.0/16",
+    "136.113.0.0/16", "136.116.0.0/16",
+    "116.179.32.0/19",           # Baidu spider
+    "17.0.0.0/8",                # Apple services (podcast ingest, link previews)
+    "2a03:2880::/29", "31.13.0.0/16",          # Meta/Facebook crawlers (RDAP)
+    "40.0.0.0/8", "157.54.0.0/15", "157.55.0.0/16", "207.46.0.0/16",  # Microsoft/Bing
+    # Cloud + hosting ranges carrying fixed-budget crawler cohorts (RDAP 2027-01-02)
+    "3.0.0.0/8", "13.0.0.0/8", "18.0.0.0/8", "20.0.0.0/8",
+    "32.192.0.0/11", "34.0.0.0/8", "47.0.0.0/8", "52.0.0.0/8", "54.0.0.0/8",
+    "35.152.0.0/13", "35.160.0.0/13", "35.168.0.0/13",   # AWS 35.x
+    "35.184.0.0/13", "35.192.0.0/10", "104.192.0.0/10",  # Google Cloud
+    "130.211.0.0/16", "146.148.0.0/17",
+    "43.128.0.0/10",             # Tencent Cloud
+    "129.146.0.0/16", "129.153.0.0/16", "138.2.0.0/16", "140.238.0.0/16", "144.24.0.0/16",  # Oracle
+    # Hetzner
+    "5.9.0.0/16", "37.27.0.0/16", "49.12.0.0/14", "65.21.0.0/16", "65.108.0.0/16",
+    "78.46.0.0/15", "88.198.0.0/15", "95.216.0.0/16", "116.202.0.0/15",
+    "116.203.0.0/16", "128.140.0.0/16", "144.76.0.0/14", "157.90.0.0/16",
+    "159.69.0.0/16", "162.55.0.0/16", "168.119.0.0/16", "178.63.0.0/16",
+    "23.88.0.0/13", "2a01:4f9::/32",
+    # Other hosting/VPS observed in crawler cohorts
+    "144.217.0.0/16",            # OVH
+    "45.55.0.0/16", "46.101.0.0/16", "104.131.0.0/16", "159.65.0.0/16",
+    "159.89.0.0/16", "161.35.0.0/16", "167.99.0.0/16", "178.62.0.0/16",  # DigitalOcean
+    "72.63.0.0/16",              # LT-CODE200 (CH)
+    "74.7.128.0/17",             # cloud (US)
+    "217.204.0.0/21",            # GTT (DE)
+    "62.83.0.0/22",              # netcup KVM (DE)
+    # Surge-cohort allocations (RDAP-verified Dec 2026 / Jan 2027)
+    "145.223.0.0/24", "170.168.0.0/16", "45.138.0.0/24",
+    "198.105.176.0/24", "96.244.115.0/24",
+    "113.24.225.0/24", "111.225.214.0/24", "222.141.5.0/24",
+    "213.209.0.0/16",            # scanner range
 )]
+
+# Page requests per IP per day above this = fixed-budget automation, not a
+# reader. Audit 2027-01-02: crawler cohorts on this zone hit exactly 10-90
+# pages/day with zero IPs between; real readers stay at the low end.
+MAX_PAGE_REQS = 9
 SCAN = ["wp-login", "wp-admin", "xmlrpc", ".env", ".git", "phpmyadmin",
         "cgi-bin", ".php", "/admin", "/login", "/user", "/config", "/.well-known"]
 PROBE = {"/api", "/signup", "/signin", "/account", "/config.json", "/json", "/cdn-cgi/trace"}
@@ -164,10 +208,12 @@ def collect(days):
     eps = episode_paths()
     for ds in days:
         a, b = ds + "T00:00:00Z", ds + "T23:59:59Z"
-        ips = set()
+        per_ip = defaultdict(int)
+        per_ip_path = defaultdict(lambda: defaultdict(int))
+        skip = set()
 
-        def add(rows, page_ok=True, skip=()):
-            nonlocal human_req, app_dl, capped
+        def add(rows, page_ok=True):
+            nonlocal app_dl, capped
             if len(rows) >= 10000:
                 capped = True
             for x in rows:
@@ -182,24 +228,53 @@ def collect(days):
                     app_dl += x["count"]
                     continue
                 if page_ok:
-                    human_req += x["count"]
-                    ips.add(ip)
-                    by_path[p] += x["count"]
+                    per_ip[ip] += x["count"]
+                    per_ip_path[ip][p] += x["count"]
 
         for flt in (FAM_STORY, FAM_HOME, FAM_CATS, FAM_ABOUT):
             add(adapt_day(flt, a, b))
         # podcast family minus the episode pages themselves (episode pages
         # are queried per-window below, where the sample stays clean of flood rows)
-        add(adapt_day(FAM_PODPAGES, a, b), skip=set(eps))
+        skip = set(eps)
+        add(adapt_day(FAM_PODPAGES, a, b))
+        skip = set()
         add(adapt_day(FAM_FEED, a, b), page_ok=False)
         add(adapt_day(FAM_MP3, a, b), page_ok=False)
-        uniq_by_day[ds] = len(ips)
+        # high-volume split: IPs over the daily page-request cap are
+        # fixed-budget automation, not readers
+        uniq = 0
+        for ip, n in per_ip.items():
+            if n > MAX_PAGE_REQS:
+                continue
+            uniq += 1
+            human_req += n
+            for p, c in per_ip_path[ip].items():
+                by_path[p] += c
+        uniq_by_day[ds] = uniq
     # episode pages: one query per episode for the whole window (per-day
     # queries would multiply flood-day row caps; window counts stay exact
-    # except on flood days, flagged by the capped note)
+    # except on flood days, flagged by the capped note). The cap applies to
+    # the window total for these.
     wa, wb = days[0] + "T00:00:00Z", days[-1] + "T23:59:59Z"
     for ep in eps:
-        add(adapt_day(f'clientRequestPath:"{ep}"', wa, wb))
+        rows = adapt_day(f'clientRequestPath:"{ep}"', wa, wb)
+        if len(rows) >= 10000:
+            capped = True
+        per_ip = defaultdict(int)
+        per_ip_path = defaultdict(lambda: defaultdict(int))
+        for x in rows:
+            ip = x["dimensions"]["clientIP"]
+            st = x["dimensions"]["edgeResponseStatus"]
+            if st >= 400 or is_bot(ip):
+                continue
+            per_ip[ip] += x["count"]
+            per_ip_path[ip][x["dimensions"]["clientRequestPath"]] += x["count"]
+        for ip, n in per_ip.items():
+            if n > MAX_PAGE_REQS:
+                continue
+            human_req += n
+            for p, c in per_ip_path[ip].items():
+                by_path[p] += c
     return {"human_req": human_req, "uniq_by_day": uniq_by_day, "by_path": by_path,
             "app_dl": app_dl, "capped": capped}
 
@@ -220,7 +295,9 @@ def rng(days):
 
 
 def window(label, s, rollup, days, dl_total):
-    uniq = [v for v in s["uniq_by_day"].values() if v > 0]   # skip no-data days (pre-launch)
+    # average over ALL days in the window — zero-human days are data, not
+    # missing data (post-launch windows; a 0 day means the filter kept nobody)
+    uniq = list(s["uniq_by_day"].values())
     avg = sum(uniq) / len(uniq) if uniq else 0
     auto = max(rollup - s["human_req"], 0)
     return (f"**{label}**  \n_{rng(days)}_\n\n"
@@ -258,7 +335,7 @@ lastmod = {now.strftime('%Y-%m-%dT%H:%M:%S')}Z
 draft = false
 +++
 
-These figures count **human visitors only**. Bots, scrapers, scanner probes, search-engine crawlers, and automated floods are filtered out before counting. Data lags about one day; "Last 24 hours" covers the most recent complete day.
+These figures count **human visitors only**. Bots, scrapers, scanner probes, search-engine crawlers, automated floods, and high-volume fixed-budget request patterns are filtered out before counting. Data lags about one day; "Last 24 hours" covers the most recent complete day.
 
 {window("Last 24 hours", s1, r1, d1, dl1)}
 
