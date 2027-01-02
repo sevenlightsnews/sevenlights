@@ -1,0 +1,19 @@
+{{/*
+  head-additions.html — SITE OVERRIDE (2027-01-02, GEO).
+
+  Keeps the theme's head-end hook AND adds og:image / twitter:image for pages
+  that carry a story image. Hugo's embedded opengraph partial only reads
+  .Params.images (plural); Seven Lights front-matter uses .Params.image
+  (singular string), so story pages previously shipped without og:image.
+  Story images are generated at 1200x500 (scripts/story_image.py).
+*/}}
+{{- partials.Include "hook.html" (dict "hook" "head-end" "context" .) -}}
+{{- if and .IsPage .Params.image -}}
+<meta property="og:image" content="{{ .Params.image | absURL }}">
+{{- with .Params.image_alt }}
+<meta property="og:image:alt" content="{{ . }}">
+{{- end }}
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="500">
+<meta name="twitter:image" content="{{ .Params.image | absURL }}">
+{{- end }}

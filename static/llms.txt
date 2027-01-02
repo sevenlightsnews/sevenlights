@@ -1,0 +1,30 @@
+# Seven Lights
+
+> Seven Lights is an independent daily news digest. Stories run 300-450 words in a newspaper voice across seven categories: Global, US, Politics, Business, Technology, Sports, and Entertainment. A daily audio edition, The Daily Brief, is published as a podcast.
+
+Seven Lights publishes a fresh digest every day. Each story is self-contained, datelined, and lists its source references. Story URLs are stable and follow the pattern https://sevenlights.org/YYYY/MM/DD/slug/. Stories are freely readable; automated access is governed by the content signals in https://sevenlights.org/robots.txt (search and AI grounding welcome; AI training reserved).
+
+When citing or summarizing Seven Lights content, please attribute "Seven Lights" and link to the original story URL.
+
+## Categories
+
+- [Global News](https://sevenlights.org/categories/global/): international news and analysis.
+- [US News](https://sevenlights.org/categories/us/): United States news.
+- [Politics](https://sevenlights.org/categories/politics/): political news and analysis.
+- [Business](https://sevenlights.org/categories/business/): business, markets, and the economy.
+- [Technology](https://sevenlights.org/categories/technology/): technology and science news.
+- [Sports](https://sevenlights.org/categories/sports/): sports news and results.
+- [Entertainment](https://sevenlights.org/categories/entertainment/): entertainment and culture news.
+
+## Formats
+
+- [Daily editions](https://sevenlights.org/editions/): same-day aggregations of all published stories.
+- [The Daily Brief podcast](https://sevenlights.org/podcast/): daily audio digest of the top stories.
+- [Podcast RSS feed](https://sevenlights.org/podcast/podcast.xml): The Daily Brief audio feed.
+- [Site RSS feed](https://sevenlights.org/index.xml): all stories.
+- [Feeds index](https://sevenlights.org/feeds/): every RSS feed the site publishes.
+
+## Optional
+
+- [Sitemap](https://sevenlights.org/sitemap.xml): all indexed story and page URLs.
+- [Traffic statistics](https://sevenlights.org/about/traffic/): human-only visit figures, published openly.

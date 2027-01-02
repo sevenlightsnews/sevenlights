@@ -9,6 +9,9 @@
   "mainEntityOfPage": {"@type": "WebPage", "@id": "{{ .Permalink }}"},
   "headline": {{ jsonify .Title }},
   "description": {{ jsonify (or .Description .Summary) }},
+{{- with .Params.categories }}
+  "articleSection": {{ jsonify . }},
+{{- end }}
   "image": ["{{ $img | absURL }}"],
   "datePublished": "{{ .Date.Format "2006-01-02T15:04:05-07:00" }}",
   "dateModified": "{{ (.Lastmod).Format "2006-01-02T15:04:05-07:00" }}",
