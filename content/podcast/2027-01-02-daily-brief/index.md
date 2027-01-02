@@ -17,7 +17,7 @@ description = "The Seven Lights Daily Brief for January second, twenty twenty-se
 ## Stories in this episode
 
 - [U.S. and Israel Launch Major Strikes Against Iran; IRGC Vows to Continue Fight](/2027/01/02/us-israel-launch-strikes-iran/)
-- [U.S. Used 'Mother of All Bombs' on Iranian Island, First Use Since 2017](/2027-01-02-moab-iran-island-strike/)
+- [U.S. Used 'Mother of All Bombs' on Iranian Island, First Use Since 2017](/2027/01/02/moab-iran-island-strike/)
 - [Ukraine-Russia New Year Truce Ends Amid Mutual Accusations of Thousands of Violations](/2027/01/02/ukraine-truce-ends-violations/)
 - [Israeli Strikes Kill at Least 18 in Gaza, Highest Daily Toll Under Eisenkot](/2027/01/02/israeli-strikes-gaza-kill-18/)
 - [U.K. Enforces 'Smoke-Free Generation' Law, Banning Lifetime Tobacco Sales to Under-18s](/2027/01/02/uk-smoke-free-generation-law/)
