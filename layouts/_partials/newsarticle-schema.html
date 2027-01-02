@@ -1,4 +1,9 @@
-{{- /* Google News structured data for story pages (NewsArticle JSON-LD). */ -}}
+{{- /* Google News structured data for story pages (NewsArticle JSON-LD).
+     NOTE: Hugo >= 0.160 applies JSON-context escaping to template output
+     inside <script> blocks. jsonify() already returns a JSON-encoded
+     string, so every jsonify call here MUST be piped through safeJS or
+     the value gets double-encoded ("headline": "\"Title\""). Verified
+     against Hugo 0.160.0; safeJS is a no-op on older Hugo. */ -}}
 {{- if and (eq .Kind "page") (hasPrefix .File.Path "stories/") -}}
 {{- $img := .Params.image -}}
 {{- if not $img }}{{ $img = "/images/news-placeholder.webp" }}{{ end -}}
@@ -7,10 +12,10 @@
   "@context": "https://schema.org",
   "@type": "NewsArticle",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "{{ .Permalink }}"},
-  "headline": {{ jsonify .Title }},
-  "description": {{ jsonify (or .Description .Summary) }},
+  "headline": {{ jsonify .Title | safeJS }},
+  "description": {{ jsonify (or .Description .Summary) | safeJS }},
 {{- with .Params.categories }}
-  "articleSection": {{ jsonify . }},
+  "articleSection": {{ jsonify . | safeJS }},
 {{- end }}
   "image": ["{{ $img | absURL }}"],
   "datePublished": "{{ .Date.Format "2006-01-02T15:04:05-07:00" }}",
